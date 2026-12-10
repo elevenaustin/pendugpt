@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://framerusercontent.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="/gta6clipping/styles.css" />
 </head>
 <body>
@@ -40,18 +40,25 @@
       </a>
 
       <div class="nav-pill" role="navigation">
-        <a href="#top" class="nav-link is-active" data-nav="top">Home</a>
-        <a href="#services" class="nav-link" data-nav="services">Inside</a>
-        <a href="#stack" class="nav-link" data-nav="stack">Free Stack</a>
-        <a href="#pricing" class="nav-link" data-nav="pricing">Pricing</a>
-        <a href="#faq" class="nav-link" data-nav="faq">FAQ</a>
+        <a href="#top" class="nav-link is-active" data-nav="top" data-i18n="nav_home">Home</a>
+        <a href="#services" class="nav-link" data-nav="services" data-i18n="nav_inside">Inside</a>
+        <a href="#steps" class="nav-link" data-nav="steps" data-i18n="nav_workflow">Workflow</a>
+        <a href="#stack" class="nav-link" data-nav="stack" data-i18n="nav_stack">Free Stack</a>
+        <a href="#pricing" class="nav-link" data-nav="pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#faq" class="nav-link" data-nav="faq" data-i18n="nav_faq">FAQ</a>
       </div>
 
       <div class="nav-actions">
+        <!-- Top-Right Persistent Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Switch language">
+          <button type="button" class="lang-btn is-active" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="pa">ਪੰਜਾਬੀ</button>
+        </div>
+
         <button type="button" class="btn btn-primary nav-cta" data-open-checkout>
           <span class="btn-roll">
-            <span class="btn-roll-text">Get Guide — ₹499</span>
-            <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Get Guide — ₹499</span>
+            <span class="btn-roll-text" data-i18n="nav_cta">Get Guide — ₹499</span>
+            <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="nav_cta">Get Guide — ₹499</span>
           </span>
         </button>
 
@@ -75,16 +82,17 @@
     <!-- Mobile Dropdown Menu -->
     <div class="mobile-drawer" id="mobile-drawer" hidden>
       <div class="mobile-drawer-links">
-        <a href="#top" class="mobile-nav-link is-active" data-nav="top">Home</a>
-        <a href="#services" class="mobile-nav-link" data-nav="services">Inside</a>
-        <a href="#stack" class="mobile-nav-link" data-nav="stack">Free Stack</a>
-        <a href="#pricing" class="mobile-nav-link" data-nav="pricing">Pricing</a>
-        <a href="#faq" class="mobile-nav-link" data-nav="faq">FAQ</a>
+        <a href="#top" class="mobile-nav-link is-active" data-nav="top" data-i18n="nav_home">Home</a>
+        <a href="#services" class="mobile-nav-link" data-nav="services" data-i18n="nav_inside">Inside</a>
+        <a href="#steps" class="mobile-nav-link" data-nav="steps" data-i18n="nav_workflow">Workflow</a>
+        <a href="#stack" class="mobile-nav-link" data-nav="stack" data-i18n="nav_stack">Free Stack</a>
+        <a href="#pricing" class="mobile-nav-link" data-nav="pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="#faq" class="mobile-nav-link" data-nav="faq" data-i18n="nav_faq">FAQ</a>
       </div>
       <button type="button" class="btn btn-primary mobile-drawer-cta" data-open-checkout>
         <span class="btn-roll">
-          <span class="btn-roll-text">Get Guide — ₹499</span>
-          <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Get Guide — ₹499</span>
+          <span class="btn-roll-text" data-i18n="nav_cta">Get Guide — ₹499</span>
+          <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="nav_cta">Get Guide — ₹499</span>
         </span>
       </button>
     </div>
@@ -94,36 +102,36 @@
     <!-- Hero Section -->
     <section class="hero-section">
       <div class="hero-content">
-        <p class="eyebrow reveal-fade">GTA 6 CLIPPING PLAYBOOK</p>
+        <p class="eyebrow reveal-fade" data-i18n="hero_eyebrow">GTA 6 CLIPPING PLAYBOOK</p>
 
-        <h1 class="hero-title" data-reveal-words>
+        <h1 class="hero-title" data-reveal-words data-i18n-html="hero_title">
           <span class="title-line">Clip GTA 6 Faster.</span>
           <span class="title-line"><em class="serif-italic">Zero Paid AI Tools.</em></span>
         </h1>
 
-        <p class="hero-subtitle reveal-fade">
+        <p class="hero-subtitle reveal-fade" data-i18n="hero_subtitle">
           A practical digital guide showing how to find viral GTA 6 clips, auto-caption, edit, and publish Shorts &amp; Reels using only free AI tools—no monthly subscriptions.
         </p>
 
         <div class="hero-ctas reveal-fade">
           <button type="button" class="btn btn-primary" data-open-checkout>
             <span class="btn-roll">
-              <span class="btn-roll-text">Get the Guide — ₹499</span>
-              <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Get the Guide — ₹499</span>
+              <span class="btn-roll-text" data-i18n="hero_cta_primary">Get the Guide — ₹499</span>
+              <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="hero_cta_primary">Get the Guide — ₹499</span>
             </span>
           </button>
           <a href="#services" class="btn btn-outline">
             <span class="btn-roll">
-              <span class="btn-roll-text">See What’s Inside</span>
-              <span class="btn-roll-text btn-roll-clone" aria-hidden="true">See What’s Inside</span>
+              <span class="btn-roll-text" data-i18n="hero_cta_secondary">See What’s Inside</span>
+              <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="hero_cta_secondary">See What’s Inside</span>
             </span>
           </a>
         </div>
 
         <div class="hero-price-note reveal-fade">
           <span class="price-strike">₹2,000</span>
-          <strong>₹499 one-time</strong>
-          <span>• Lifetime access</span>
+          <strong data-i18n="hero_price_now">₹499 one-time</strong>
+          <span data-i18n="hero_price_access">• Lifetime access</span>
         </div>
       </div>
 
@@ -171,7 +179,7 @@
 
       <!-- Free Tools Ticker -->
       <div class="trusted-section">
-        <p class="trusted-label">Built around 100% free creator &amp; AI tools</p>
+        <p class="trusted-label" data-i18n="tools_label">Built around 100% free creator &amp; AI tools</p>
         <div class="trusted-marquee" data-marquee-speed="32" data-hover-factor="0.5">
           <div class="marquee-track">
             <div class="logo-item">Whisper Local</div>
@@ -189,7 +197,7 @@
     <!-- Inside the Guide Section -->
     <section class="services-section" id="services">
       <div class="container">
-        <h2 class="section-heading section-heading--wide" data-reveal-words>
+        <h2 class="section-heading section-heading--wide" data-reveal-words data-i18n-html="inside_heading">
           A complete workflow to clip <em class="serif-italic">GTA 6</em> without paying monthly <em class="serif-italic">AI bills.</em>
         </h2>
 
@@ -200,14 +208,14 @@
               <p class="chapter-tools">Whisper Local • Gemini Free • Timestamp Prompts</p>
             </div>
             <div class="service-body">
-              <h3 class="service-title">Free Moment &amp; Hook Discovery</h3>
-              <p class="service-desc">
+              <h3 class="service-title" data-i18n="ch1_title">Free Moment &amp; Hook Discovery</h3>
+              <p class="service-desc" data-i18n="ch1_desc">
                 Stop scrubbing long livestreams by hand or paying for OpusClip. Auto-transcribe trailers, creator VODs, and breakdowns locally for free, then pull exact high-retention clip timestamps in minutes.
               </p>
               <ul class="service-pills">
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Local Whisper Setup</span></li>
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Hook Extraction Prompts</span></li>
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Zero API Keys Needed</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch1_p1">Local Whisper Setup</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch1_p2">Hook Extraction Prompts</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch1_p3">Zero API Keys Needed</span></li>
               </ul>
             </div>
           </article>
@@ -218,14 +226,14 @@
               <p class="chapter-tools">DaVinci Resolve • CapCut Free • SRT Captions</p>
             </div>
             <div class="service-body">
-              <h3 class="service-title">Retention Editing &amp; Captions</h3>
-              <p class="service-desc">
+              <h3 class="service-title" data-i18n="ch2_title">Retention Editing &amp; Captions</h3>
+              <p class="service-desc" data-i18n="ch2_desc">
                 Cut clean 9:16 Shorts with punch-in zooms, free dynamic SRT subtitles, and crisp audio polish—without hitting CapCut Pro paywalls or paying for ElevenLabs.
               </p>
               <ul class="service-pills">
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Free SRT Caption Method</span></li>
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Free Voice &amp; SFX Chain</span></li>
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>PC &amp; Mobile Workflows</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch2_p1">Free SRT Caption Method</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch2_p2">Free Voice &amp; SFX Chain</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch2_p3">PC &amp; Mobile Workflows</span></li>
               </ul>
             </div>
           </article>
@@ -236,14 +244,14 @@
               <p class="chapter-tools">Shorts • Reels • Monetization Rules</p>
             </div>
             <div class="service-body">
-              <h3 class="service-title">Packaging &amp; Safe Monetization</h3>
-              <p class="service-desc">
+              <h3 class="service-title" data-i18n="ch3_title">Packaging &amp; Safe Monetization</h3>
+              <p class="service-desc" data-i18n="ch3_desc">
                 Re-uploading raw clips gets flagged as reused content. Follow our transformation checklist, title formulas, and daily batching routine so your channel grows cleanly.
               </p>
               <ul class="service-pills">
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Reused-Content Checklist</span></li>
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Title &amp; Hook Templates</span></li>
-                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Daily Batching SOP</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch3_p1">Reused-Content Checklist</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch3_p2">Title &amp; Hook Templates</span></li>
+                <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ch3_p3">Daily Batching SOP</span></li>
               </ul>
             </div>
           </article>
@@ -251,34 +259,90 @@
       </div>
     </section>
 
-    <!-- 3-Step Workflow -->
+    <!-- Animated 3-Step Workflow (Claude-Style Animations + $100 USD to INR Graphic) -->
     <section class="steps-section" id="steps">
       <div class="container">
         <div class="section-header-center">
-          <p class="eyebrow">HOW IT WORKS</p>
-          <h2 class="section-heading" data-reveal-words>
-            Simple to set up,<br />
-            <em class="serif-italic">built to repeat.</em>
+          <p class="eyebrow" data-i18n="wf_eyebrow">COMPLETE WORKFLOW</p>
+          <h2 class="section-heading" data-reveal-words data-i18n-html="wf_heading">
+            Three steps to clip,<br />
+            <em class="serif-italic">and earn in Dollars.</em>
           </h2>
         </div>
 
         <div class="steps-grid">
+          <!-- Step 1: Copy YouTube GTA 6 Link -->
           <article class="step-card">
-            <span class="step-num">01</span>
-            <h3>Download the Playbook</h3>
-            <p>Pay ₹499 once and get instant access to the illustrated PDF guide, Notion checklist, and copy-paste prompts.</p>
+            <div class="wf-stage">
+              <span class="wf-step-pill" data-i18n="s1_pill">Step 01</span>
+              <div class="wf-url-bar">
+                <span class="wf-url-text">youtube.com/watch?v=QdBZY2fkU-0<span class="wf-cursor" aria-hidden="true"></span></span>
+                <span class="wf-copy-chip" data-i18n="s1_chip">Copy</span>
+              </div>
+              <div class="wf-meta-line">
+                <span data-i18n="s1_meta">GTA 6 Trailer / Breakdown Link Copied ✓</span>
+              </div>
+            </div>
+            <div class="step-copy-wrap">
+              <h3 data-i18n="s1_title">Copy GTA 6 Link from YouTube</h3>
+              <p data-i18n="s1_desc">Pick any trending GTA 6 trailer, breakdown, or creator stream on YouTube and copy its video link in one click.</p>
+            </div>
           </article>
 
+          <!-- Step 2: Use Free AI Tools to Make Clips -->
           <article class="step-card">
-            <span class="step-num">02</span>
-            <h3>Install the ₹0 Tool Stack</h3>
-            <p>Follow the 15-minute setup for free Whisper transcription, free AI prompting, and free vertical editing.</p>
+            <div class="wf-stage">
+              <span class="wf-step-pill" data-i18n="s2_pill">Step 02</span>
+              <div class="wf-ai-head">
+                <svg class="wf-spark" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2l2.1 6.9L21 11l-6.9 2.1L12 20l-2.1-6.9L3 11l6.9-2.1L12 2z" />
+                </svg>
+                <span data-i18n="s2_stream">Generating clips with ₹0 AI stack...</span>
+              </div>
+              <div class="wf-ai-list">
+                <div class="wf-ai-row">
+                  <span data-i18n="s2_r1">Whisper + Gemini Hooks</span>
+                  <span class="wf-ai-tag" data-i18n="s2_free">Free</span>
+                </div>
+                <div class="wf-ai-row">
+                  <span data-i18n="s2_r2">Auto-SRT + 9:16 Cut</span>
+                  <span class="wf-ai-tag" data-i18n="s2_ready">Ready</span>
+                </div>
+              </div>
+            </div>
+            <div class="step-copy-wrap">
+              <h3 data-i18n="s2_title">Use Free AI Tools to Make Clips</h3>
+              <p data-i18n="s2_desc">Run our step-by-step free AI tools inside the guide to auto-find viral moments, add dynamic captions, and export 9:16 Shorts.</p>
+            </div>
           </article>
 
+          <!-- Step 3: Start Clipping & Earn in Dollars ($100 USD -> INR Graphic) -->
           <article class="step-card">
-            <span class="step-num">03</span>
-            <h3>Clip &amp; Post Daily</h3>
-            <p>Batch 3 to 5 Shorts or Reels in one sitting and publish across YouTube, Instagram, and TikTok with zero monthly cost.</p>
+            <div class="wf-stage">
+              <span class="wf-step-pill" data-i18n="s3_pill">Step 03</span>
+              <div class="wf-fx-row" aria-label="100 USD to 8500 INR payout visual">
+                <div class="wf-fx-box">
+                  <span class="wf-fx-label">USD PAYOUT</span>
+                  <span class="wf-fx-val">$100</span>
+                </div>
+                <span class="wf-fx-arrow" aria-hidden="true">→</span>
+                <div class="wf-fx-box wf-fx-box--inr">
+                  <span class="wf-fx-label">INR VALUE</span>
+                  <span class="wf-fx-val">₹8,500+</span>
+                </div>
+              </div>
+              <div class="wf-bars" aria-hidden="true">
+                <div class="wf-bar"></div>
+                <div class="wf-bar"></div>
+                <div class="wf-bar"></div>
+                <div class="wf-bar"></div>
+                <div class="wf-bar"></div>
+              </div>
+            </div>
+            <div class="step-copy-wrap">
+              <h3 data-i18n="s3_title">Start Clipping &amp; Earn in Dollars</h3>
+              <p data-i18n="s3_desc">Publish daily on Shorts &amp; Reels to earn USD payouts—even your first $100 translates to ₹8,500+ INR with zero AI tool cost.</p>
+            </div>
           </article>
         </div>
       </div>
@@ -288,8 +352,8 @@
     <section class="works-section" id="works">
       <div class="container">
         <div class="section-header-center">
-          <p class="eyebrow">CLIP ANGLES</p>
-          <h2 class="section-heading" data-reveal-words>
+          <p class="eyebrow" data-i18n="fmt_eyebrow">CLIP ANGLES</p>
+          <h2 class="section-heading" data-reveal-words data-i18n-html="fmt_heading">
             Formats that hold<br />
             <em class="serif-italic">attention.</em>
           </h2>
@@ -297,28 +361,28 @@
 
         <div class="formats-grid">
           <article class="format-card">
-            <h3>Frame-by-Frame Easter Eggs</h3>
-            <p>Zoom-in breakdowns of Vice Beach details, signage, and hidden background events in trailers.</p>
+            <h3 data-i18n="f1_title">Frame-by-Frame Easter Eggs</h3>
+            <p data-i18n="f1_desc">Zoom-in breakdowns of Vice Beach details, signage, and hidden background events in trailers.</p>
           </article>
           <article class="format-card">
-            <h3>GTA 5 vs. GTA 6 Comparisons</h3>
-            <p>Split-screen water, crowd, and lighting comparisons paired with crisp callout captions.</p>
+            <h3 data-i18n="f2_title">GTA 5 vs. GTA 6 Comparisons</h3>
+            <p data-i18n="f2_desc">Split-screen water, crowd, and lighting comparisons paired with crisp callout captions.</p>
           </article>
           <article class="format-card">
-            <h3>Leonida Map &amp; Real Miami</h3>
-            <p>Side-by-side real Florida landmarks vs. in-game locations that naturally drive comments.</p>
+            <h3 data-i18n="f3_title">Leonida Map &amp; Real Miami</h3>
+            <p data-i18n="f3_desc">Side-by-side real Florida landmarks vs. in-game locations that naturally drive comments.</p>
           </article>
           <article class="format-card">
-            <h3>Story &amp; Character Theories</h3>
-            <p>Tight 30–45 second Lucia &amp; Jason breakdowns scripted with free AI and clean voiceovers.</p>
+            <h3 data-i18n="f4_title">Story &amp; Character Theories</h3>
+            <p data-i18n="f4_desc">Tight 30–45 second Lucia &amp; Jason breakdowns scripted with free AI and clean voiceovers.</p>
           </article>
           <article class="format-card">
-            <h3>Streamer Reaction Cuts</h3>
-            <p>Pull peak reaction moments from long creator VODs automatically without manual scrubbing.</p>
+            <h3 data-i18n="f5_title">Streamer Reaction Cuts</h3>
+            <p data-i18n="f5_desc">Pull peak reaction moments from long creator VODs automatically without manual scrubbing.</p>
           </article>
           <article class="format-card">
-            <h3>Rapid News &amp; Trailer Drops</h3>
-            <p>15-minute turnaround templates so your Shorts go live while Rockstar news is still trending.</p>
+            <h3 data-i18n="f6_title">Rapid News &amp; Trailer Drops</h3>
+            <p data-i18n="f6_desc">15-minute turnaround templates so your Shorts go live while Rockstar news is still trending.</p>
           </article>
         </div>
       </div>
@@ -328,8 +392,8 @@
     <section class="stack-section" id="stack">
       <div class="container">
         <div class="section-header-center">
-          <p class="eyebrow">FREE TOOL STACK</p>
-          <h2 class="section-heading" data-reveal-words>
+          <p class="eyebrow" data-i18n="st_eyebrow">FREE TOOL STACK</p>
+          <h2 class="section-heading" data-reveal-words data-i18n-html="st_heading">
             Skip the monthly<br />
             <em class="serif-italic">software bills.</em>
           </h2>
@@ -337,38 +401,38 @@
 
         <div class="stack-table-card">
           <div class="stack-row stack-row--head">
-            <span>Task</span>
-            <span>Paid Subscriptions</span>
-            <span>Inside This Guide</span>
-            <span style="text-align:right">Monthly Cost</span>
+            <span data-i18n="st_c1">Task</span>
+            <span data-i18n="st_c2">Paid Subscriptions</span>
+            <span data-i18n="st_c3">Inside This Guide</span>
+            <span style="text-align:right" data-i18n="st_c4">Monthly Cost</span>
           </div>
           <div class="stack-row">
-            <span class="stack-task">Finding Viral Clips</span>
+            <span class="stack-task" data-i18n="st_r1_t">Finding Viral Clips</span>
             <span class="stack-paid">OpusClip / Vidyo (~₹2,400/mo)</span>
-            <span class="stack-free">Whisper Local + Free Prompt</span>
+            <span class="stack-free" data-i18n="st_r1_f">Whisper Local + Free Prompt</span>
             <span class="stack-cost">₹0</span>
           </div>
           <div class="stack-row">
-            <span class="stack-task">Hooks &amp; Titles</span>
+            <span class="stack-task" data-i18n="st_r2_t">Hooks &amp; Titles</span>
             <span class="stack-paid">ChatGPT Plus (~₹1,750/mo)</span>
-            <span class="stack-free">Gemini Free Workflow</span>
+            <span class="stack-free" data-i18n="st_r2_f">Gemini Free Workflow</span>
             <span class="stack-cost">₹0</span>
           </div>
           <div class="stack-row">
-            <span class="stack-task">Dynamic Captions</span>
+            <span class="stack-task" data-i18n="st_r3_t">Dynamic Captions</span>
             <span class="stack-paid">CapCut Pro / Captions (~₹900/mo)</span>
-            <span class="stack-free">Free SRT + DaVinci / CapCut</span>
+            <span class="stack-free" data-i18n="st_r3_f">Free SRT + DaVinci / CapCut</span>
             <span class="stack-cost">₹0</span>
           </div>
           <div class="stack-row">
-            <span class="stack-task">Voice &amp; Audio</span>
+            <span class="stack-task" data-i18n="st_r4_t">Voice &amp; Audio</span>
             <span class="stack-paid">ElevenLabs (~₹1,800/mo)</span>
-            <span class="stack-free">Edge TTS + Audacity</span>
+            <span class="stack-free" data-i18n="st_r4_f">Edge TTS + Audacity</span>
             <span class="stack-cost">₹0</span>
           </div>
           <div class="stack-summary">
-            <strong>Typical Monthly Cost: <span style="text-decoration:line-through;color:var(--muted)">₹6,850+/mo</span></strong>
-            <span>Your Stack Cost: ₹0/month</span>
+            <strong data-i18n-html="st_sum_l">Typical Monthly Cost: <span style="text-decoration:line-through;color:var(--muted)">₹6,850+/mo</span></strong>
+            <span data-i18n="st_sum_r">Your Stack Cost: ₹0/month</span>
           </div>
         </div>
       </div>
@@ -378,8 +442,8 @@
     <section class="pricing-section" id="pricing">
       <div class="container">
         <div class="section-header-center">
-          <p class="eyebrow">PRICING</p>
-          <h2 class="section-heading" data-reveal-words>
+          <p class="eyebrow" data-i18n="pr_eyebrow">PRICING</p>
+          <h2 class="section-heading" data-reveal-words data-i18n-html="pr_heading">
             Pay once.<br />
             <em class="serif-italic">Keep forever.</em>
           </h2>
@@ -389,64 +453,64 @@
           <!-- Left Card -->
           <article class="pricing-card pricing-card--light">
             <div class="pricing-card-head">
-              <span class="plan-badge plan-badge--light">Paid AI Route</span>
+              <span class="plan-badge plan-badge--light" data-i18n="pr_left_badge">Paid AI Route</span>
             </div>
 
             <div class="price-row">
               <div class="price-amount" style="color:var(--muted);font-size:42px">₹6,850+</div>
-              <span class="price-period">/every month</span>
+              <span class="price-period" data-i18n="pr_left_period">/every month</span>
             </div>
 
             <div class="dashed-divider"></div>
 
             <ul class="pricing-features">
-              <li><span class="x-mark">✕</span><span>Recurring clipper subscriptions</span></li>
-              <li><span class="x-mark">✕</span><span>Credit limits on exports</span></li>
-              <li><span class="x-mark">✕</span><span>Paywalled captions &amp; voices</span></li>
-              <li><span class="x-mark">✕</span><span>No GTA 6 niche playbook</span></li>
+              <li><span class="x-mark">✕</span><span data-i18n="pr_l1">Recurring clipper subscriptions</span></li>
+              <li><span class="x-mark">✕</span><span data-i18n="pr_l2">Credit limits on exports</span></li>
+              <li><span class="x-mark">✕</span><span data-i18n="pr_l3">Paywalled captions &amp; voices</span></li>
+              <li><span class="x-mark">✕</span><span data-i18n="pr_l4">No GTA 6 niche playbook</span></li>
             </ul>
           </article>
 
           <!-- Right Featured Card -->
           <article class="pricing-card pricing-card--dark">
             <div class="pricing-card-head">
-              <span class="plan-badge plan-badge--dark">Complete Guide</span>
-              <span class="save-tag">75% OFF</span>
+              <span class="plan-badge plan-badge--dark" data-i18n="pr_right_badge">Complete Guide</span>
+              <span class="save-tag" data-i18n="pr_save">75% OFF</span>
             </div>
 
             <div class="price-row">
               <span class="price-strike">₹2,000</span>
               <div class="price-amount">₹499</div>
-              <span class="price-period">one-time</span>
+              <span class="price-period" data-i18n="pr_one_time">one-time</span>
             </div>
 
             <div class="dashed-divider"></div>
 
             <ul class="pricing-features">
-              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span>Full GTA 6 Clipping Guide (PDF + Notion)</span></li>
-              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span>Complete ₹0/month AI Tool Setup</span></li>
-              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span>50+ Copy-Paste Hook &amp; Script Prompts</span></li>
-              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span>Free SRT Caption &amp; Audio Workflow</span></li>
-              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span>Lifetime Updates + 7-Day Guarantee</span></li>
+              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span data-i18n="pr_r1">Full GTA 6 Clipping Guide (PDF + Notion)</span></li>
+              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span data-i18n="pr_r2">Complete ₹0/month AI Tool Setup</span></li>
+              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span data-i18n="pr_r3">50+ Copy-Paste Hook &amp; Script Prompts</span></li>
+              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span data-i18n="pr_r4">Free SRT Caption &amp; Audio Workflow</span></li>
+              <li><svg width="20" height="20"><use href="#icon-check-square" /></svg><span data-i18n="pr_r5">Lifetime Updates + 7-Day Guarantee</span></li>
             </ul>
 
             <button type="button" class="btn btn-primary btn-full" data-open-checkout>
               <span class="btn-roll">
-                <span class="btn-roll-text">Get Instant Access — ₹499</span>
-                <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Get Instant Access — ₹499</span>
+                <span class="btn-roll-text" data-i18n="pr_cta">Get Instant Access — ₹499</span>
+                <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="pr_cta">Get Instant Access — ₹499</span>
               </span>
             </button>
 
-            <p class="checkout-trust-row">UPI • GPay • PhonePe • Cards • Instant Delivery</p>
+            <p class="checkout-trust-row" data-i18n="pr_trust">UPI • GPay • PhonePe • Cards • Instant Delivery</p>
           </article>
         </div>
 
         <div class="email-callout">
-          <span class="email-callout-text">Questions before buying?</span>
+          <span class="email-callout-text" data-i18n="pr_q">Questions before buying?</span>
           <a href="mailto:support@penduclipper.com" class="btn btn-outline">
             <span class="btn-roll">
-              <span class="btn-roll-text">Email Support</span>
-              <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Email Support</span>
+              <span class="btn-roll-text" data-i18n="pr_email">Email Support</span>
+              <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="pr_email">Email Support</span>
             </span>
           </a>
         </div>
@@ -457,7 +521,7 @@
     <section class="faq-section" id="faq">
       <div class="container">
         <div class="section-header-center">
-          <h2 class="section-heading" data-reveal-words>
+          <h2 class="section-heading" data-reveal-words data-i18n-html="faq_heading">
             Frequently Asked <em class="serif-italic">Questions.</em>
           </h2>
         </div>
@@ -465,65 +529,65 @@
         <div class="faq-list">
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>Are the AI tools in the guide actually free?</span>
+              <span data-i18n="faq1_q">Are the AI tools in the guide actually free?</span>
               <span class="faq-icon-box" aria-hidden="true"><span></span><span></span></span>
             </button>
             <div class="faq-panel">
               <div class="faq-panel-inner">
                 <div class="faq-divider"></div>
-                <p>Yes. Every tool covered—local Whisper, Gemini free tier, DaVinci Resolve, CapCut free tier, OBS, Audacity, and Edge TTS—works at ₹0/month with no paid subscriptions or API billing.</p>
+                <p data-i18n="faq1_a">Yes. Every tool covered—local Whisper, Gemini free tier, DaVinci Resolve, CapCut free tier, OBS, Audacity, and Edge TTS—works at ₹0/month with no paid subscriptions or API billing.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>What do I get right after paying ₹499?</span>
+              <span data-i18n="faq2_q">What do I get right after paying ₹499?</span>
               <span class="faq-icon-box" aria-hidden="true"><span></span><span></span></span>
             </button>
             <div class="faq-panel">
               <div class="faq-panel-inner">
                 <div class="faq-divider"></div>
-                <p>You receive immediate access to the full PDF playbook, Notion workflow board, prompt library, caption workflow, and monetization checklist via email and instant download.</p>
+                <p data-i18n="faq2_a">You receive immediate access to the full PDF playbook, Notion workflow board, prompt library, caption workflow, and monetization checklist via email and instant download.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>Does this work on a regular laptop or phone?</span>
+              <span data-i18n="faq3_q">Does this work on a regular laptop or phone?</span>
               <span class="faq-icon-box" aria-hidden="true"><span></span><span></span></span>
             </button>
             <div class="faq-panel">
               <div class="faq-panel-inner">
                 <div class="faq-divider"></div>
-                <p>Yes. The guide includes both a Windows/Mac workflow and a lightweight browser + mobile workflow so you don’t need an expensive PC.</p>
+                <p data-i18n="faq3_a">Yes. The guide includes both a Windows/Mac workflow and a lightweight browser + mobile workflow so you don’t need an expensive PC.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>Will the guide be updated as GTA 6 launches?</span>
+              <span data-i18n="faq4_q">Will the guide be updated as GTA 6 launches?</span>
               <span class="faq-icon-box" aria-hidden="true"><span></span><span></span></span>
             </button>
             <div class="faq-panel">
               <div class="faq-panel-inner">
                 <div class="faq-divider"></div>
-                <p>Yes. Your ₹499 purchase includes all future updates when new trailers, gameplay footage, and GTA 6 launch updates drop.</p>
+                <p data-i18n="faq4_a">Yes. Your ₹499 purchase includes all future updates when new trailers, gameplay footage, and GTA 6 launch updates drop.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false">
-              <span>What is your refund policy?</span>
+              <span data-i18n="faq5_q">What is your refund policy?</span>
               <span class="faq-icon-box" aria-hidden="true"><span></span><span></span></span>
             </button>
             <div class="faq-panel">
               <div class="faq-panel-inner">
                 <div class="faq-divider"></div>
-                <p>If you go through the guide and it doesn’t give you a working ₹0 AI clipping setup, email support within 7 days for a full ₹499 refund.</p>
+                <p data-i18n="faq5_a">If you go through the guide and it doesn’t give you a working ₹0 AI clipping setup, email support within 7 days for a full ₹499 refund.</p>
               </div>
             </div>
           </div>
@@ -541,74 +605,96 @@
           <span class="wordmark-text" style="color:#ffffff">PenduClipper</span>
         </a>
 
-        <h3 class="footer-heading" data-reveal-words>
+        <h3 class="footer-heading" data-reveal-words data-i18n-html="ft_heading">
           Start clipping GTA 6 <em class="serif-italic">for ₹0/mo.</em>
         </h3>
 
-        <p class="footer-subtext">
+        <p class="footer-subtext" data-i18n="ft_sub">
           Get the complete playbook at the ₹499 launch price instead of ₹2,000, and build your Shorts &amp; Reels workflow without paying monthly AI bills.
         </p>
 
         <button type="button" class="btn btn-white" data-open-checkout>
           <span class="btn-roll">
-            <span class="btn-roll-text">Get Instant Access — ₹499</span>
-            <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Get Instant Access — ₹499</span>
+            <span class="btn-roll-text" data-i18n="pr_cta">Get Instant Access — ₹499</span>
+            <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="pr_cta">Get Instant Access — ₹499</span>
           </span>
         </button>
       </div>
 
       <div class="footer-offer-card">
-        <span class="offer-eyebrow">INSTANT ACCESS</span>
+        <span class="offer-eyebrow" data-i18n="ft_card_eyebrow">INSTANT ACCESS</span>
         <div class="offer-price-line">
           <span class="offer-strike">₹2,000</span>
           <span class="offer-price">₹499</span>
         </div>
         <div class="dashed-divider"></div>
         <ul class="offer-list">
-          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>PDF Playbook + Notion Hub</span></li>
-          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>100% Free AI Tool Stack</span></li>
-          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>50+ Viral Hook Prompts</span></li>
-          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span>Lifetime Updates Included</span></li>
+          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ft_l1">PDF Playbook + Notion Hub</span></li>
+          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ft_l2">100% Free AI Tool Stack</span></li>
+          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ft_l3">50+ Viral Hook Prompts</span></li>
+          <li><svg width="18" height="18"><use href="#icon-check-circle" /></svg><span data-i18n="ft_l4">Lifetime Updates Included</span></li>
         </ul>
         <button type="button" class="btn btn-primary btn-full" data-open-checkout>
           <span class="btn-roll">
-            <span class="btn-roll-text">Buy Now — ₹499</span>
-            <span class="btn-roll-text btn-roll-clone" aria-hidden="true">Buy Now — ₹499</span>
+            <span class="btn-roll-text" data-i18n="ft_buy">Buy Now — ₹499</span>
+            <span class="btn-roll-text btn-roll-clone" aria-hidden="true" data-i18n="ft_buy">Buy Now — ₹499</span>
           </span>
         </button>
-        <p class="offer-guarantee">7-Day Money-Back Guarantee • Instant Delivery</p>
+        <p class="offer-guarantee" data-i18n="ft_guarantee">7-Day Money-Back Guarantee • Instant Delivery</p>
       </div>
     </div>
 
     <div class="sub-footer">
       <div class="sub-footer-links">
-        <a href="#faq">Refund Policy</a>
-        <a href="mailto:support@penduclipper.com">Support</a>
-        <a href="#pricing">Terms</a>
-        <a href="#stack">Privacy</a>
+        <a href="#faq" data-i18n="sub_refund">Refund Policy</a>
+        <a href="mailto:support@penduclipper.com" data-i18n="sub_support">Support</a>
+        <a href="#pricing" data-i18n="sub_terms">Terms</a>
+        <a href="#stack" data-i18n="sub_privacy">Privacy</a>
       </div>
       <p class="sub-footer-credit">© 2026 PenduClipper</p>
-      <p class="sub-footer-disclaimer">
+      <p class="sub-footer-disclaimer" data-i18n="sub_disclaimer">
         Independent creator guide. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
       </p>
     </div>
   </footer>
+
+  <!-- First-Visit Language Selection Modal -->
+  <div class="lang-gate-backdrop" id="lang-gate" hidden role="dialog" aria-modal="true" aria-labelledby="lang-gate-title">
+    <div class="lang-gate-modal">
+      <div class="lang-gate-logo">
+        <img src="/gta6clipping/assets/punjab-logo.png" alt="PenduClipper Punjab map logo" class="brand-logo-img" />
+        <span>PenduClipper</span>
+      </div>
+      <h2 id="lang-gate-title">Choose your preferred language<br />ਆਪਣੀ ਪਸੰਦੀਦਾ ਭਾਸ਼ਾ ਚੁਣੋ</h2>
+      <p class="lang-gate-sub">You can switch languages anytime from the top-right corner.</p>
+      <div class="lang-gate-options">
+        <button type="button" class="lang-choice-card" data-choose-lang="en">
+          <span class="lang-choice-title">English</span>
+          <span class="lang-choice-sub">Continue in English</span>
+        </button>
+        <button type="button" class="lang-choice-card" data-choose-lang="pa">
+          <span class="lang-choice-title">ਪੰਜਾਬੀ</span>
+          <span class="lang-choice-sub">ਪੰਜਾਬੀ ਵਿੱਚ ਜਾਰੀ ਰੱਖੋ</span>
+        </button>
+      </div>
+    </div>
+  </div>
 
   <!-- Checkout Modal -->
   <div class="checkout-backdrop" id="checkout-modal" hidden role="dialog" aria-modal="true" aria-labelledby="checkout-title">
     <div class="checkout-modal">
       <div class="checkout-head">
         <div>
-          <p class="eyebrow" style="margin-bottom:4px">CHECKOUT</p>
-          <h2 id="checkout-title" style="font-size:22px;font-weight:700;letter-spacing:-0.02em">GTA 6 Clipping Guide</h2>
+          <p class="eyebrow" style="margin-bottom:4px" data-i18n="co_eyebrow">CHECKOUT</p>
+          <h2 id="checkout-title" style="font-size:22px;font-weight:700;letter-spacing:-0.02em" data-i18n="co_title">GTA 6 Clipping Guide</h2>
         </div>
         <button type="button" class="checkout-close" id="checkout-close" aria-label="Close checkout">✕</button>
       </div>
 
       <div class="checkout-summary-box">
         <div>
-          <div class="checkout-item-title">Complete Guide + ₹0 AI Stack</div>
-          <div class="checkout-item-sub">PDF + Notion Hub + Prompt Pack</div>
+          <div class="checkout-item-title" data-i18n="co_item">Complete Guide + ₹0 AI Stack</div>
+          <div class="checkout-item-sub" data-i18n="co_sub">PDF + Notion Hub + Prompt Pack</div>
         </div>
         <div class="checkout-price-box">
           <span class="offer-strike">₹2,000</span>
@@ -618,17 +704,17 @@
 
       <form id="checkout-form" novalidate>
         <div class="checkout-field">
-          <label for="buyer-name">Name</label>
+          <label for="buyer-name" data-i18n="co_name_label">Name</label>
           <input id="buyer-name" type="text" class="checkout-input" placeholder="Your name" required />
         </div>
 
         <div class="checkout-field">
-          <label for="buyer-email">Delivery Email</label>
+          <label for="buyer-email" data-i18n="co_email_label">Delivery Email</label>
           <input id="buyer-email" type="email" class="checkout-input" placeholder="you@example.com" required />
         </div>
 
         <div class="checkout-field">
-          <label>Payment Method</label>
+          <label data-i18n="co_pay_label">Payment Method</label>
           <div class="pay-methods" role="radiogroup" aria-label="Payment method">
             <button type="button" class="pay-method-btn is-selected" data-pay-method="UPI / GPay">UPI / GPay</button>
             <button type="button" class="pay-method-btn" data-pay-method="Card">Card</button>
@@ -636,7 +722,7 @@
           </div>
         </div>
 
-        <button type="submit" class="btn btn-primary btn-full" id="checkout-submit-btn">
+        <button type="submit" class="btn btn-primary btn-full" id="checkout-submit-btn" data-i18n="co_submit">
           Pay ₹499 &amp; Download
         </button>
 

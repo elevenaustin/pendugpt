@@ -46,9 +46,9 @@
   --muted: #8d9cb2;
   --border: rgba(255, 255, 255, 0.09);
 
-  --font-sans: "Satoshi", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-serif: "Instrument Serif", Georgia, serif;
-  --font-ui: "Inter", "Satoshi", sans-serif;
+  --font-sans: "Satoshi", "Noto Sans Gurmukhi", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", "Noto Sans Gurmukhi", Georgia, serif;
+  --font-ui: "Inter", "Noto Sans Gurmukhi", "Satoshi", sans-serif;
 
   --shadow-card: 0 22px 54px rgba(0, 0, 0, 0.52);
   --shadow-earning: 0 28px 64px rgba(0, 0, 0, 0.78), 0 10px 32px rgba(59, 130, 246, 0.16);
@@ -352,6 +352,50 @@ button {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: 10px;
+  background-color: rgba(10, 17, 32, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  gap: 2px;
+}
+
+.lang-btn {
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 7px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.is-active {
+  background-color: var(--accent);
+  color: #ffffff;
+}
+
+.mobile-lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 4px 2px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--muted);
 }
 
 .mobile-menu-btn {
@@ -708,7 +752,7 @@ button {
 }
 
 /* ==========================================================================
-   3-Step Workflow (Minimal Editorial Cards)
+   3-Step Workflow (Claude-Style Streaming & $100 USD -> INR Graphic)
    ========================================================================== */
 
 .steps-section {
@@ -722,34 +766,369 @@ button {
 }
 
 .step-card {
-  background: var(--surface);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(160deg, rgba(16, 28, 52, 0.88) 0%, rgba(10, 17, 32, 0.94) 100%);
   border: 1px solid var(--border);
-  border-radius: 18px;
-  padding: 28px;
+  border-radius: 20px;
+  padding: 20px 20px 26px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 16px;
   box-shadow: var(--shadow-card);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
 }
 
-.step-num {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 40px;
-  line-height: 1;
+.step-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 30%, rgba(59, 130, 246, 0.08) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: claudeSweep 5.5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.step-card:nth-child(2)::after { animation-delay: 1.6s; }
+.step-card:nth-child(3)::after { animation-delay: 3.2s; }
+
+.step-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-border);
+}
+
+.wf-stage {
+  position: relative;
+  height: 196px;
+  border-radius: 14px;
+  background: rgba(7, 11, 20, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  overflow: hidden;
+}
+
+.wf-step-pill {
+  align-self: flex-start;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+/* Step 1: Copy YouTube Link Animation */
+.wf-url-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(15, 25, 45, 0.9);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+}
+
+.wf-url-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wf-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 13px;
+  background: var(--accent);
+  vertical-align: middle;
+  margin-left: 2px;
+  animation: cursorBlink 1.1s steps(2) infinite;
+}
+
+.wf-copy-chip {
+  flex-shrink: 0;
+  padding: 4px 9px;
+  border-radius: 7px;
+  background: var(--accent);
+  color: #ffffff;
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  animation: softPulse 2.8s ease-in-out infinite;
+}
+
+.wf-meta-line {
+  font-size: 12px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Step 2: Free AI Clipping Stream */
+.wf-ai-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.wf-spark {
+  width: 16px;
+  height: 16px;
+  color: var(--accent);
+  animation: sparkSpin 6s linear infinite;
+}
+
+.wf-ai-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.wf-ai-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 12px;
+  color: var(--ink-soft);
+  animation: streamSlide 3.6s ease-in-out infinite;
+}
+
+.wf-ai-row:nth-child(2) { animation-delay: 0.4s; }
+.wf-ai-row:nth-child(3) { animation-delay: 0.8s; }
+
+.wf-ai-tag {
+  font-family: var(--font-ui);
+  font-size: 10.5px;
+  font-weight: 700;
   color: var(--accent);
 }
 
+/* Step 3: $100 USD -> INR Earning Graphic */
+.wf-fx-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.wf-fx-box {
+  flex: 1;
+  padding: 10px 10px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+}
+
+.wf-fx-box--inr {
+  background: rgba(59, 130, 246, 0.14);
+  border-color: rgba(59, 130, 246, 0.36);
+}
+
+.wf-fx-label {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+.wf-fx-val {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.wf-fx-arrow {
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.wf-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  height: 44px;
+  padding-top: 6px;
+}
+
+.wf-bar {
+  flex: 1;
+  border-radius: 4px 4px 2px 2px;
+  background: linear-gradient(180deg, #60a5fa 0%, #2563eb 100%);
+  transform-origin: bottom;
+  animation: barRise 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.wf-bar:nth-child(1) { height: 34%; animation-delay: 0s; opacity: 0.5; }
+.wf-bar:nth-child(2) { height: 48%; animation-delay: 0.12s; opacity: 0.62; }
+.wf-bar:nth-child(3) { height: 62%; animation-delay: 0.24s; opacity: 0.74; }
+.wf-bar:nth-child(4) { height: 78%; animation-delay: 0.36s; opacity: 0.88; }
+.wf-bar:nth-child(5) { height: 100%; animation-delay: 0.48s; }
+
+@keyframes claudeSweep {
+  0%, 55% { transform: translateX(-100%); }
+  100% { transform: translateX(120%); }
+}
+
+@keyframes cursorBlink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes softPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+@keyframes sparkSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes streamSlide {
+  0%, 100% { border-color: rgba(255, 255, 255, 0.06); }
+  50% { border-color: rgba(59, 130, 246, 0.34); }
+}
+
+@keyframes barRise {
+  0%, 100% { transform: scaleY(0.86); }
+  50% { transform: scaleY(1); }
+}
+
+.step-copy-wrap {
+  padding: 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
 .step-card h3 {
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--ink);
 }
 
 .step-card p {
-  font-size: 15px;
+  font-size: 14.5px;
   line-height: 1.55;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   First-Visit Language Selection Gate Modal
+   ========================================================================== */
+
+.lang-gate-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(5, 8, 16, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lang-gate-backdrop[hidden] {
+  display: none;
+}
+
+.lang-gate-modal {
+  width: 100%;
+  max-width: 460px;
+  background: linear-gradient(165deg, #13213c 0%, #09101d 100%);
+  border: 1px solid var(--accent-border);
+  border-radius: 22px;
+  padding: 32px 28px;
+  text-align: center;
+  box-shadow: 0 34px 86px rgba(0, 0, 0, 0.8);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.lang-gate-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.lang-gate-modal h2 {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.lang-gate-sub {
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.lang-gate-options {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.lang-choice-card {
+  padding: 18px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.lang-choice-card:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  transform: translateY(-2px);
+}
+
+.lang-choice-title {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.lang-choice-sub {
+  font-size: 12px;
   color: var(--muted);
 }
 
@@ -1630,6 +2009,10 @@ button {
     flex-direction: column;
     align-items: flex-start;
   }
+
+  .lang-gate-options {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1641,5 +2024,13 @@ button {
     opacity: 1;
     transform: none;
     transition: none;
+  }
+  .step-card::after,
+  .wf-cursor,
+  .wf-copy-chip,
+  .wf-spark,
+  .wf-ai-row,
+  .wf-bar {
+    animation: none;
   }
 }
