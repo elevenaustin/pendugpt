@@ -5,6 +5,16 @@
       "DANGEROUSLY_DEPLOY_VULNERABLE_TANSTACK_START_XSS": "1"
     }
   },
+  "rewrites": [
+    {
+      "source": "/gta6clipping",
+      "destination": "/gta6clipping/index.html"
+    },
+    {
+      "source": "/gta6clipping/",
+      "destination": "/gta6clipping/index.html"
+    }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",
