@@ -1,9 +1,175 @@
 /**
- * PenduClipper — Play-Once Video, Razorpay -> WhatsApp Checkout, Non-Repeated Sales Toast & EN/PA Switcher
+ * PenduClipper — Dual-Language Video (Play Once with Music), All-Country Phone -> Razorpay -> WhatsApp & Sales Toast
  */
 
 const RAZORPAY_KEY_ID = "rzp_live_TjWspxG8PkRKlr";
 const SUPPORT_WHATSAPP = "917717526430";
+
+const COUNTRY_CODES = [
+  ["+91", "🇮🇳 India (+91)"],
+  ["+1", "🇨🇦 Canada (+1)"],
+  ["+1", "🇺🇸 United States (+1)"],
+  ["+44", "🇬🇧 United Kingdom (+44)"],
+  ["+61", "🇦🇺 Australia (+61)"],
+  ["+971", "🇦🇪 UAE (+971)"],
+  ["+64", "🇳🇿 New Zealand (+64)"],
+  ["+65", "🇸🇬 Singapore (+65)"],
+  ["+49", "🇩🇪 Germany (+49)"],
+  ["+33", "🇫🇷 France (+33)"],
+  ["+39", "🇮🇹 Italy (+39)"],
+  ["+34", "🇪🇸 Spain (+34)"],
+  ["+93", "🇦🇫 Afghanistan (+93)"],
+  ["+355", "🇦🇱 Albania (+355)"],
+  ["+213", "🇩🇿 Algeria (+213)"],
+  ["+376", "🇦🇩 Andorra (+376)"],
+  ["+244", "🇦🇴 Angola (+244)"],
+  ["+54", "🇦🇷 Argentina (+54)"],
+  ["+374", "🇦🇲 Armenia (+374)"],
+  ["+43", "🇦🇹 Austria (+43)"],
+  ["+994", "🇦🇿 Azerbaijan (+994)"],
+  ["+973", "🇧🇭 Bahrain (+973)"],
+  ["+880", "🇧🇩 Bangladesh (+880)"],
+  ["+375", "🇧🇾 Belarus (+375)"],
+  ["+32", "🇧🇪 Belgium (+32)"],
+  ["+501", "🇧🇿 Belize (+501)"],
+  ["+229", "🇧🇯 Benin (+229)"],
+  ["+975", "🇧🇹 Bhutan (+975)"],
+  ["+591", "🇧🇴 Bolivia (+591)"],
+  ["+387", "🇧🇦 Bosnia & Herzegovina (+387)"],
+  ["+267", "🇧🇼 Botswana (+267)"],
+  ["+55", "🇧🇷 Brazil (+55)"],
+  ["+673", "🇧🇳 Brunei (+673)"],
+  ["+359", "🇧🇬 Bulgaria (+359)"],
+  ["+226", "🇧🇫 Burkina Faso (+226)"],
+  ["+257", "🇧🇮 Burundi (+257)"],
+  ["+855", "🇰🇭 Cambodia (+855)"],
+  ["+237", "🇨🇲 Cameroon (+237)"],
+  ["+238", "🇨🇻 Cape Verde (+238)"],
+  ["+236", "🇨🇫 Central African Republic (+236)"],
+  ["+235", "🇹🇩 Chad (+235)"],
+  ["+56", "🇨🇱 Chile (+56)"],
+  ["+86", "🇨🇳 China (+86)"],
+  ["+57", "🇨🇴 Colombia (+57)"],
+  ["+269", "🇰🇲 Comoros (+269)"],
+  ["+242", "🇨🇬 Congo (+242)"],
+  ["+506", "🇨🇷 Costa Rica (+506)"],
+  ["+385", "🇭🇷 Croatia (+385)"],
+  ["+53", "🇨🇺 Cuba (+53)"],
+  ["+357", "🇨🇾 Cyprus (+357)"],
+  ["+420", "🇨🇿 Czech Republic (+420)"],
+  ["+45", "🇩🇰 Denmark (+45)"],
+  ["+253", "🇩🇯 Djibouti (+253)"],
+  ["+593", "🇪🇨 Ecuador (+593)"],
+  ["+20", "🇪🇬 Egypt (+20)"],
+  ["+503", "🇸🇻 El Salvador (+503)"],
+  ["+372", "🇪🇪 Estonia (+372)"],
+  ["+251", "🇪🇹 Ethiopia (+251)"],
+  ["+679", "🇫🇯 Fiji (+679)"],
+  ["+358", "🇫🇮 Finland (+358)"],
+  ["+241", "🇬🇦 Gabon (+241)"],
+  ["+220", "🇬🇲 Gambia (+220)"],
+  ["+995", "🇬🇪 Georgia (+995)"],
+  ["+233", "🇬🇭 Ghana (+233)"],
+  ["+30", "🇬🇷 Greece (+30)"],
+  ["+502", "🇬🇹 Guatemala (+502)"],
+  ["+224", "🇬🇳 Guinea (+224)"],
+  ["+592", "🇬🇾 Guyana (+592)"],
+  ["+509", "🇭🇹 Haiti (+509)"],
+  ["+504", "🇭🇳 Honduras (+504)"],
+  ["+852", "🇭🇰 Hong Kong (+852)"],
+  ["+36", "🇭🇺 Hungary (+36)"],
+  ["+354", "🇮🇸 Iceland (+354)"],
+  ["+62", "🇮🇩 Indonesia (+62)"],
+  ["+98", "🇮🇷 Iran (+98)"],
+  ["+964", "🇮🇶 Iraq (+964)"],
+  ["+353", "🇮🇪 Ireland (+353)"],
+  ["+972", "🇮🇱 Israel (+972)"],
+  ["+81", "🇯🇵 Japan (+81)"],
+  ["+962", "🇯🇴 Jordan (+962)"],
+  ["+7", "🇰🇿 Kazakhstan (+7)"],
+  ["+254", "🇰🇪 Kenya (+254)"],
+  ["+965", "🇰🇼 Kuwait (+965)"],
+  ["+996", "🇰🇬 Kyrgyzstan (+996)"],
+  ["+856", "🇱🇦 Laos (+856)"],
+  ["+371", "🇱🇻 Latvia (+371)"],
+  ["+961", "🇱🇧 Lebanon (+961)"],
+  ["+266", "🇱🇸 Lesotho (+266)"],
+  ["+231", "🇱🇷 Liberia (+231)"],
+  ["+218", "🇱🇾 Libya (+218)"],
+  ["+423", "🇱🇮 Liechtenstein (+423)"],
+  ["+370", "🇱🇹 Lithuania (+370)"],
+  ["+352", "🇱🇺 Luxembourg (+352)"],
+  ["+853", "🇲🇴 Macau (+853)"],
+  ["+261", "🇲🇬 Madagascar (+261)"],
+  ["+265", "🇲🇼 Malawi (+265)"],
+  ["+60", "🇲🇾 Malaysia (+60)"],
+  ["+960", "🇲🇻 Maldives (+960)"],
+  ["+223", "🇲🇱 Mali (+223)"],
+  ["+356", "🇲🇹 Malta (+356)"],
+  ["+222", "🇲🇷 Mauritania (+222)"],
+  ["+230", "🇲🇺 Mauritius (+230)"],
+  ["+52", "🇲🇽 Mexico (+52)"],
+  ["+373", "🇲🇩 Moldova (+373)"],
+  ["+377", "🇲🇨 Monaco (+377)"],
+  ["+976", "🇲🇳 Mongolia (+976)"],
+  ["+382", "🇲🇪 Montenegro (+382)"],
+  ["+212", "🇲🇦 Morocco (+212)"],
+  ["+258", "🇲🇿 Mozambique (+258)"],
+  ["+95", "🇲🇲 Myanmar (+95)"],
+  ["+264", "🇳🇦 Namibia (+264)"],
+  ["+977", "🇳🇵 Nepal (+977)"],
+  ["+31", "🇳🇱 Netherlands (+31)"],
+  ["+505", "🇳🇮 Nicaragua (+505)"],
+  ["+227", "🇳🇪 Niger (+227)"],
+  ["+234", "🇳🇬 Nigeria (+234)"],
+  ["+47", "🇳🇴 Norway (+47)"],
+  ["+968", "🇴🇲 Oman (+968)"],
+  ["+92", "🇵🇰 Pakistan (+92)"],
+  ["+507", "🇵🇦 Panama (+507)"],
+  ["+675", "🇵🇬 Papua New Guinea (+675)"],
+  ["+595", "🇵🇾 Paraguay (+595)"],
+  ["+51", "🇵🇪 Peru (+51)"],
+  ["+63", "🇵🇭 Philippines (+63)"],
+  ["+48", "🇵🇱 Poland (+48)"],
+  ["+351", "🇵🇹 Portugal (+351)"],
+  ["+974", "🇶🇦 Qatar (+974)"],
+  ["+40", "🇷🇴 Romania (+40)"],
+  ["+7", "🇷🇺 Russia (+7)"],
+  ["+250", "🇷🇼 Rwanda (+250)"],
+  ["+966", "🇸🇦 Saudi Arabia (+966)"],
+  ["+221", "🇸🇳 Senegal (+221)"],
+  ["+381", "🇷🇸 Serbia (+381)"],
+  ["+248", "🇸🇨 Seychelles (+248)"],
+  ["+232", "🇸🇱 Sierra Leone (+232)"],
+  ["+421", "🇸🇰 Slovakia (+421)"],
+  ["+386", "🇸🇮 Slovenia (+386)"],
+  ["+252", "🇸🇴 Somalia (+252)"],
+  ["+27", "🇿🇦 South Africa (+27)"],
+  ["+82", "🇰🇷 South Korea (+82)"],
+  ["+94", "🇱🇰 Sri Lanka (+94)"],
+  ["+249", "🇸🇩 Sudan (+249)"],
+  ["+597", "🇸🇷 Suriname (+597)"],
+  ["+46", "🇸🇪 Sweden (+46)"],
+  ["+41", "🇨🇭 Switzerland (+41)"],
+  ["+963", "🇸🇾 Syria (+963)"],
+  ["+886", "🇹🇼 Taiwan (+886)"],
+  ["+992", "🇹🇯 Tajikistan (+992)"],
+  ["+255", "🇹🇿 Tanzania (+255)"],
+  ["+66", "🇹🇭 Thailand (+66)"],
+  ["+228", "🇹🇬 Togo (+228)"],
+  ["+216", "🇹🇳 Tunisia (+216)"],
+  ["+90", "🇹🇷 Turkey (+90)"],
+  ["+993", "🇹🇲 Turkmenistan (+993)"],
+  ["+256", "🇺🇬 Uganda (+256)"],
+  ["+380", "🇺🇦 Ukraine (+380)"],
+  ["+598", "🇺🇾 Uruguay (+598)"],
+  ["+998", "🇺🇿 Uzbekistan (+998)"],
+  ["+58", "🇻🇪 Venezuela (+58)"],
+  ["+84", "🇻🇳 Vietnam (+84)"],
+  ["+967", "🇾🇪 Yemen (+967)"],
+  ["+260", "🇿🇲 Zambia (+260)"],
+  ["+263", "🇿🇼 Zimbabwe (+263)"],
+];
 
 const TRANSLATIONS = {
   en: {
@@ -23,7 +189,7 @@ const TRANSLATIONS = {
     hero_price_now: "₹499 one-time payment",
     hero_price_access: "• Lifetime access",
     vid_play: "Watch Guide Video",
-    vid_unmute: "🔊 Tap to Play with Sound",
+    vid_unmute: "🔊 Tap for Music & Sound",
     under_1: "Complete Punjabi Clipping Guide",
     under_2: "PC, Laptop & Mobile Friendly",
     under_3: "Instant Access After ₹499 Payment",
@@ -157,12 +323,12 @@ const TRANSLATIONS = {
     co_title: "GTA 6 Clipping Guide in Punjabi",
     co_item: "Full Punjabi Guide + ₹0 AI Stack",
     co_sub: "Lifetime Access • Zero Monthly Fees",
-    co_name_label: "Full Name",
-    co_mobile_label: "WhatsApp / Mobile Number",
-    co_email_label: "Delivery Email",
-    co_pay_label: "Payment Method (via Razorpay)",
-    co_submit: "Join Now — Pay ₹499 via Razorpay",
-    co_err: "Please enter your name, a valid 10-digit WhatsApp number, and email address.",
+    co_mobile_label: "WhatsApp / Phone Number",
+    co_submit: "Proceed to Pay ₹499",
+    co_retry_title: "Payment window closed before completion",
+    co_retry_sub: "No amount was charged. Click below to open the payment page again.",
+    co_retry_btn: "Do Payment Again — ₹499",
+    co_err: "Please enter a valid phone number (10 digits for India).",
   },
 
   pa: {
@@ -182,7 +348,7 @@ const TRANSLATIONS = {
     hero_price_now: "₹499 ਇੱਕ ਵਾਰ ਭੁਗਤਾਨ",
     hero_price_access: "• ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ",
     vid_play: "ਗਾਈਡ ਵੀਡੀਓ ਦੇਖੋ",
-    vid_unmute: "🔊 ਆਵਾਜ਼ ਨਾਲ ਚਲਾਓ",
+    vid_unmute: "🔊 ਆਵਾਜ਼ ਤੇ ਮਿਊਜ਼ਿਕ ਨਾਲ ਚਲਾਓ",
     under_1: "ਪੰਜਾਬੀ ਵਿੱਚ ਪੂਰੀ ਕਲਿੱਪਿੰਗ ਗਾਈਡ",
     under_2: "PC, ਲੈਪਟਾਪ ਤੇ ਮੋਬਾਈਲ ’ਤੇ ਚੱਲੇ",
     under_3: "₹499 ਭੁਗਤਾਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਐਕਸੈਸ",
@@ -316,20 +482,22 @@ const TRANSLATIONS = {
     co_title: "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ (ਪੰਜਾਬੀ)",
     co_item: "ਪੂਰੀ ਪੰਜਾਬੀ ਗਾਈਡ + ₹0 AI ਸਟੈਕ",
     co_sub: "ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ • ਕੋਈ ਮਹੀਨਾਵਾਰ ਫ਼ੀਸ ਨਹੀਂ",
-    co_name_label: "ਪੂਰਾ ਨਾਮ",
-    co_mobile_label: "WhatsApp / ਮੋਬਾਈਲ ਨੰਬਰ",
-    co_email_label: "ਡਿਲੀਵਰੀ ਈਮੇਲ",
-    co_pay_label: "ਭੁਗਤਾਨ ਤਰੀਕਾ (Razorpay ਰਾਹੀਂ)",
-    co_submit: "ਹੁਣੇ ਸ਼ਾਮਲ ਹੋਵੋ — ₹499 ਭਰੋ (Razorpay)",
-    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਮ, ਸਹੀ 10-ਅੰਕਾਂ ਵਾਲਾ WhatsApp ਨੰਬਰ ਅਤੇ ਈਮੇਲ ਭਰੋ।",
+    co_mobile_label: "WhatsApp / ਫ਼ੋਨ ਨੰਬਰ",
+    co_submit: "₹499 ਭੁਗਤਾਨ ਲਈ ਅੱਗੇ ਵਧੋ",
+    co_retry_title: "ਭੁਗਤਾਨ ਪੂਰਾ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਵਿੰਡੋ ਬੰਦ ਹੋ ਗਈ",
+    co_retry_sub: "ਕੋਈ ਪੈਸੇ ਨਹੀਂ ਕੱਟੇ ਗਏ। ਭੁਗਤਾਨ ਪੇਜ ਦੁਬਾਰਾ ਖੋਲ੍ਹਣ ਲਈ ਹੇਠਾਂ ਕਲਿੱਕ ਕਰੋ।",
+    co_retry_btn: "ਦੁਬਾਰਾ ਭੁਗਤਾਨ ਕਰੋ — ₹499",
+    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਫ਼ੋਨ ਨੰਬਰ ਭਰੋ (ਭਾਰਤ ਲਈ 10 ਅੰਕ)।",
   },
 };
 
 let activeLang = "en";
+let videoControlsApi = null;
 
 document.addEventListener("DOMContentLoaded", () => {
+  videoControlsApi = initHeroVideo();
   initLanguageSystem();
-  initHeroVideo();
+  initCountryCodes();
   initWordReveals();
   initFadeReveals();
   initHorizontalMarquees();
@@ -350,7 +518,7 @@ function initLanguageSystem() {
 
   const saved = window.localStorage.getItem("penduclipper_lang");
   if (saved === "en" || saved === "pa") {
-    applyLanguage(saved, false);
+    applyLanguage(saved, false, false);
   } else if (gate) {
     gate.removeAttribute("hidden");
     document.body.style.overflow = "hidden";
@@ -359,7 +527,7 @@ function initLanguageSystem() {
   chooseBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const lang = btn.dataset.chooseLang === "pa" ? "pa" : "en";
-      applyLanguage(lang, true);
+      applyLanguage(lang, true, true);
       if (gate) {
         gate.setAttribute("hidden", "");
         document.body.style.overflow = "";
@@ -370,12 +538,12 @@ function initLanguageSystem() {
   switchBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       const lang = btn.dataset.setLang === "pa" ? "pa" : "en";
-      applyLanguage(lang, true);
+      applyLanguage(lang, true, true);
     });
   });
 }
 
-function applyLanguage(lang, persist) {
+function applyLanguage(lang, persist, playWithSoundGesture = false) {
   activeLang = lang;
   const dict = TRANSLATIONS[lang] || TRANSLATIONS.en;
   document.documentElement.lang = lang === "pa" ? "pa" : "en";
@@ -404,47 +572,109 @@ function applyLanguage(lang, persist) {
       }
     }
   });
+
+  videoControlsApi?.setLanguageVideo(lang, playWithSoundGesture);
 }
 
 /* --------------------------------------------------------------------------
-   1. Hero Video: Autoplay Once -> Pause -> Play Only on User Button Click
+   1. Hero Video: Language-Matched Source, Play Once With Music -> Pause -> Click Play
    -------------------------------------------------------------------------- */
 function initHeroVideo() {
   const video = document.getElementById("hero-video");
+  const source = document.getElementById("hero-video-src");
   const overlay = document.getElementById("video-overlay-ctrl");
   const playBtn = document.getElementById("video-play-btn");
   const soundBtn = document.getElementById("video-sound-btn");
-  if (!video || !overlay || !playBtn) return;
+  if (!video || !source || !overlay || !playBtn) return null;
 
-  let userUnlocked = false;
+  const baseAssetPrefix = (document.querySelector('link[rel="icon"]')?.getAttribute("href") || "assets/punjab-logo.png")
+    .replace(/punjab-logo\.png.*$/, "");
 
-  // Autoplay muted once on load; if browser blocks autoplay, show the Play button overlay
-  video.muted = true;
-  video.controls = false;
-  const playPromise = video.play();
-  if (playPromise && typeof playPromise.catch === "function") {
-    playPromise.catch(() => {
-      if (soundBtn) soundBtn.setAttribute("hidden", "");
-      overlay.removeAttribute("hidden");
-    });
+  let currentVideoKey = "";
+  let userTriggered = false;
+
+  function getMediaForLang(lang) {
+    if (lang === "en") {
+      return {
+        src: `${baseAssetPrefix}gta6-clipping-guide-16x9-hi.mp4`,
+        poster: `${baseAssetPrefix}gta6-clipping-guide-16x9-hi-cover.jpg`,
+      };
+    }
+    return {
+      src: `${baseAssetPrefix}gta6-clipping-guide-16x9.mp4`,
+      poster: `${baseAssetPrefix}gta6-clipping-guide-16x9-cover.jpg`,
+    };
   }
 
-  // Once the initial autoplay finishes, pause and wait for the user's explicit click
+  function tryPlayOnce(withSoundGesture) {
+    video.loop = false;
+    video.controls = false;
+    video.currentTime = 0;
+
+    if (withSoundGesture) {
+      video.muted = false;
+      video.volume = 1;
+      overlay.setAttribute("hidden", "");
+      if (soundBtn) soundBtn.setAttribute("hidden", "");
+      const p = video.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => {
+          video.muted = true;
+          video.play().then(() => {
+            if (soundBtn) soundBtn.removeAttribute("hidden");
+          }).catch(() => {
+            overlay.removeAttribute("hidden");
+          });
+        });
+      }
+    } else {
+      // On reload without a click gesture, try unmuted first; fallback cleanly to muted + sound badge
+      video.muted = false;
+      video.volume = 1;
+      const p = video.play();
+      if (p && typeof p.catch === "function") {
+        p.catch(() => {
+          video.muted = true;
+          video.play().then(() => {
+            if (soundBtn) soundBtn.removeAttribute("hidden");
+          }).catch(() => {
+            overlay.removeAttribute("hidden");
+          });
+        });
+      }
+    }
+  }
+
+  function setLanguageVideo(lang, fromUserGesture) {
+    const media = getMediaForLang(lang);
+    const changed = currentVideoKey !== media.src;
+    if (changed) {
+      currentVideoKey = media.src;
+      video.poster = media.poster;
+      source.src = media.src;
+      video.load();
+    }
+
+    // Only auto-start on initial load or when user explicitly picks/switches language
+    const gateVisible = !document.getElementById("lang-gate")?.hasAttribute("hidden");
+    if (!gateVisible || fromUserGesture) {
+      tryPlayOnce(fromUserGesture);
+    }
+  }
+
+  // Pause automatically when the single initial play finishes; wait for explicit button click
   video.addEventListener("ended", () => {
     video.pause();
-    if (!userUnlocked) {
-      video.controls = false;
-      if (soundBtn) soundBtn.setAttribute("hidden", "");
-      overlay.removeAttribute("hidden");
-    } else {
-      overlay.removeAttribute("hidden");
-    }
+    video.controls = false;
+    if (soundBtn) soundBtn.setAttribute("hidden", "");
+    overlay.removeAttribute("hidden");
   });
 
   function startUserPlayback() {
-    userUnlocked = true;
+    userTriggered = true;
     video.currentTime = 0;
     video.muted = false;
+    video.volume = 1;
     video.controls = true;
     overlay.setAttribute("hidden", "");
     if (soundBtn) soundBtn.setAttribute("hidden", "");
@@ -453,10 +683,24 @@ function initHeroVideo() {
 
   playBtn.addEventListener("click", startUserPlayback);
   soundBtn?.addEventListener("click", startUserPlayback);
+
+  return { setLanguageVideo };
 }
 
 /* --------------------------------------------------------------------------
-   2. Word-by-Word Staggered Scroll Reveals
+   2. Populate All Country Codes
+   -------------------------------------------------------------------------- */
+function initCountryCodes() {
+  const select = document.getElementById("buyer-code");
+  if (!select) return;
+  select.innerHTML = COUNTRY_CODES.map(
+    ([code, label]) => `<option value="${code}">${escapeHtml(label)}</option>`
+  ).join("");
+  select.value = "+91";
+}
+
+/* --------------------------------------------------------------------------
+   3. Word-by-Word Staggered Scroll Reveals
    -------------------------------------------------------------------------- */
 function prepareWordRevealElement(heading, forceVisible = false) {
   const reducedMotion = forceVisible || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -549,7 +793,7 @@ function initFadeReveals() {
 }
 
 /* --------------------------------------------------------------------------
-   3. WAAPI Infinite Horizontal Marquee (Free Tool Ticker)
+   4. WAAPI Infinite Horizontal Marquee (Free Tool Ticker)
    -------------------------------------------------------------------------- */
 function initHorizontalMarquees() {
   const containers = document.querySelectorAll("[data-marquee-speed]");
@@ -634,7 +878,7 @@ function initHorizontalMarquees() {
 }
 
 /* --------------------------------------------------------------------------
-   4. FAQ Accordion
+   5. FAQ Accordion
    -------------------------------------------------------------------------- */
 function initFaqAccordions() {
   const triggers = document.querySelectorAll(".faq-trigger");
@@ -651,7 +895,7 @@ function initFaqAccordions() {
 }
 
 /* --------------------------------------------------------------------------
-   5. Mobile Navigation Drawer
+   6. Mobile Navigation Drawer
    -------------------------------------------------------------------------- */
 function initMobileNav() {
   const btn = document.getElementById("mobile-menu-btn");
@@ -682,7 +926,7 @@ function initMobileNav() {
 }
 
 /* --------------------------------------------------------------------------
-   6. Active Nav Pill State on Scroll
+   7. Active Nav Pill State on Scroll
    -------------------------------------------------------------------------- */
 function initActiveNavTracking() {
   const sectionIds = ["top", "services", "included", "reviews", "stack", "pricing"];
@@ -708,25 +952,27 @@ function initActiveNavTracking() {
 }
 
 /* --------------------------------------------------------------------------
-   7. Razorpay ₹499 Checkout -> WhatsApp Confirmation Redirect
+   8. Phone-Only Join Modal -> Clear Razorpay Page -> Retry Button -> WhatsApp
    -------------------------------------------------------------------------- */
 function initCheckoutModal() {
   const modal = document.getElementById("checkout-modal");
   const closeBtn = document.getElementById("checkout-close");
   const openBtns = document.querySelectorAll("[data-open-checkout]");
   const form = document.getElementById("checkout-form");
+  const submitBtn = document.getElementById("checkout-submit-btn");
+  const retryBox = document.getElementById("checkout-retry-box");
+  const retryBtn = document.getElementById("checkout-retry-btn");
   const statusBox = document.getElementById("checkout-status");
-  const payBtns = document.querySelectorAll("[data-pay-method]");
 
   if (!modal || !form) return;
 
-  let selectedMethod = "UPI / GPay";
+  let lastPhone = { code: "+91", rawMobile: "" };
 
   function openModal() {
     modal.removeAttribute("hidden");
     document.body.style.overflow = "hidden";
     statusBox.setAttribute("hidden", "");
-    document.getElementById("buyer-name")?.focus();
+    document.getElementById("buyer-mobile")?.focus();
   }
 
   function closeModal() {
@@ -735,7 +981,11 @@ function initCheckoutModal() {
   }
 
   openBtns.forEach((btn) => {
-    btn.addEventListener("click", openModal);
+    btn.addEventListener("click", () => {
+      retryBox?.setAttribute("hidden", "");
+      submitBtn?.removeAttribute("hidden");
+      openModal();
+    });
   });
 
   closeBtn?.addEventListener("click", closeModal);
@@ -750,15 +1000,7 @@ function initCheckoutModal() {
     }
   });
 
-  payBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      payBtns.forEach((b) => b.classList.remove("is-selected"));
-      btn.classList.add("is-selected");
-      selectedMethod = btn.dataset.payMethod || "UPI / GPay";
-    });
-  });
-
-  function buildWhatsAppConfirmationUrl({ name, phone, email, paymentId, method }) {
+  function buildWhatsAppConfirmationUrl({ phone, paymentId }) {
     const timeStr = new Date().toLocaleString("en-IN", {
       dateStyle: "medium",
       timeStyle: "short",
@@ -767,21 +1009,32 @@ function initCheckoutModal() {
 
     const msg =
       `✅ *PenduClipper — GTA 6 Clipping Guide Payment Confirmed* ✅\n\n` +
-      `👤 *Name:* ${name}\n` +
-      `📱 *WhatsApp Number:* ${phone}\n` +
-      `📧 *Email:* ${email}\n` +
+      `📱 *WhatsApp / Phone Number:* ${phone}\n` +
       `💳 *Amount Paid:* ₹499 (One-Time Offer — Slashed from ₹2,000)\n` +
-      `🏦 *Payment Method:* ${method}\n` +
       `🆔 *Razorpay Payment ID:* ${paymentId}\n` +
       `📅 *Date & Time:* ${timeStr}\n` +
-      `📚 *Product:* GTA 6 Clipping Guide in Punjabi + Free AI Tools Stack\n\n` +
+      `📚 *Product:* GTA 6 Clipping Guide (${activeLang === "pa" ? "Punjabi" : "English"}) + Free AI Tools Stack\n\n` +
       `Please send my instant guide access and 24/7 AI setup support link!`;
 
     return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(msg)}`;
   }
 
+  function showPaymentRetry(reasonText) {
+    openModal();
+    if (retryBox) {
+      const subEl = document.getElementById("checkout-retry-sub");
+      if (subEl && reasonText) subEl.textContent = reasonText;
+      retryBox.removeAttribute("hidden");
+    }
+    submitBtn?.setAttribute("hidden", "");
+  }
+
   function handlePaymentSuccess(details) {
+    openModal();
+    retryBox?.setAttribute("hidden", "");
+    submitBtn?.setAttribute("hidden", "");
     const waUrl = buildWhatsAppConfirmationUrl(details);
+
     statusBox.innerHTML =
       `<strong>Payment Confirmed (${escapeHtml(details.paymentId)})!</strong><br/>` +
       `Redirecting you to WhatsApp with your receipt for instant guide delivery...` +
@@ -793,48 +1046,37 @@ function initCheckoutModal() {
     }, 1500);
   }
 
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const name = (document.getElementById("buyer-name")?.value || "").trim();
-    const code = document.getElementById("buyer-code")?.value || "+91";
-    const rawMobile = (document.getElementById("buyer-mobile")?.value || "").replace(/\D/g, "");
-    const email = (document.getElementById("buyer-email")?.value || "").trim();
-    const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
-
-    if (!name || rawMobile.length < 8 || !email || !email.includes("@")) {
-      statusBox.textContent = dict.co_err;
+  function launchRazorpay(code, rawMobile) {
+    if (typeof window.Razorpay !== "function") {
+      statusBox.textContent = "Unable to load Razorpay payment page. Please check your internet connection and retry.";
       statusBox.removeAttribute("hidden");
       return;
     }
 
     const fullPhone = `${code}${rawMobile}`;
+    const displayPhone = `${code} ${rawMobile}`;
 
-    if (typeof window.Razorpay !== "function") {
-      statusBox.textContent = "Unable to load Razorpay Checkout. Please check your internet connection and try again.";
-      statusBox.removeAttribute("hidden");
-      return;
-    }
+    // Hide our checkout backdrop so Razorpay's payment page displays clearly on top
+    closeModal();
 
     const options = {
       key: RAZORPAY_KEY_ID,
       amount: 49900,
       currency: "INR",
       name: "PenduClipper",
-      description: "GTA 6 Clipping Guide in Punjabi (One-Time ₹499)",
+      description: "GTA 6 Clipping Guide (One-Time ₹499)",
       image: document.querySelector('link[rel="icon"]')?.href || "assets/punjab-logo.png",
       prefill: {
-        name,
-        email,
         contact: fullPhone,
       },
       notes: {
-        product: "PenduClipper GTA 6 Clipping Guide in Punjabi",
-        whatsapp: `${code} ${rawMobile}`,
-        preferred_method: selectedMethod,
+        product: "PenduClipper GTA 6 Clipping Guide",
+        whatsapp: displayPhone,
+        language: activeLang,
       },
       theme: {
         color: "#3b82f6",
-        backdrop_color: "rgba(5, 8, 16, 0.85)",
+        backdrop_color: "rgba(5, 8, 16, 0.88)",
       },
       config: {
         display: {
@@ -863,20 +1105,20 @@ function initCheckoutModal() {
         },
       },
       modal: {
-        confirm_close: true,
+        confirm_close: false,
+        backdropclose: true,
+        escape: true,
+        handleback: true,
         ondismiss: () => {
-          statusBox.textContent = "Payment cancelled. Click above anytime to complete your ₹499 enrollment.";
-          statusBox.removeAttribute("hidden");
+          const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
+          showPaymentRetry(dict.co_retry_sub);
         },
       },
       handler: (response) => {
         const payId = response?.razorpay_payment_id || `pay_${Date.now().toString(36)}`;
         handlePaymentSuccess({
-          name,
-          phone: `${code} ${rawMobile}`,
-          email,
+          phone: displayPhone,
           paymentId: payId,
-          method: selectedMethod,
         });
       },
     };
@@ -884,20 +1126,45 @@ function initCheckoutModal() {
     try {
       const rzp = new window.Razorpay(options);
       rzp.on("payment.failed", (resp) => {
-        const reason = resp?.error?.description || "Payment failed. Please try another UPI app or card.";
-        statusBox.textContent = reason;
-        statusBox.removeAttribute("hidden");
+        const reason = resp?.error?.description || "Payment was not completed. Click below to try again.";
+        showPaymentRetry(reason);
       });
       rzp.open();
     } catch (err) {
-      statusBox.textContent = "Razorpay popup could not open. Please disable popup blockers and retry.";
+      showPaymentRetry("Could not open the Razorpay payment page. Click below to try again.");
+    }
+  }
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const code = document.getElementById("buyer-code")?.value || "+91";
+    const rawMobile = (document.getElementById("buyer-mobile")?.value || "").replace(/\D/g, "");
+    const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
+
+    const valid = code === "+91" ? rawMobile.length === 10 : rawMobile.length >= 7 && rawMobile.length <= 15;
+    if (!valid) {
+      statusBox.textContent = dict.co_err;
       statusBox.removeAttribute("hidden");
+      return;
+    }
+
+    statusBox.setAttribute("hidden", "");
+    lastPhone = { code, rawMobile };
+    launchRazorpay(code, rawMobile);
+  });
+
+  retryBtn?.addEventListener("click", () => {
+    if (lastPhone.rawMobile) {
+      launchRazorpay(lastPhone.code, lastPhone.rawMobile);
+    } else {
+      retryBox?.setAttribute("hidden", "");
+      submitBtn?.removeAttribute("hidden");
     }
   });
 }
 
 /* --------------------------------------------------------------------------
-   8. Random Non-Repeated Buyer Notification Popup Toast
+   9. Random Non-Repeated Buyer Notification Popup Toast
    -------------------------------------------------------------------------- */
 function initSalesToast() {
   const toast = document.getElementById("sales-toast");
@@ -923,7 +1190,6 @@ function initSalesToast() {
     { name: "Navdeep Kaur", city: "Sangrur", initials: "NK" },
   ];
 
-  // Fisher-Yates shuffle so no buyer repeats until the full deck completes
   function shuffle(arr) {
     const copy = arr.slice();
     for (let i = copy.length - 1; i > 0; i -= 1) {

@@ -2238,7 +2238,7 @@ button {
 
 .phone-row {
   display: grid;
-  grid-template-columns: 96px 1fr;
+  grid-template-columns: 152px 1fr;
   gap: 8px;
 }
 
@@ -2247,17 +2247,37 @@ button {
   padding: 0 10px;
   border-radius: 10px;
   border: 1px solid var(--border);
-  background: rgba(7, 11, 20, 0.9);
+  background: rgba(7, 11, 20, 0.92);
   color: var(--ink);
   font-family: inherit;
-  font-size: 13.5px;
+  font-size: 13px;
 }
 
-.pay-methods {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
-  margin-bottom: 18px;
+.checkout-retry-box {
+  margin-top: 14px;
+  padding: 16px;
+  border-radius: 14px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.34);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+}
+
+.checkout-retry-box[hidden] {
+  display: none;
+}
+
+.checkout-retry-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: #fca5a5;
+}
+
+.checkout-retry-sub {
+  font-size: 12.5px;
+  color: var(--muted);
 }
 
 .wa-btn {

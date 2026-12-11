@@ -135,19 +135,17 @@
         </div>
       </div>
 
-      <!-- Landscape Video with Outer Frame Overlay Glow (Autoplays Once -> Pauses -> Play on Click) -->
+      <!-- Landscape Video with Outer Frame Overlay Glow (Plays Once with Music -> Pauses -> Play on Click) -->
       <div class="hero-video-wrap reveal-fade">
         <div class="hero-video-frame">
           <video
             id="hero-video"
-            autoplay
-            muted
             playsinline
             preload="auto"
-            poster="/gta6clipping/assets/gta6-clipping-guide-16x9-cover.jpg"
-            aria-label="GTA 6 Clipping Guide in Punjabi preview video"
+            poster="/gta6clipping/assets/gta6-clipping-guide-16x9-hi-cover.jpg"
+            aria-label="GTA 6 Clipping Guide preview video"
           >
-            <source src="/gta6clipping/assets/gta6-clipping-guide-16x9.mp4" type="video/mp4" />
+            <source id="hero-video-src" src="/gta6clipping/assets/gta6-clipping-guide-16x9-hi.mp4" type="video/mp4" />
           </video>
 
           <div class="video-overlay-ctrl" id="video-overlay-ctrl" hidden>
@@ -157,8 +155,8 @@
             </button>
           </div>
 
-          <button type="button" class="video-sound-badge" id="video-sound-btn">
-            <span data-i18n="vid_unmute">🔊 Tap to Play with Sound</span>
+          <button type="button" class="video-sound-badge" id="video-sound-btn" hidden>
+            <span data-i18n="vid_unmute">🔊 Tap for Music &amp; Sound</span>
           </button>
         </div>
       </div>
@@ -742,41 +740,26 @@
 
       <form id="checkout-form" novalidate>
         <div class="checkout-field">
-          <label for="buyer-name" data-i18n="co_name_label">Full Name</label>
-          <input id="buyer-name" type="text" class="checkout-input" placeholder="Your name" required />
-        </div>
-
-        <div class="checkout-field">
-          <label for="buyer-mobile" data-i18n="co_mobile_label">WhatsApp / Mobile Number</label>
+          <label for="buyer-mobile" data-i18n="co_mobile_label">WhatsApp / Phone Number</label>
           <div class="phone-row">
             <select id="buyer-code" class="checkout-select" aria-label="Country code">
-              <option value="+91">🇮🇳 +91</option>
-              <option value="+1">🇨🇦 +1</option>
-              <option value="+44">🇬🇧 +44</option>
-              <option value="+61">🇦🇺 +61</option>
-              <option value="+971">🇦🇪 +971</option>
+              <option value="+91">🇮🇳 India (+91)</option>
             </select>
-            <input id="buyer-mobile" type="tel" inputmode="numeric" maxlength="10" class="checkout-input" placeholder="10-digit WhatsApp number" required />
-          </div>
-        </div>
-
-        <div class="checkout-field">
-          <label for="buyer-email" data-i18n="co_email_label">Delivery Email</label>
-          <input id="buyer-email" type="email" class="checkout-input" placeholder="you@example.com" required />
-        </div>
-
-        <div class="checkout-field">
-          <label data-i18n="co_pay_label">Payment Method (via Razorpay)</label>
-          <div class="pay-methods" role="radiogroup" aria-label="Payment method">
-            <button type="button" class="pay-method-btn is-selected" data-pay-method="UPI / GPay">UPI / GPay</button>
-            <button type="button" class="pay-method-btn" data-pay-method="Card">Card</button>
-            <button type="button" class="pay-method-btn" data-pay-method="NetBanking">NetBanking</button>
+            <input id="buyer-mobile" type="tel" inputmode="numeric" maxlength="15" class="checkout-input" placeholder="Enter phone number" required />
           </div>
         </div>
 
         <button type="submit" class="btn btn-primary btn-full" id="checkout-submit-btn" data-i18n="co_submit">
-          Join Now — Pay ₹499 via Razorpay
+          Proceed to Pay ₹499
         </button>
+
+        <div class="checkout-retry-box" id="checkout-retry-box" hidden>
+          <p class="checkout-retry-title" id="checkout-retry-title" data-i18n="co_retry_title">Payment window closed before completion</p>
+          <p class="checkout-retry-sub" id="checkout-retry-sub" data-i18n="co_retry_sub">No amount was charged. Click below to open the payment page again.</p>
+          <button type="button" class="btn btn-primary btn-full" id="checkout-retry-btn" data-i18n="co_retry_btn">
+            Do Payment Again — ₹499
+          </button>
+        </div>
 
         <div class="checkout-status" id="checkout-status" hidden></div>
       </form>
