@@ -181,59 +181,54 @@ const TRANSLATIONS = {
     nav_pricing: "Pricing",
     nav_cta: "Join Now — ₹499",
 
-    hero_eyebrow: "ZERO PAID AI TOOLS",
+    hero_eyebrow: "ZERO PAID AI TOOLS • 100% FREE CREATOR STACK",
     hero_title: '<span class="title-line">GTA 6 Clipping Guide</span><span class="title-line"><em class="serif-italic">in Punjabi.</em></span>',
-    hero_subtitle: "Learn step-by-step how to turn long GTA 6 YouTube videos into viral Shorts & Reels using 100% free AI tools—no monthly subscriptions.",
     hero_cta_primary: "Join Now — ₹499",
-    hero_cta_secondary: "What’s Included",
     hero_price_now: "₹499 one-time payment",
     hero_price_access: "• Lifetime access",
     vid_play: "Watch Guide Video",
     vid_unmute: "🔊 Tap for Music & Sound",
-    under_1: "Complete Punjabi Clipping Guide",
-    under_2: "PC, Laptop & Mobile Friendly",
-    under_3: "Instant Access After ₹499 Payment",
-    tools_label: "Built around 100% free creator & AI tools",
 
     wf_eyebrow: "COMPLETE WORKFLOW",
     wf_heading: 'A complete workflow to clip <em class="serif-italic">GTA 6</em> without paying monthly <em class="serif-italic">AI bills.</em>',
     s1_pill: "Step 01",
-    s1_chip: "Copy",
-    s1_meta: "Long GTA 6 YouTube Link Copied ✓",
-    s1_title: "Copy a GTA 6 Long Video Link",
-    s1_desc: "Pick any trending GTA 6 trailer, breakdown, or creator livestream on YouTube and copy its long video URL in one click.",
+    s1_title: "Copy a GTA 6 Video Link",
+    s1_desc: "Pick any trending GTA 6 trailer or livestream and copy its URL.",
 
     s2_pill: "Step 02",
-    s2_stream: "Making viral Shorts with ₹0 AI tools...",
-    s2_r1: "Whisper + Gemini Viral Hooks",
-    s2_free: "Free",
-    s2_r2: "Auto-SRT + 9:16 Viral Short",
-    s2_ready: "Ready",
-    s2_title: "Use the Free Clipping Tool to Make Viral Shorts",
-    s2_desc: "Use the free AI tools taught in the guide to auto-find viral moments, add animated SRT captions, and export 9:16 Shorts.",
+    s2_title: "Clip & Caption with Free AI",
+    s2_desc: "Auto-cut viral moments and add SRT captions using ₹0 AI tools.",
 
     s3_pill: "Step 03",
-    s3_title: "Upload the Clips and Earn Money",
-    s3_desc: "Upload consistently on YouTube Shorts & Reels to earn USD payouts—even $100 equals ₹8,500+ INR with ₹0 spent on AI tools.",
+    s3_title: "Upload & Earn Revenue",
+    s3_desc: "Post 9:16 Shorts & Reels consistently to earn USD & INR payouts.",
 
     inc_eyebrow: "WHAT’S INCLUDED",
     inc_heading: 'Everything inside the<br /><em class="serif-italic">full ₹499 guide.</em>',
+    inc_tag_core: "Core Training",
+    inc_tag_setup: "PC & Mac",
+    inc_tag_mobile: "Mobile",
+    inc_tag_earn: "Campaigns",
+    inc_tag_solo: "Independent",
+    inc_tag_support: "Support",
+    inc_tag_life: "Lifetime",
+    inc_tag_fast: "Instant",
     inc1_t: "Complete Guide on Clipping in Punjabi",
-    inc1_d: "Clear step-by-step video lessons in simple Punjabi covering everything from picking GTA 6 clips to scaling views.",
+    inc1_d: "Step-by-step video lessons in simple Punjabi from picking GTA 6 clips to scaling views.",
     inc2_t: "Free AI Tool Setup in PC or Laptop",
-    inc2_d: "Exact walkthrough to install and run free local AI clipping, transcription, and editing tools on Windows or Mac for ₹0.",
+    inc2_d: "Exact walkthrough to install and run free local AI clipping and editing tools for ₹0.",
     inc3_t: "Use Free Clipping Tool in Mobile",
-    inc3_d: "Full mobile workflow so you can clip, auto-caption, and export viral GTA 6 Shorts straight from your phone.",
+    inc3_d: "Full mobile workflow to clip, auto-caption, and export viral GTA 6 Shorts on your phone.",
     inc4_t: "How to Find & Join Campaigns",
-    inc4_d: "Step-by-step guide to discovering active creator clipping campaigns, qualifying fast, and getting paid per view.",
+    inc4_d: "Discover active creator clipping campaigns, qualify fast, and get paid per view.",
     inc5_t: "How to Earn Without Campaigns",
-    inc5_d: "Build your own Shorts & Reels revenue stream independently through creator funds, sponsorships, and digital funnels.",
+    inc5_d: "Build your own Shorts & Reels income through creator funds, sponsors, and funnels.",
     inc6_t: "24/7 Support for AI Tools Setup",
-    inc6_d: "Stuck installing a free AI tool or setting up captions? Get dedicated 24/7 WhatsApp support whenever you need help.",
+    inc6_d: "Get dedicated 24/7 WhatsApp help whenever you are stuck installing free AI tools.",
     inc7_t: "Lifetime Access to the Guide",
-    inc7_d: "Pay ₹499 once and keep permanent access—including every future GTA 6 Trailer 2 and launch-day update.",
+    inc7_d: "Pay ₹499 once and keep permanent access including all future GTA 6 launch updates.",
     inc8_t: "Instant Access After Payment",
-    inc8_d: "Right after Razorpay payment completes, you are redirected to WhatsApp with your receipt for immediate delivery.",
+    inc8_d: "Redirected immediately to WhatsApp with your receipt for instant delivery after payment.",
 
     rev_eyebrow: "PUNJABI STUDENT REVIEWS",
     rev_heading: 'Built for Punjabi creators,<br /><em class="serif-italic">trusted by students.</em>',
@@ -319,16 +314,13 @@ const TRANSLATIONS = {
     sub_privacy: "Privacy",
     sub_disclaimer: "Independent creator guide. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.",
 
-    co_eyebrow: "ONE-TIME CHECKOUT",
-    co_title: "GTA 6 Clipping Guide in Punjabi",
-    co_item: "Full Punjabi Guide + ₹0 AI Stack",
-    co_sub: "Lifetime Access • Zero Monthly Fees",
-    co_mobile_label: "WhatsApp / Phone Number",
+    co_mobile_label: "Enter Mobile Number",
+    co_placeholder: "Enter mobile number",
     co_submit: "Proceed to Pay ₹499",
     co_retry_title: "Payment window closed before completion",
     co_retry_sub: "No amount was charged. Click below to open the payment page again.",
     co_retry_btn: "Do Payment Again — ₹499",
-    co_err: "Please enter a valid phone number (10 digits for India).",
+    co_err: "Please enter a valid mobile number (10 digits for India).",
   },
 
   pa: {
@@ -340,59 +332,54 @@ const TRANSLATIONS = {
     nav_pricing: "ਕੀਮਤ",
     nav_cta: "ਹੁਣੇ ਸ਼ਾਮਲ ਹੋਵੋ — ₹499",
 
-    hero_eyebrow: "ਬਿਨਾਂ ਪੈਸੇ AI ਟੂਲਜ਼",
+    hero_eyebrow: "ਬਿਨਾਂ ਕਿਸੇ ਮਹੀਨਾਵਾਰ ਫ਼ੀਸ • 100% ਮੁਫ਼ਤ AI ਸਿਸਟਮ",
     hero_title: '<span class="title-line">GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ</span><span class="title-line"><em class="serif-italic">ਪੰਜਾਬੀ ਵਿੱਚ।</em></span>',
-    hero_subtitle: "ਸਿੱਖੋ ਕਿ ਲੰਬੇ GTA 6 YouTube ਵੀਡੀਓਜ਼ ਤੋਂ 100% ਮੁਫ਼ਤ AI ਟੂਲਜ਼ ਨਾਲ ਵਾਇਰਲ Shorts ਤੇ Reels ਕਿਵੇਂ ਬਣਾਉਣੇ ਹਨ — ਕੋਈ ਮਹੀਨਾਵਾਰ ਖ਼ਰਚ ਨਹੀਂ।",
     hero_cta_primary: "ਹੁਣੇ ਸ਼ਾਮਲ ਹੋਵੋ — ₹499",
-    hero_cta_secondary: "ਗਾਈਡ ਵਿੱਚ ਕੀ ਹੈ",
     hero_price_now: "₹499 ਇੱਕ ਵਾਰ ਭੁਗਤਾਨ",
     hero_price_access: "• ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ",
     vid_play: "ਗਾਈਡ ਵੀਡੀਓ ਦੇਖੋ",
     vid_unmute: "🔊 ਆਵਾਜ਼ ਤੇ ਮਿਊਜ਼ਿਕ ਨਾਲ ਚਲਾਓ",
-    under_1: "ਪੰਜਾਬੀ ਵਿੱਚ ਪੂਰੀ ਕਲਿੱਪਿੰਗ ਗਾਈਡ",
-    under_2: "PC, ਲੈਪਟਾਪ ਤੇ ਮੋਬਾਈਲ ’ਤੇ ਚੱਲੇ",
-    under_3: "₹499 ਭੁਗਤਾਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਐਕਸੈਸ",
-    tools_label: "100% ਮੁਫ਼ਤ ਕ੍ਰਿਏਟਰ ਅਤੇ AI ਟੂਲਜ਼ ’ਤੇ ਆਧਾਰਿਤ",
 
     wf_eyebrow: "ਪੂਰਾ ਵਰਕਫ਼ਲੋ",
     wf_heading: '<em class="serif-italic">GTA 6</em> ਕਲਿੱਪ ਕਰਨ ਦਾ ਪੂਰਾ ਸਿਸਟਮ, ਬਿਨਾਂ ਮਹੀਨਾਵਾਰ <em class="serif-italic">AI ਬਿੱਲਾਂ ਦੇ।</em>',
     s1_pill: "ਕਦਮ 01",
-    s1_chip: "ਕਾਪੀ",
-    s1_meta: "ਲੰਬਾ GTA 6 YouTube ਲਿੰਕ ਕਾਪੀ ਹੋ ਗਿਆ ✓",
-    s1_title: "ਲੰਬੇ GTA 6 ਵੀਡੀਓ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰੋ",
-    s1_desc: "YouTube ਤੋਂ ਕੋਈ ਵੀ ਟ੍ਰੈਂਡਿੰਗ GTA 6 ਟ੍ਰੇਲਰ, ਬ੍ਰੇਕਡਾਊਨ ਜਾਂ ਲਾਈਵ ਸਟ੍ਰੀਮ ਚੁਣੋ ਅਤੇ ਉਸ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰੋ।",
+    s1_title: "GTA 6 ਵੀਡੀਓ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰੋ",
+    s1_desc: "ਕੋਈ ਵੀ ਟ੍ਰੈਂਡਿੰਗ GTA 6 ਟ੍ਰੇਲਰ ਜਾਂ ਸਟ੍ਰੀਮ ਚੁਣ ਕੇ ਉਸ ਦਾ ਲਿੰਕ ਕਾਪੀ ਕਰੋ।",
 
     s2_pill: "ਕਦਮ 02",
-    s2_stream: "₹0 AI ਟੂਲਜ਼ ਨਾਲ ਵਾਇਰਲ Shorts ਬਣ ਰਹੇ ਹਨ...",
-    s2_r1: "Whisper + Gemini ਵਾਇਰਲ ਹੁੱਕਸ",
-    s2_free: "ਮੁਫ਼ਤ",
-    s2_r2: "ਆਟੋ-SRT + 9:16 ਵਾਇਰਲ Short",
-    s2_ready: "ਤਿਆਰ",
-    s2_title: "ਮੁਫ਼ਤ ਕਲਿੱਪਿੰਗ ਟੂਲ ਨਾਲ ਵਾਇਰਲ Shorts ਬਣਾਓ",
-    s2_desc: "ਗਾਈਡ ਵਿੱਚ ਸਿਖਾਏ ਮੁਫ਼ਤ AI ਟੂਲਜ਼ ਵਰਤ ਕੇ ਵਾਇਰਲ ਹਿੱਸੇ ਲੱਭੋ, ਡਾਇਨਾਮਿਕ SRT ਕੈਪਸ਼ਨ ਲਗਾਓ ਤੇ 9:16 Shorts ਐਕਸਪੋਰਟ ਕਰੋ।",
+    s2_title: "ਮੁਫ਼ਤ AI ਨਾਲ ਕਲਿੱਪ ਤੇ ਕੈਪਸ਼ਨ",
+    s2_desc: "₹0 AI ਟੂਲਜ਼ ਨਾਲ ਵਾਇਰਲ ਹਿੱਸੇ ਕੱਟੋ ਅਤੇ SRT ਕੈਪਸ਼ਨ ਲਗਾਓ।",
 
     s3_pill: "ਕਦਮ 03",
-    s3_title: "ਕਲਿੱਪ ਅਪਲੋਡ ਕਰੋ ਅਤੇ ਪੈਸੇ ਕਮਾਓ",
-    s3_desc: "YouTube Shorts ਤੇ Reels ’ਤੇ ਰੋਜ਼ ਕਲਿੱਪ ਅਪਲੋਡ ਕਰਕੇ USD ਵਿੱਚ ਕਮਾਈ ਕਰੋ — ਪਹਿਲੇ $100 ਵੀ ₹8,500+ INR ਬਣਦੇ ਹਨ।",
+    s3_title: "ਅਪਲੋਡ ਕਰੋ ਅਤੇ ਕਮਾਈ ਕਰੋ",
+    s3_desc: "Shorts ਤੇ Reels ਅਪਲੋਡ ਕਰਕੇ USD ਅਤੇ INR ਵਿੱਚ ਕਮਾਈ ਸ਼ੁਰੂ ਕਰੋ।",
 
     inc_eyebrow: "ਗਾਈਡ ਵਿੱਚ ਕੀ ਮਿਲੇਗਾ",
     inc_heading: 'ਪੂਰੀ ₹499 ਗਾਈਡ ਵਿੱਚ<br /><em class="serif-italic">ਸ਼ਾਮਲ ਸਭ ਕੁਝ।</em>',
+    inc_tag_core: "ਮੁੱਖ ਟ੍ਰੇਨਿੰਗ",
+    inc_tag_setup: "PC ਤੇ Mac",
+    inc_tag_mobile: "ਮੋਬਾਈਲ",
+    inc_tag_earn: "ਕੈਂਪੇਨ",
+    inc_tag_solo: "ਆਜ਼ਾਦ ਕਮਾਈ",
+    inc_tag_support: "ਸਪੋਰਟ",
+    inc_tag_life: "ਲਾਈਫ਼ਟਾਈਮ",
+    inc_tag_fast: "ਤੁਰੰਤ",
     inc1_t: "ਪੰਜਾਬੀ ਵਿੱਚ ਕਲਿੱਪਿੰਗ ਦੀ ਪੂਰੀ ਗਾਈਡ",
-    inc1_d: "GTA 6 ਕਲਿੱਪ ਚੁਣਨ ਤੋਂ ਲੈ ਕੇ ਵਿਊਜ਼ ਵਧਾਉਣ ਤੱਕ ਸੌਖੀ ਪੰਜਾਬੀ ਵਿੱਚ ਪੂਰੀ ਸਟੈੱਪ-ਬਾਈ-ਸਟੈੱਪ ਵੀਡੀਓ ਗਾਈਡ।",
+    inc1_d: "GTA 6 ਕਲਿੱਪ ਚੁਣਨ ਤੋਂ ਲੈ ਕੇ ਵਿਊਜ਼ ਵਧਾਉਣ ਤੱਕ ਸੌਖੀ ਪੰਜਾਬੀ ਵਿੱਚ ਵੀਡੀਓ ਗਾਈਡ।",
     inc2_t: "PC ਜਾਂ ਲੈਪਟਾਪ ਵਿੱਚ ਮੁਫ਼ਤ AI ਟੂਲ ਸੈੱਟਅੱਪ",
-    inc2_d: "Windows ਜਾਂ Mac ’ਤੇ ₹0 ਵਿੱਚ ਮੁਫ਼ਤ ਲੋਕਲ AI ਕਲਿੱਪਿੰਗ ਤੇ ਐਡਿਟਿੰਗ ਟੂਲਜ਼ ਇੰਸਟਾਲ ਕਰਨ ਦਾ ਪੂਰਾ ਤਰੀਕਾ।",
+    inc2_d: "Windows ਜਾਂ Mac ’ਤੇ ₹0 ਵਿੱਚ ਮੁਫ਼ਤ ਲੋਕਲ AI ਕਲਿੱਪਿੰਗ ਟੂਲਜ਼ ਇੰਸਟਾਲ ਕਰਨ ਦਾ ਤਰੀਕਾ।",
     inc3_t: "ਮੋਬਾਈਲ ’ਤੇ ਮੁਫ਼ਤ ਕਲਿੱਪਿੰਗ ਟੂਲ ਦੀ ਵਰਤੋਂ",
-    inc3_d: "ਪੂਰਾ ਮੋਬਾਈਲ ਵਰਕਫ਼ਲੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਸਿੱਧਾ ਫ਼ੋਨ ਤੋਂ ਹੀ GTA 6 ਦੇ ਵਾਇਰਲ Shorts ਬਣਾ ਸਕੋ।",
+    inc3_d: "ਸਿੱਧਾ ਫ਼ੋਨ ਤੋਂ ਹੀ ਕਲਿੱਪ, ਆਟੋ-ਕੈਪਸ਼ਨ ਤੇ GTA 6 Shorts ਐਕਸਪੋਰਟ ਕਰਨ ਦਾ ਪੂਰਾ ਤਰੀਕਾ।",
     inc4_t: "ਕੈਂਪੇਨ ਕਿਵੇਂ ਲੱਭਣੇ ਤੇ ਜੁਆਇਨ ਕਰਨੇ",
-    inc4_d: "ਐਕਟਿਵ ਕ੍ਰਿਏਟਰ ਕਲਿੱਪਿੰਗ ਕੈਂਪੇਨ ਲੱਭਣ, ਜਲਦੀ ਅਪਰੂਵ ਹੋਣ ਤੇ ਪ੍ਰਤੀ-ਵਿਊ ਕਮਾਈ ਕਰਨ ਦਾ ਪੂਰਾ ਤਰੀਕਾ।",
+    inc4_d: "ਐਕਟਿਵ ਕਲਿੱਪਿੰਗ ਕੈਂਪੇਨ ਲੱਭਣ, ਅਪਰੂਵ ਹੋਣ ਤੇ ਪ੍ਰਤੀ-ਵਿਊ ਕਮਾਈ ਕਰਨ ਦਾ ਤਰੀਕਾ।",
     inc5_t: "ਕੈਂਪੇਨ ਤੋਂ ਬਿਨਾਂ ਕਮਾਈ ਕਿਵੇਂ ਕਰਨੀ",
-    inc5_d: "ਕ੍ਰਿਏਟਰ ਫ਼ੰਡ, ਸਪਾਂਸਰਸ਼ਿਪ ਤੇ ਡਿਜੀਟਲ ਫ਼ਨਲ ਰਾਹੀਂ ਆਪਣੇ Shorts/Reels ਚੈਨਲ ਤੋਂ ਸੁਤੰਤਰ ਕਮਾਈ ਕਰੋ।",
+    inc5_d: "ਕ੍ਰਿਏਟਰ ਫ਼ੰਡ, ਸਪਾਂਸਰਸ਼ਿਪ ਤੇ ਡਿਜੀਟਲ ਫ਼ਨਲ ਰਾਹੀਂ ਆਪਣੇ ਚੈਨਲ ਤੋਂ ਸੁਤੰਤਰ ਕਮਾਈ ਕਰੋ।",
     inc6_t: "AI ਟੂਲਜ਼ ਸੈੱਟਅੱਪ ਲਈ 24/7 ਸਪੋਰਟ",
-    inc6_d: "ਕੋਈ ਵੀ ਮੁਫ਼ਤ AI ਟੂਲ ਇੰਸਟਾਲ ਕਰਨ ਵਿੱਚ ਦਿੱਕਤ ਆਵੇ ਤਾਂ 24/7 WhatsApp ਸਪੋਰਟ ਹਮੇਸ਼ਾ ਤਿਆਰ ਹੈ।",
+    inc6_d: "ਕੋਈ ਵੀ ਮੁਫ਼ਤ AI ਟੂਲ ਸੈੱਟਅੱਪ ਕਰਨ ਵਿੱਚ ਦਿੱਕਤ ਆਵੇ ਤਾਂ 24/7 WhatsApp ਸਪੋਰਟ।",
     inc7_t: "ਗਾਈਡ ਦਾ ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ",
-    inc7_d: "₹499 ਇੱਕ ਵਾਰ ਭਰੋ ਤੇ ਹਮੇਸ਼ਾ ਲਈ ਐਕਸੈਸ ਰੱਖੋ — ਆਉਣ ਵਾਲੇ GTA 6 ਲਾਂਚ ਅਪਡੇਟਸ ਸਮੇਤ।",
+    inc7_d: "₹499 ਇੱਕ ਵਾਰ ਭਰੋ ਤੇ ਭਵਿੱਖ ਦੇ ਸਾਰੇ GTA 6 ਲਾਂਚ ਅਪਡੇਟਸ ਸਮੇਤ ਐਕਸੈਸ ਰੱਖੋ।",
     inc8_t: "ਭੁਗਤਾਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਐਕਸੈਸ",
-    inc8_d: "Razorpay ਭੁਗਤਾਨ ਪੂਰਾ ਹੁੰਦਿਆਂ ਹੀ ਰਸੀਦ ਸਮੇਤ WhatsApp ’ਤੇ ਰੀਡਾਇਰੈਕਟ ਹੋ ਕੇ ਤੁਰੰਤ ਐਕਸੈਸ ਮਿਲਦਾ ਹੈ।",
+    inc8_d: "ਭੁਗਤਾਨ ਪੂਰਾ ਹੁੰਦਿਆਂ ਹੀ ਰਸੀਦ ਸਮੇਤ WhatsApp ’ਤੇ ਤੁਰੰਤ ਡਿਲੀਵਰੀ ਮਿਲਦੀ ਹੈ।",
 
     rev_eyebrow: "ਪੰਜਾਬੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਰਿਵਿਊ",
     rev_heading: 'ਪੰਜਾਬੀ ਕ੍ਰਿਏਟਰਾਂ ਲਈ ਬਣਾਈ,<br /><em class="serif-italic">ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਭਰੋਸਾ।</em>',
@@ -478,16 +465,13 @@ const TRANSLATIONS = {
     sub_privacy: "ਪ੍ਰਾਈਵੇਸੀ",
     sub_disclaimer: "ਇੱਕ ਆਜ਼ਾਦ ਕ੍ਰਿਏਟਰ ਗਾਈਡ। Rockstar Games ਜਾਂ Take-Two Interactive ਨਾਲ ਕੋਈ ਅਧਿਕਾਰਤ ਸਬੰਧ ਨਹੀਂ।",
 
-    co_eyebrow: "ਇੱਕ-ਵਾਰ ਚੈੱਕਆਊਟ",
-    co_title: "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ (ਪੰਜਾਬੀ)",
-    co_item: "ਪੂਰੀ ਪੰਜਾਬੀ ਗਾਈਡ + ₹0 AI ਸਟੈਕ",
-    co_sub: "ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ • ਕੋਈ ਮਹੀਨਾਵਾਰ ਫ਼ੀਸ ਨਹੀਂ",
-    co_mobile_label: "WhatsApp / ਫ਼ੋਨ ਨੰਬਰ",
+    co_mobile_label: "ਆਪਣਾ ਮੋਬਾਈਲ ਨੰਬਰ ਭਰੋ",
+    co_placeholder: "ਮੋਬਾਈਲ ਨੰਬਰ ਭਰੋ",
     co_submit: "₹499 ਭੁਗਤਾਨ ਲਈ ਅੱਗੇ ਵਧੋ",
     co_retry_title: "ਭੁਗਤਾਨ ਪੂਰਾ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਵਿੰਡੋ ਬੰਦ ਹੋ ਗਈ",
     co_retry_sub: "ਕੋਈ ਪੈਸੇ ਨਹੀਂ ਕੱਟੇ ਗਏ। ਭੁਗਤਾਨ ਪੇਜ ਦੁਬਾਰਾ ਖੋਲ੍ਹਣ ਲਈ ਹੇਠਾਂ ਕਲਿੱਕ ਕਰੋ।",
     co_retry_btn: "ਦੁਬਾਰਾ ਭੁਗਤਾਨ ਕਰੋ — ₹499",
-    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਫ਼ੋਨ ਨੰਬਰ ਭਰੋ (ਭਾਰਤ ਲਈ 10 ਅੰਕ)।",
+    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਸਹੀ ਮੋਬਾਈਲ ਨੰਬਰ ਭਰੋ (ਭਾਰਤ ਲਈ 10 ਅੰਕ)।",
   },
 };
 
@@ -573,7 +557,13 @@ function applyLanguage(lang, persist, playWithSoundGesture = false) {
     }
   });
 
+  const mobileInput = document.getElementById("buyer-mobile");
+  if (mobileInput && dict.co_placeholder) {
+    mobileInput.placeholder = dict.co_placeholder;
+  }
+
   videoControlsApi?.setLanguageVideo(lang, playWithSoundGesture);
+  window.dispatchEvent(new CustomEvent("penduclipper:langchange"));
 }
 
 /* --------------------------------------------------------------------------
@@ -873,6 +863,10 @@ function initHorizontalMarquees() {
 
     window.addEventListener("load", startAnimation);
     window.addEventListener("resize", debounce(startAnimation, 200));
+    window.addEventListener("penduclipper:langchange", () => requestAnimationFrame(startAnimation));
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(startAnimation).catch(() => {});
+    }
     startAnimation();
   });
 }
@@ -1169,6 +1163,7 @@ function initCheckoutModal() {
 function initSalesToast() {
   const toast = document.getElementById("sales-toast");
   const initialsEl = document.getElementById("sales-toast-initials");
+  const statusEl = document.getElementById("sales-toast-status-label");
   const nameEl = document.getElementById("sales-toast-name");
   const metaEl = document.getElementById("sales-toast-meta");
   const timeEl = document.getElementById("sales-toast-time");
@@ -1224,17 +1219,22 @@ function initSalesToast() {
     const mins = Math.floor(Math.random() * 14) + 2;
 
     if (initialsEl) initialsEl.textContent = buyer.initials;
+    if (statusEl) {
+      statusEl.textContent = activeLang === "pa" ? "ਪ੍ਰਮਾਣਿਤ ਖ਼ਰੀਦ" : "Verified Purchase";
+    }
     nameEl.textContent = `${buyer.name} • ${buyer.city}`;
     if (metaEl) {
-      metaEl.textContent =
+      metaEl.innerHTML =
         activeLang === "pa"
-          ? "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ ਵਿੱਚ ਸ਼ਾਮਲ (₹499)"
-          : "Joined GTA 6 Clipping Guide (₹499)";
+          ? "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ ਵਿੱਚ ਸ਼ਾਮਲ • <strong>₹499</strong>"
+          : "Unlocked GTA 6 Clipping Guide • <strong>₹499</strong>";
     }
     if (timeEl) {
-      timeEl.textContent = activeLang === "pa" ? `${mins} ਮਿੰਟ ਪਹਿਲਾਂ` : `${mins} mins ago`;
+      timeEl.textContent = activeLang === "pa" ? `${mins} ਮਿੰਟ ਪਹਿਲਾਂ` : `${mins}m ago`;
     }
 
+    toast.classList.remove("is-visible");
+    void toast.offsetWidth;
     toast.classList.add("is-visible");
     hideTimer = window.setTimeout(() => {
       toast.classList.remove("is-visible");
