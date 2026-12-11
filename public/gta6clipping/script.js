@@ -1,6 +1,9 @@
 /**
- * PenduClipper — Language Gate/Switcher, Animated Workflow, Student Reviews & ₹499 Join Checkout
+ * PenduClipper — Play-Once Video, Razorpay -> WhatsApp Checkout, Non-Repeated Sales Toast & EN/PA Switcher
  */
+
+const RAZORPAY_KEY_ID = "rzp_live_TjWspxG8PkRKlr";
+const SUPPORT_WHATSAPP = "917717526430";
 
 const TRANSLATIONS = {
   en: {
@@ -19,6 +22,11 @@ const TRANSLATIONS = {
     hero_cta_secondary: "What’s Included",
     hero_price_now: "₹499 one-time payment",
     hero_price_access: "• Lifetime access",
+    vid_play: "Watch Guide Video",
+    vid_unmute: "🔊 Tap to Play with Sound",
+    under_1: "Complete Punjabi Clipping Guide",
+    under_2: "PC, Laptop & Mobile Friendly",
+    under_3: "Instant Access After ₹499 Payment",
     tools_label: "Built around 100% free creator & AI tools",
 
     wf_eyebrow: "COMPLETE WORKFLOW",
@@ -44,18 +52,22 @@ const TRANSLATIONS = {
 
     inc_eyebrow: "WHAT’S INCLUDED",
     inc_heading: 'Everything inside the<br /><em class="serif-italic">full ₹499 guide.</em>',
-    inc1_t: "Full Punjabi Video Walkthroughs",
-    inc1_d: "Clear step-by-step screen recordings in Punjabi showing every click from downloading free tools to exporting your first Short.",
-    inc2_t: "Free Whisper & Gemini Hook Finder",
-    inc2_d: "Exact setup to transcribe long GTA 6 streams locally for ₹0 and pull viral clip timestamps in minutes—no OpusClip needed.",
-    inc3_t: "9:16 Retention Editing & SRT Captions",
-    inc3_d: "Free DaVinci Resolve & CapCut workflow for punch-in zooms, dynamic pop-in subtitles, and crisp audio without paid plugins.",
-    inc4_t: "50+ Copy-Paste GTA 6 Prompts",
-    inc4_d: "Ready-to-use free AI prompts for 0.5-second scroll-stopper hooks, lore breakdowns, and clickable Shorts titles.",
-    inc5_t: "Copyright & Monetization Checklist",
-    inc5_d: "Practical transformation rules so your GTA 6 clips stay eligible for YouTube Shorts & Reels payouts without reused-content flags.",
-    inc6_t: "Lifetime GTA 6 Launch Updates",
-    inc6_d: "Free access to every future prompt pack and workflow update whenever Trailer 2 or GTA 6 launch footage drops.",
+    inc1_t: "Complete Guide on Clipping in Punjabi",
+    inc1_d: "Clear step-by-step video lessons in simple Punjabi covering everything from picking GTA 6 clips to scaling views.",
+    inc2_t: "Free AI Tool Setup in PC or Laptop",
+    inc2_d: "Exact walkthrough to install and run free local AI clipping, transcription, and editing tools on Windows or Mac for ₹0.",
+    inc3_t: "Use Free Clipping Tool in Mobile",
+    inc3_d: "Full mobile workflow so you can clip, auto-caption, and export viral GTA 6 Shorts straight from your phone.",
+    inc4_t: "How to Find & Join Campaigns",
+    inc4_d: "Step-by-step guide to discovering active creator clipping campaigns, qualifying fast, and getting paid per view.",
+    inc5_t: "How to Earn Without Campaigns",
+    inc5_d: "Build your own Shorts & Reels revenue stream independently through creator funds, sponsorships, and digital funnels.",
+    inc6_t: "24/7 Support for AI Tools Setup",
+    inc6_d: "Stuck installing a free AI tool or setting up captions? Get dedicated 24/7 WhatsApp support whenever you need help.",
+    inc7_t: "Lifetime Access to the Guide",
+    inc7_d: "Pay ₹499 once and keep permanent access—including every future GTA 6 Trailer 2 and launch-day update.",
+    inc8_t: "Instant Access After Payment",
+    inc8_d: "Right after Razorpay payment completes, you are redirected to WhatsApp with your receipt for immediate delivery.",
 
     rev_eyebrow: "PUNJABI STUDENT REVIEWS",
     rev_heading: 'Built for Punjabi creators,<br /><em class="serif-italic">trusted by students.</em>',
@@ -145,11 +157,12 @@ const TRANSLATIONS = {
     co_title: "GTA 6 Clipping Guide in Punjabi",
     co_item: "Full Punjabi Guide + ₹0 AI Stack",
     co_sub: "Lifetime Access • Zero Monthly Fees",
-    co_name_label: "Name",
+    co_name_label: "Full Name",
+    co_mobile_label: "WhatsApp / Mobile Number",
     co_email_label: "Delivery Email",
-    co_pay_label: "Payment Method",
-    co_submit: "Join Now — Pay ₹499",
-    co_err: "Please enter your name and a valid delivery email address.",
+    co_pay_label: "Payment Method (via Razorpay)",
+    co_submit: "Join Now — Pay ₹499 via Razorpay",
+    co_err: "Please enter your name, a valid 10-digit WhatsApp number, and email address.",
   },
 
   pa: {
@@ -168,6 +181,11 @@ const TRANSLATIONS = {
     hero_cta_secondary: "ਗਾਈਡ ਵਿੱਚ ਕੀ ਹੈ",
     hero_price_now: "₹499 ਇੱਕ ਵਾਰ ਭੁਗਤਾਨ",
     hero_price_access: "• ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ",
+    vid_play: "ਗਾਈਡ ਵੀਡੀਓ ਦੇਖੋ",
+    vid_unmute: "🔊 ਆਵਾਜ਼ ਨਾਲ ਚਲਾਓ",
+    under_1: "ਪੰਜਾਬੀ ਵਿੱਚ ਪੂਰੀ ਕਲਿੱਪਿੰਗ ਗਾਈਡ",
+    under_2: "PC, ਲੈਪਟਾਪ ਤੇ ਮੋਬਾਈਲ ’ਤੇ ਚੱਲੇ",
+    under_3: "₹499 ਭੁਗਤਾਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਐਕਸੈਸ",
     tools_label: "100% ਮੁਫ਼ਤ ਕ੍ਰਿਏਟਰ ਅਤੇ AI ਟੂਲਜ਼ ’ਤੇ ਆਧਾਰਿਤ",
 
     wf_eyebrow: "ਪੂਰਾ ਵਰਕਫ਼ਲੋ",
@@ -193,18 +211,22 @@ const TRANSLATIONS = {
 
     inc_eyebrow: "ਗਾਈਡ ਵਿੱਚ ਕੀ ਮਿਲੇਗਾ",
     inc_heading: 'ਪੂਰੀ ₹499 ਗਾਈਡ ਵਿੱਚ<br /><em class="serif-italic">ਸ਼ਾਮਲ ਸਭ ਕੁਝ।</em>',
-    inc1_t: "ਪੰਜਾਬੀ ਵਿੱਚ ਪੂਰੇ ਵੀਡੀਓ ਵਾਕਥਰੂ",
-    inc1_d: "ਮੁਫ਼ਤ ਟੂਲ ਡਾਊਨਲੋਡ ਕਰਨ ਤੋਂ ਲੈ ਕੇ ਪਹਿਲਾ Short ਐਕਸਪੋਰਟ ਕਰਨ ਤੱਕ ਪੰਜਾਬੀ ਵਿੱਚ ਆਸਾਨ ਸਕ੍ਰੀਨ-ਰਿਕਾਰਡਿੰਗ ਗਾਈਡ।",
-    inc2_t: "ਮੁਫ਼ਤ Whisper ਤੇ Gemini ਹੁੱਕ ਫ਼ਾਈਂਡਰ",
-    inc2_d: "₹0 ਵਿੱਚ ਲੰਬੇ GTA 6 ਵੀਡੀਓ ਟ੍ਰਾਂਸਕ੍ਰਾਈਬ ਕਰਕੇ ਮਿੰਟਾਂ ਵਿੱਚ ਵਾਇਰਲ ਟਾਈਮਸਟੈਂਪ ਕੱਢਣ ਦਾ ਪੂਰਾ ਸੈੱਟਅੱਪ।",
-    inc3_t: "9:16 ਰਿਟੈਂਸ਼ਨ ਐਡਿਟਿੰਗ ਤੇ SRT ਕੈਪਸ਼ਨ",
-    inc3_d: "ਬਿਨਾਂ CapCut Pro ਜਾਂ ਪੇਡ ਪਲੱਗਇਨ ਦੇ ਪੰਚ-ਜ਼ੂਮ, ਡਾਇਨਾਮਿਕ ਸਬਟਾਈਟਲ ਅਤੇ ਸਾਫ਼ ਆਡੀਓ ਸੈੱਟਅੱਪ।",
-    inc4_t: "50+ ਕਾਪੀ-ਪੇਸਟ GTA 6 ਪ੍ਰੋਂਪਟ",
-    inc4_d: "0.5-ਸਕਿੰਟ ਸਕ੍ਰੌਲ-ਸਟੌਪਰ ਹੁੱਕਸ, ਕਹਾਣੀ ਬ੍ਰੇਕਡਾਊਨ ਤੇ ਕਲਿੱਕ ਹੋਣ ਵਾਲੇ ਟਾਈਟਲਾਂ ਲਈ ਤਿਆਰ ਪ੍ਰੋਂਪਟ।",
-    inc5_t: "ਕਾਪੀਰਾਈਟ ਤੇ ਮੋਨੇਟਾਈਜ਼ੇਸ਼ਨ ਚੈੱਕਲਿਸਟ",
-    inc5_d: "Reused-content ਤੋਂ ਬਚ ਕੇ YouTube Shorts ਤੇ Reels ਤੋਂ ਸੁਰੱਖਿਅਤ ਕਮਾਈ ਕਰਨ ਦੇ ਨਿਯਮ।",
-    inc6_t: "ਲਾਈਫ਼ਟਾਈਮ GTA 6 ਲਾਂਚ ਅਪਡੇਟਸ",
-    inc6_d: "Trailer 2 ਜਾਂ GTA 6 ਲਾਂਚ ’ਤੇ ਆਉਣ ਵਾਲੇ ਹਰ ਨਵੇਂ ਪ੍ਰੋਂਪਟ ਪੈਕ ਤੇ ਵਰਕਫ਼ਲੋ ਦਾ ਮੁਫ਼ਤ ਅਪਡੇਟ।",
+    inc1_t: "ਪੰਜਾਬੀ ਵਿੱਚ ਕਲਿੱਪਿੰਗ ਦੀ ਪੂਰੀ ਗਾਈਡ",
+    inc1_d: "GTA 6 ਕਲਿੱਪ ਚੁਣਨ ਤੋਂ ਲੈ ਕੇ ਵਿਊਜ਼ ਵਧਾਉਣ ਤੱਕ ਸੌਖੀ ਪੰਜਾਬੀ ਵਿੱਚ ਪੂਰੀ ਸਟੈੱਪ-ਬਾਈ-ਸਟੈੱਪ ਵੀਡੀਓ ਗਾਈਡ।",
+    inc2_t: "PC ਜਾਂ ਲੈਪਟਾਪ ਵਿੱਚ ਮੁਫ਼ਤ AI ਟੂਲ ਸੈੱਟਅੱਪ",
+    inc2_d: "Windows ਜਾਂ Mac ’ਤੇ ₹0 ਵਿੱਚ ਮੁਫ਼ਤ ਲੋਕਲ AI ਕਲਿੱਪਿੰਗ ਤੇ ਐਡਿਟਿੰਗ ਟੂਲਜ਼ ਇੰਸਟਾਲ ਕਰਨ ਦਾ ਪੂਰਾ ਤਰੀਕਾ।",
+    inc3_t: "ਮੋਬਾਈਲ ’ਤੇ ਮੁਫ਼ਤ ਕਲਿੱਪਿੰਗ ਟੂਲ ਦੀ ਵਰਤੋਂ",
+    inc3_d: "ਪੂਰਾ ਮੋਬਾਈਲ ਵਰਕਫ਼ਲੋ ਤਾਂ ਜੋ ਤੁਸੀਂ ਸਿੱਧਾ ਫ਼ੋਨ ਤੋਂ ਹੀ GTA 6 ਦੇ ਵਾਇਰਲ Shorts ਬਣਾ ਸਕੋ।",
+    inc4_t: "ਕੈਂਪੇਨ ਕਿਵੇਂ ਲੱਭਣੇ ਤੇ ਜੁਆਇਨ ਕਰਨੇ",
+    inc4_d: "ਐਕਟਿਵ ਕ੍ਰਿਏਟਰ ਕਲਿੱਪਿੰਗ ਕੈਂਪੇਨ ਲੱਭਣ, ਜਲਦੀ ਅਪਰੂਵ ਹੋਣ ਤੇ ਪ੍ਰਤੀ-ਵਿਊ ਕਮਾਈ ਕਰਨ ਦਾ ਪੂਰਾ ਤਰੀਕਾ।",
+    inc5_t: "ਕੈਂਪੇਨ ਤੋਂ ਬਿਨਾਂ ਕਮਾਈ ਕਿਵੇਂ ਕਰਨੀ",
+    inc5_d: "ਕ੍ਰਿਏਟਰ ਫ਼ੰਡ, ਸਪਾਂਸਰਸ਼ਿਪ ਤੇ ਡਿਜੀਟਲ ਫ਼ਨਲ ਰਾਹੀਂ ਆਪਣੇ Shorts/Reels ਚੈਨਲ ਤੋਂ ਸੁਤੰਤਰ ਕਮਾਈ ਕਰੋ।",
+    inc6_t: "AI ਟੂਲਜ਼ ਸੈੱਟਅੱਪ ਲਈ 24/7 ਸਪੋਰਟ",
+    inc6_d: "ਕੋਈ ਵੀ ਮੁਫ਼ਤ AI ਟੂਲ ਇੰਸਟਾਲ ਕਰਨ ਵਿੱਚ ਦਿੱਕਤ ਆਵੇ ਤਾਂ 24/7 WhatsApp ਸਪੋਰਟ ਹਮੇਸ਼ਾ ਤਿਆਰ ਹੈ।",
+    inc7_t: "ਗਾਈਡ ਦਾ ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ",
+    inc7_d: "₹499 ਇੱਕ ਵਾਰ ਭਰੋ ਤੇ ਹਮੇਸ਼ਾ ਲਈ ਐਕਸੈਸ ਰੱਖੋ — ਆਉਣ ਵਾਲੇ GTA 6 ਲਾਂਚ ਅਪਡੇਟਸ ਸਮੇਤ।",
+    inc8_t: "ਭੁਗਤਾਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਐਕਸੈਸ",
+    inc8_d: "Razorpay ਭੁਗਤਾਨ ਪੂਰਾ ਹੁੰਦਿਆਂ ਹੀ ਰਸੀਦ ਸਮੇਤ WhatsApp ’ਤੇ ਰੀਡਾਇਰੈਕਟ ਹੋ ਕੇ ਤੁਰੰਤ ਐਕਸੈਸ ਮਿਲਦਾ ਹੈ।",
 
     rev_eyebrow: "ਪੰਜਾਬੀ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਰਿਵਿਊ",
     rev_heading: 'ਪੰਜਾਬੀ ਕ੍ਰਿਏਟਰਾਂ ਲਈ ਬਣਾਈ,<br /><em class="serif-italic">ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਭਰੋਸਾ।</em>',
@@ -294,11 +316,12 @@ const TRANSLATIONS = {
     co_title: "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ (ਪੰਜਾਬੀ)",
     co_item: "ਪੂਰੀ ਪੰਜਾਬੀ ਗਾਈਡ + ₹0 AI ਸਟੈਕ",
     co_sub: "ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ • ਕੋਈ ਮਹੀਨਾਵਾਰ ਫ਼ੀਸ ਨਹੀਂ",
-    co_name_label: "ਨਾਮ",
+    co_name_label: "ਪੂਰਾ ਨਾਮ",
+    co_mobile_label: "WhatsApp / ਮੋਬਾਈਲ ਨੰਬਰ",
     co_email_label: "ਡਿਲੀਵਰੀ ਈਮੇਲ",
-    co_pay_label: "ਭੁਗਤਾਨ ਤਰੀਕਾ",
-    co_submit: "ਹੁਣੇ ਸ਼ਾਮਲ ਹੋਵੋ — ₹499 ਭਰੋ",
-    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਮ ਅਤੇ ਸਹੀ ਈਮੇਲ ਪਤਾ ਭਰੋ।",
+    co_pay_label: "ਭੁਗਤਾਨ ਤਰੀਕਾ (Razorpay ਰਾਹੀਂ)",
+    co_submit: "ਹੁਣੇ ਸ਼ਾਮਲ ਹੋਵੋ — ₹499 ਭਰੋ (Razorpay)",
+    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਮ, ਸਹੀ 10-ਅੰਕਾਂ ਵਾਲਾ WhatsApp ਨੰਬਰ ਅਤੇ ਈਮੇਲ ਭਰੋ।",
   },
 };
 
@@ -306,6 +329,7 @@ let activeLang = "en";
 
 document.addEventListener("DOMContentLoaded", () => {
   initLanguageSystem();
+  initHeroVideo();
   initWordReveals();
   initFadeReveals();
   initHorizontalMarquees();
@@ -313,6 +337,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMobileNav();
   initActiveNavTracking();
   initCheckoutModal();
+  initSalesToast();
 });
 
 /* --------------------------------------------------------------------------
@@ -382,7 +407,56 @@ function applyLanguage(lang, persist) {
 }
 
 /* --------------------------------------------------------------------------
-   1. Word-by-Word Staggered Scroll Reveals
+   1. Hero Video: Autoplay Once -> Pause -> Play Only on User Button Click
+   -------------------------------------------------------------------------- */
+function initHeroVideo() {
+  const video = document.getElementById("hero-video");
+  const overlay = document.getElementById("video-overlay-ctrl");
+  const playBtn = document.getElementById("video-play-btn");
+  const soundBtn = document.getElementById("video-sound-btn");
+  if (!video || !overlay || !playBtn) return;
+
+  let userUnlocked = false;
+
+  // Autoplay muted once on load; if browser blocks autoplay, show the Play button overlay
+  video.muted = true;
+  video.controls = false;
+  const playPromise = video.play();
+  if (playPromise && typeof playPromise.catch === "function") {
+    playPromise.catch(() => {
+      if (soundBtn) soundBtn.setAttribute("hidden", "");
+      overlay.removeAttribute("hidden");
+    });
+  }
+
+  // Once the initial autoplay finishes, pause and wait for the user's explicit click
+  video.addEventListener("ended", () => {
+    video.pause();
+    if (!userUnlocked) {
+      video.controls = false;
+      if (soundBtn) soundBtn.setAttribute("hidden", "");
+      overlay.removeAttribute("hidden");
+    } else {
+      overlay.removeAttribute("hidden");
+    }
+  });
+
+  function startUserPlayback() {
+    userUnlocked = true;
+    video.currentTime = 0;
+    video.muted = false;
+    video.controls = true;
+    overlay.setAttribute("hidden", "");
+    if (soundBtn) soundBtn.setAttribute("hidden", "");
+    video.play().catch(() => {});
+  }
+
+  playBtn.addEventListener("click", startUserPlayback);
+  soundBtn?.addEventListener("click", startUserPlayback);
+}
+
+/* --------------------------------------------------------------------------
+   2. Word-by-Word Staggered Scroll Reveals
    -------------------------------------------------------------------------- */
 function prepareWordRevealElement(heading, forceVisible = false) {
   const reducedMotion = forceVisible || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -475,7 +549,7 @@ function initFadeReveals() {
 }
 
 /* --------------------------------------------------------------------------
-   2. WAAPI Infinite Horizontal Marquee (Free Tool Ticker)
+   3. WAAPI Infinite Horizontal Marquee (Free Tool Ticker)
    -------------------------------------------------------------------------- */
 function initHorizontalMarquees() {
   const containers = document.querySelectorAll("[data-marquee-speed]");
@@ -560,7 +634,7 @@ function initHorizontalMarquees() {
 }
 
 /* --------------------------------------------------------------------------
-   3. FAQ Accordion
+   4. FAQ Accordion
    -------------------------------------------------------------------------- */
 function initFaqAccordions() {
   const triggers = document.querySelectorAll(".faq-trigger");
@@ -577,7 +651,7 @@ function initFaqAccordions() {
 }
 
 /* --------------------------------------------------------------------------
-   4. Mobile Navigation Drawer
+   5. Mobile Navigation Drawer
    -------------------------------------------------------------------------- */
 function initMobileNav() {
   const btn = document.getElementById("mobile-menu-btn");
@@ -608,7 +682,7 @@ function initMobileNav() {
 }
 
 /* --------------------------------------------------------------------------
-   5. Active Nav Pill State on Scroll
+   6. Active Nav Pill State on Scroll
    -------------------------------------------------------------------------- */
 function initActiveNavTracking() {
   const sectionIds = ["top", "services", "included", "reviews", "stack", "pricing"];
@@ -634,7 +708,7 @@ function initActiveNavTracking() {
 }
 
 /* --------------------------------------------------------------------------
-   6. One-Time ₹499 Join Now Checkout Modal
+   7. Razorpay ₹499 Checkout -> WhatsApp Confirmation Redirect
    -------------------------------------------------------------------------- */
 function initCheckoutModal() {
   const modal = document.getElementById("checkout-modal");
@@ -684,26 +758,225 @@ function initCheckoutModal() {
     });
   });
 
+  function buildWhatsAppConfirmationUrl({ name, phone, email, paymentId, method }) {
+    const timeStr = new Date().toLocaleString("en-IN", {
+      dateStyle: "medium",
+      timeStyle: "short",
+      timeZone: "Asia/Kolkata",
+    });
+
+    const msg =
+      `✅ *PenduClipper — GTA 6 Clipping Guide Payment Confirmed* ✅\n\n` +
+      `👤 *Name:* ${name}\n` +
+      `📱 *WhatsApp Number:* ${phone}\n` +
+      `📧 *Email:* ${email}\n` +
+      `💳 *Amount Paid:* ₹499 (One-Time Offer — Slashed from ₹2,000)\n` +
+      `🏦 *Payment Method:* ${method}\n` +
+      `🆔 *Razorpay Payment ID:* ${paymentId}\n` +
+      `📅 *Date & Time:* ${timeStr}\n` +
+      `📚 *Product:* GTA 6 Clipping Guide in Punjabi + Free AI Tools Stack\n\n` +
+      `Please send my instant guide access and 24/7 AI setup support link!`;
+
+    return `https://wa.me/${SUPPORT_WHATSAPP}?text=${encodeURIComponent(msg)}`;
+  }
+
+  function handlePaymentSuccess(details) {
+    const waUrl = buildWhatsAppConfirmationUrl(details);
+    statusBox.innerHTML =
+      `<strong>Payment Confirmed (${escapeHtml(details.paymentId)})!</strong><br/>` +
+      `Redirecting you to WhatsApp with your receipt for instant guide delivery...` +
+      `<a class="wa-btn" href="${waUrl}" target="_blank" rel="noopener noreferrer">Open WhatsApp Confirmation</a>`;
+    statusBox.removeAttribute("hidden");
+
+    window.setTimeout(() => {
+      window.location.href = waUrl;
+    }, 1500);
+  }
+
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const name = (document.getElementById("buyer-name")?.value || "").trim();
+    const code = document.getElementById("buyer-code")?.value || "+91";
+    const rawMobile = (document.getElementById("buyer-mobile")?.value || "").replace(/\D/g, "");
     const email = (document.getElementById("buyer-email")?.value || "").trim();
     const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
 
-    if (!name || !email || !email.includes("@")) {
+    if (!name || rawMobile.length < 8 || !email || !email.includes("@")) {
       statusBox.textContent = dict.co_err;
       statusBox.removeAttribute("hidden");
       return;
     }
 
-    // Replace with your live Razorpay Payment Link / Checkout URL:
-    // window.location.href = "https://rzp.io/l/your-payment-link";
-    statusBox.innerHTML =
-      `<strong>Order ready (${selectedMethod} — ₹499 one-time)</strong><br/>` +
-      `Prepared for <strong>${escapeHtml(name)}</strong> (${escapeHtml(email)}). ` +
-      `Connect your live Razorpay / Cashfree / Gumroad payment link in <code>script.js</code> to complete checkout.`;
-    statusBox.removeAttribute("hidden");
+    const fullPhone = `${code}${rawMobile}`;
+
+    if (typeof window.Razorpay !== "function") {
+      statusBox.textContent = "Unable to load Razorpay Checkout. Please check your internet connection and try again.";
+      statusBox.removeAttribute("hidden");
+      return;
+    }
+
+    const options = {
+      key: RAZORPAY_KEY_ID,
+      amount: 49900,
+      currency: "INR",
+      name: "PenduClipper",
+      description: "GTA 6 Clipping Guide in Punjabi (One-Time ₹499)",
+      image: document.querySelector('link[rel="icon"]')?.href || "assets/punjab-logo.png",
+      prefill: {
+        name,
+        email,
+        contact: fullPhone,
+      },
+      notes: {
+        product: "PenduClipper GTA 6 Clipping Guide in Punjabi",
+        whatsapp: `${code} ${rawMobile}`,
+        preferred_method: selectedMethod,
+      },
+      theme: {
+        color: "#3b82f6",
+        backdrop_color: "rgba(5, 8, 16, 0.85)",
+      },
+      config: {
+        display: {
+          blocks: {
+            upi: {
+              name: "Instant UPI & QR (GPay / PhonePe / Paytm / BHIM)",
+              instruments: [
+                {
+                  method: "upi",
+                  flows: ["intent", "qr", "collect"],
+                  apps: ["phonepe", "google_pay", "paytm", "bhim"],
+                },
+              ],
+            },
+            cards_and_more: {
+              name: "Cards, NetBanking & Wallets",
+              instruments: [
+                { method: "card" },
+                { method: "netbanking" },
+                { method: "wallet" },
+              ],
+            },
+          },
+          sequence: ["block.upi", "block.cards_and_more"],
+          preferences: { show_default_blocks: true },
+        },
+      },
+      modal: {
+        confirm_close: true,
+        ondismiss: () => {
+          statusBox.textContent = "Payment cancelled. Click above anytime to complete your ₹499 enrollment.";
+          statusBox.removeAttribute("hidden");
+        },
+      },
+      handler: (response) => {
+        const payId = response?.razorpay_payment_id || `pay_${Date.now().toString(36)}`;
+        handlePaymentSuccess({
+          name,
+          phone: `${code} ${rawMobile}`,
+          email,
+          paymentId: payId,
+          method: selectedMethod,
+        });
+      },
+    };
+
+    try {
+      const rzp = new window.Razorpay(options);
+      rzp.on("payment.failed", (resp) => {
+        const reason = resp?.error?.description || "Payment failed. Please try another UPI app or card.";
+        statusBox.textContent = reason;
+        statusBox.removeAttribute("hidden");
+      });
+      rzp.open();
+    } catch (err) {
+      statusBox.textContent = "Razorpay popup could not open. Please disable popup blockers and retry.";
+      statusBox.removeAttribute("hidden");
+    }
   });
+}
+
+/* --------------------------------------------------------------------------
+   8. Random Non-Repeated Buyer Notification Popup Toast
+   -------------------------------------------------------------------------- */
+function initSalesToast() {
+  const toast = document.getElementById("sales-toast");
+  const initialsEl = document.getElementById("sales-toast-initials");
+  const nameEl = document.getElementById("sales-toast-name");
+  const metaEl = document.getElementById("sales-toast-meta");
+  const timeEl = document.getElementById("sales-toast-time");
+  const closeBtn = document.getElementById("sales-toast-close");
+  if (!toast || !nameEl) return;
+
+  const buyers = [
+    { name: "Gurwinder Singh", city: "Ludhiana", initials: "GS" },
+    { name: "Harpreet Kaur", city: "Amritsar", initials: "HK" },
+    { name: "Manpreet Singh", city: "Mohali", initials: "MS" },
+    { name: "Jasleen Kaur", city: "Patiala", initials: "JK" },
+    { name: "Amritpal Singh", city: "Jalandhar", initials: "AS" },
+    { name: "Simranjit Kaur", city: "Bathinda", initials: "SK" },
+    { name: "Dilpreet Singh", city: "Chandigarh", initials: "DS" },
+    { name: "Sukhmanpreet Kaur", city: "Brampton", initials: "SK" },
+    { name: "Arshdeep Singh", city: "Surrey", initials: "AS" },
+    { name: "Komalpreet Kaur", city: "Moga", initials: "KK" },
+    { name: "Prabhjot Singh", city: "Hoshiarpur", initials: "PS" },
+    { name: "Navdeep Kaur", city: "Sangrur", initials: "NK" },
+  ];
+
+  // Fisher-Yates shuffle so no buyer repeats until the full deck completes
+  function shuffle(arr) {
+    const copy = arr.slice();
+    for (let i = copy.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    return copy;
+  }
+
+  let deck = shuffle(buyers);
+  let idx = 0;
+  let dismissed = false;
+  let hideTimer = null;
+  let loopTimer = null;
+
+  closeBtn?.addEventListener("click", () => {
+    dismissed = true;
+    toast.classList.remove("is-visible");
+    clearTimeout(hideTimer);
+    clearTimeout(loopTimer);
+  });
+
+  function showNext() {
+    if (dismissed) return;
+    if (idx >= deck.length) {
+      deck = shuffle(buyers);
+      idx = 0;
+    }
+
+    const buyer = deck[idx];
+    idx += 1;
+    const mins = Math.floor(Math.random() * 14) + 2;
+
+    if (initialsEl) initialsEl.textContent = buyer.initials;
+    nameEl.textContent = `${buyer.name} • ${buyer.city}`;
+    if (metaEl) {
+      metaEl.textContent =
+        activeLang === "pa"
+          ? "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ ਵਿੱਚ ਸ਼ਾਮਲ (₹499)"
+          : "Joined GTA 6 Clipping Guide (₹499)";
+    }
+    if (timeEl) {
+      timeEl.textContent = activeLang === "pa" ? `${mins} ਮਿੰਟ ਪਹਿਲਾਂ` : `${mins} mins ago`;
+    }
+
+    toast.classList.add("is-visible");
+    hideTimer = window.setTimeout(() => {
+      toast.classList.remove("is-visible");
+      loopTimer = window.setTimeout(showNext, 7500);
+    }, 4800);
+  }
+
+  loopTimer = window.setTimeout(showNext, 4500);
 }
 
 function escapeHtml(str) {

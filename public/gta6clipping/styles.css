@@ -486,8 +486,8 @@ button {
 
 .hero-section {
   position: relative;
-  padding-top: 138px;
-  padding-bottom: 56px;
+  padding-top: 132px;
+  padding-bottom: 20px;
   overflow: hidden;
 }
 
@@ -569,7 +569,7 @@ button {
   position: relative;
   z-index: 2;
   max-width: 880px;
-  margin: 0 auto 48px;
+  margin: 0 auto 20px;
   padding: 0 24px;
 }
 
@@ -603,6 +603,103 @@ button {
   display: block;
   object-fit: cover;
   background: #060a14;
+}
+
+.video-overlay-ctrl {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(6, 10, 20, 0.42);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  transition: opacity 0.25s ease;
+  z-index: 3;
+}
+
+.video-overlay-ctrl[hidden] {
+  display: none;
+}
+
+.video-play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(37, 99, 235, 0.92);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 16px 38px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.video-play-btn:hover {
+  transform: scale(1.04);
+  background: var(--accent-hover);
+}
+
+.video-sound-badge {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(7, 11, 20, 0.8);
+  backdrop-filter: blur(10px);
+  color: #ffffff;
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.video-sound-badge:hover {
+  border-color: var(--accent);
+}
+
+.video-sound-badge[hidden] {
+  display: none;
+}
+
+.hero-under-strip {
+  position: relative;
+  z-index: 2;
+  max-width: 832px;
+  margin: 0 auto 22px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: rgba(13, 22, 40, 0.72);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.hero-under-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-under-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  background: #34d399;
+  box-shadow: 0 0 8px rgba(52, 211, 153, 0.6);
 }
 
 /* Clean Tool Wordmark Strip */
@@ -951,7 +1048,7 @@ button {
    ========================================================================== */
 
 .steps-section {
-  padding: 80px 0;
+  padding: 44px 0 76px;
 }
 
 .steps-grid {
@@ -1337,8 +1434,8 @@ button {
 
 .included-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
 }
 
 .included-card {
@@ -2139,11 +2236,130 @@ button {
   border-color: var(--accent);
 }
 
+.phone-row {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 8px;
+}
+
+.checkout-select {
+  height: 44px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: rgba(7, 11, 20, 0.9);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 13.5px;
+}
+
 .pay-methods {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 8px;
   margin-bottom: 18px;
+}
+
+.wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-top: 10px;
+  height: 42px;
+  border-radius: 10px;
+  background: #10b981;
+  color: #062118;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.wa-btn:hover {
+  background: #34d399;
+}
+
+/* ==========================================================================
+   Random Non-Repeated Purchase Popup Toast
+   ========================================================================== */
+
+.sales-toast {
+  position: fixed;
+  left: 20px;
+  bottom: 20px;
+  z-index: 220;
+  max-width: 330px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(13, 22, 40, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--accent-border);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  transform: translateY(20px);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+}
+
+.sales-toast.is-visible {
+  transform: translateY(0);
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.sales-toast-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  color: #93c5fd;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.sales-toast-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.sales-toast-name {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.sales-toast-meta {
+  font-size: 12px;
+  color: #34d399;
+  line-height: 1.35;
+}
+
+.sales-toast-time {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.sales-toast-close {
+  background: transparent;
+  border: none;
+  color: var(--muted);
+  font-size: 14px;
+  padding: 2px 4px;
+  align-self: flex-start;
+}
+
+.sales-toast-close:hover {
+  color: var(--ink);
 }
 
 .pay-method-btn {
@@ -2351,6 +2567,13 @@ button {
 
   .lang-gate-options {
     grid-template-columns: 1fr;
+  }
+
+  .sales-toast {
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    max-width: none;
   }
 }
 

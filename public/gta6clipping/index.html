@@ -135,19 +135,39 @@
         </div>
       </div>
 
-      <!-- Landscape Video with Outer Frame Overlay Glow -->
+      <!-- Landscape Video with Outer Frame Overlay Glow (Autoplays Once -> Pauses -> Play on Click) -->
       <div class="hero-video-wrap reveal-fade">
         <div class="hero-video-frame">
           <video
-            controls
+            id="hero-video"
+            autoplay
+            muted
             playsinline
-            preload="metadata"
+            preload="auto"
             poster="/gta6clipping/assets/gta6-clipping-guide-16x9-cover.jpg"
             aria-label="GTA 6 Clipping Guide in Punjabi preview video"
           >
             <source src="/gta6clipping/assets/gta6-clipping-guide-16x9.mp4" type="video/mp4" />
           </video>
+
+          <div class="video-overlay-ctrl" id="video-overlay-ctrl" hidden>
+            <button type="button" class="video-play-btn" id="video-play-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+              <span data-i18n="vid_play">Watch Guide Video</span>
+            </button>
+          </div>
+
+          <button type="button" class="video-sound-badge" id="video-sound-btn">
+            <span data-i18n="vid_unmute">🔊 Tap to Play with Sound</span>
+          </button>
         </div>
+      </div>
+
+      <!-- Compact Under-Video Highlights Strip (Fills Gap Cleanly) -->
+      <div class="hero-under-strip reveal-fade">
+        <span class="hero-under-item"><span class="hero-under-dot" aria-hidden="true"></span><span data-i18n="under_1">Complete Punjabi Clipping Guide</span></span>
+        <span class="hero-under-item"><span class="hero-under-dot" aria-hidden="true"></span><span data-i18n="under_2">PC, Laptop &amp; Mobile Friendly</span></span>
+        <span class="hero-under-item"><span class="hero-under-dot" aria-hidden="true"></span><span data-i18n="under_3">Instant Access After ₹499 Payment</span></span>
       </div>
 
       <!-- Free Tools Ticker -->
@@ -269,38 +289,50 @@
         <div class="included-grid">
           <article class="included-card">
             <span class="included-num">01</span>
-            <h3 data-i18n="inc1_t">Full Punjabi Video Walkthroughs</h3>
-            <p data-i18n="inc1_d">Clear step-by-step screen recordings in Punjabi showing every click from downloading free tools to exporting your first Short.</p>
+            <h3 data-i18n="inc1_t">Complete Guide on Clipping in Punjabi</h3>
+            <p data-i18n="inc1_d">Clear step-by-step video lessons in simple Punjabi covering everything from picking GTA 6 clips to scaling views.</p>
           </article>
 
           <article class="included-card">
             <span class="included-num">02</span>
-            <h3 data-i18n="inc2_t">Free Whisper &amp; Gemini Hook Finder</h3>
-            <p data-i18n="inc2_d">Exact setup to transcribe long GTA 6 streams locally for ₹0 and pull viral clip timestamps in minutes—no OpusClip needed.</p>
+            <h3 data-i18n="inc2_t">Free AI Tool Setup in PC or Laptop</h3>
+            <p data-i18n="inc2_d">Exact walkthrough to install and run free local AI clipping, transcription, and editing tools on Windows or Mac for ₹0.</p>
           </article>
 
           <article class="included-card">
             <span class="included-num">03</span>
-            <h3 data-i18n="inc3_t">9:16 Retention Editing &amp; SRT Captions</h3>
-            <p data-i18n="inc3_d">Free DaVinci Resolve &amp; CapCut workflow for punch-in zooms, dynamic pop-in subtitles, and crisp audio without paid plugins.</p>
+            <h3 data-i18n="inc3_t">Use Free Clipping Tool in Mobile</h3>
+            <p data-i18n="inc3_d">Full mobile workflow so you can clip, auto-caption, and export viral GTA 6 Shorts straight from your phone.</p>
           </article>
 
           <article class="included-card">
             <span class="included-num">04</span>
-            <h3 data-i18n="inc4_t">50+ Copy-Paste GTA 6 Prompts</h3>
-            <p data-i18n="inc4_d">Ready-to-use free AI prompts for 0.5-second scroll-stopper hooks, lore breakdowns, and clickable Shorts titles.</p>
+            <h3 data-i18n="inc4_t">How to Find &amp; Join Campaigns</h3>
+            <p data-i18n="inc4_d">Step-by-step guide to discovering active creator clipping campaigns, qualifying fast, and getting paid per view.</p>
           </article>
 
           <article class="included-card">
             <span class="included-num">05</span>
-            <h3 data-i18n="inc5_t">Copyright &amp; Monetization Checklist</h3>
-            <p data-i18n="inc5_d">Practical transformation rules so your GTA 6 clips stay eligible for YouTube Shorts &amp; Reels payouts without reused-content flags.</p>
+            <h3 data-i18n="inc5_t">How to Earn Without Campaigns</h3>
+            <p data-i18n="inc5_d">Build your own Shorts &amp; Reels revenue stream independently through creator funds, sponsorships, and digital funnels.</p>
           </article>
 
           <article class="included-card">
             <span class="included-num">06</span>
-            <h3 data-i18n="inc6_t">Lifetime GTA 6 Launch Updates</h3>
-            <p data-i18n="inc6_d">Free access to every future prompt pack and workflow update whenever Trailer 2 or GTA 6 launch footage drops.</p>
+            <h3 data-i18n="inc6_t">24/7 Support for AI Tools Setup</h3>
+            <p data-i18n="inc6_d">Stuck installing a free AI tool or setting up captions? Get dedicated 24/7 WhatsApp support whenever you need help.</p>
+          </article>
+
+          <article class="included-card">
+            <span class="included-num">07</span>
+            <h3 data-i18n="inc7_t">Lifetime Access to the Guide</h3>
+            <p data-i18n="inc7_d">Pay ₹499 once and keep permanent access—including every future GTA 6 Trailer 2 and launch-day update.</p>
+          </article>
+
+          <article class="included-card">
+            <span class="included-num">08</span>
+            <h3 data-i18n="inc8_t">Instant Access After Payment</h3>
+            <p data-i18n="inc8_d">Right after Razorpay payment completes, you are redirected to WhatsApp with your receipt for immediate delivery.</p>
           </article>
         </div>
       </div>
@@ -710,8 +742,22 @@
 
       <form id="checkout-form" novalidate>
         <div class="checkout-field">
-          <label for="buyer-name" data-i18n="co_name_label">Name</label>
+          <label for="buyer-name" data-i18n="co_name_label">Full Name</label>
           <input id="buyer-name" type="text" class="checkout-input" placeholder="Your name" required />
+        </div>
+
+        <div class="checkout-field">
+          <label for="buyer-mobile" data-i18n="co_mobile_label">WhatsApp / Mobile Number</label>
+          <div class="phone-row">
+            <select id="buyer-code" class="checkout-select" aria-label="Country code">
+              <option value="+91">🇮🇳 +91</option>
+              <option value="+1">🇨🇦 +1</option>
+              <option value="+44">🇬🇧 +44</option>
+              <option value="+61">🇦🇺 +61</option>
+              <option value="+971">🇦🇪 +971</option>
+            </select>
+            <input id="buyer-mobile" type="tel" inputmode="numeric" maxlength="10" class="checkout-input" placeholder="10-digit WhatsApp number" required />
+          </div>
         </div>
 
         <div class="checkout-field">
@@ -720,7 +766,7 @@
         </div>
 
         <div class="checkout-field">
-          <label data-i18n="co_pay_label">Payment Method</label>
+          <label data-i18n="co_pay_label">Payment Method (via Razorpay)</label>
           <div class="pay-methods" role="radiogroup" aria-label="Payment method">
             <button type="button" class="pay-method-btn is-selected" data-pay-method="UPI / GPay">UPI / GPay</button>
             <button type="button" class="pay-method-btn" data-pay-method="Card">Card</button>
@@ -729,7 +775,7 @@
         </div>
 
         <button type="submit" class="btn btn-primary btn-full" id="checkout-submit-btn" data-i18n="co_submit">
-          Join Now — Pay ₹499
+          Join Now — Pay ₹499 via Razorpay
         </button>
 
         <div class="checkout-status" id="checkout-status" hidden></div>
@@ -737,6 +783,18 @@
     </div>
   </div>
 
+  <!-- Random Non-Repeated Purchase Notification Toast -->
+  <aside class="sales-toast" id="sales-toast" aria-live="polite" aria-atomic="true">
+    <div class="sales-toast-badge" id="sales-toast-initials">GS</div>
+    <div class="sales-toast-body">
+      <div class="sales-toast-name" id="sales-toast-name">Gurwinder Singh • Ludhiana</div>
+      <div class="sales-toast-meta" id="sales-toast-meta">Joined GTA 6 Clipping Guide (₹499)</div>
+      <div class="sales-toast-time" id="sales-toast-time">2 mins ago</div>
+    </div>
+    <button type="button" class="sales-toast-close" id="sales-toast-close" aria-label="Dismiss notification">✕</button>
+  </aside>
+
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
   <script src="/gta6clipping/script.js"></script>
 </body>
 </html>
