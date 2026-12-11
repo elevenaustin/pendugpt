@@ -562,56 +562,47 @@ button {
 }
 
 /* ==========================================================================
-   Earning Cards Marquee (Pure Images + Drop Shadow Only, No Overlaid Text)
+   Hero Landscape Video with Outer Frame Overlay Glow
    ========================================================================== */
 
-.hero-showcase-wrap {
+.hero-video-wrap {
   position: relative;
   z-index: 2;
+  max-width: 880px;
+  margin: 0 auto 48px;
+  padding: 0 24px;
+}
+
+.hero-video-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -22px 6px;
+  border-radius: 34px;
+  background: radial-gradient(ellipse at 50% 45%, rgba(59, 130, 246, 0.52) 0%, rgba(37, 99, 235, 0.24) 48%, transparent 74%);
+  filter: blur(36px);
+  z-index: -1;
+  pointer-events: none;
+}
+
+.hero-video-frame {
+  position: relative;
   width: 100%;
-  margin-bottom: 44px;
-}
-
-.hero-marquee {
-  width: 100%;
-  overflow: hidden;
-  padding: 20px 0 46px;
-  mask-image: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 6%, rgba(0, 0, 0, 1) 94%, rgba(0, 0, 0, 0) 100%);
-  -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 1) 6%, rgba(0, 0, 0, 1) 94%, rgba(0, 0, 0, 0) 100%);
-}
-
-.marquee-track {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  width: max-content;
-  will-change: transform;
-}
-
-.showcase-card {
-  flex: 0 0 auto;
-  width: 490px;
   aspect-ratio: 16 / 9;
-  border-radius: 18px;
+  border-radius: 20px;
   overflow: hidden;
-  background: #080d18;
-  box-shadow: var(--shadow-earning);
-  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  background: #060a14;
+  border: 1px solid rgba(96, 165, 250, 0.38);
+  box-shadow:
+    0 28px 72px rgba(0, 0, 0, 0.8),
+    0 0 48px rgba(59, 130, 246, 0.24);
 }
 
-.showcase-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 34px 72px rgba(0, 0, 0, 0.86), 0 14px 36px rgba(59, 130, 246, 0.24);
-}
-
-.showcase-card img {
+.hero-video-frame video {
   width: 100%;
   height: 100%;
+  display: block;
   object-fit: cover;
-}
-
-.mobile-carousel {
-  display: none;
+  background: #060a14;
 }
 
 /* Clean Tool Wordmark Strip */
@@ -1337,50 +1328,134 @@ button {
 }
 
 /* ==========================================================================
-   Clip Formats Grid (Clean 6-Card Layout)
+   What's Included in the Full Guide (Cards Grid)
    ========================================================================== */
 
-.works-section {
+.included-section {
   padding: 80px 0;
 }
 
-.formats-grid {
+.included-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
 }
 
-.format-card {
-  background: var(--surface);
+.included-card {
+  background: linear-gradient(160deg, rgba(16, 28, 52, 0.86) 0%, rgba(10, 17, 32, 0.92) 100%);
   border: 1px solid var(--border);
   border-radius: 18px;
-  padding: 24px;
+  padding: 26px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
+  box-shadow: var(--shadow-card);
   transition: border-color 0.25s ease, transform 0.25s ease;
 }
 
-.format-card:hover {
+.included-card:hover {
   border-color: var(--accent-border);
-  transform: translateY(-2px);
+  transform: translateY(-3px);
 }
 
-.format-card h3 {
+.included-num {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 34px;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.included-card h3 {
   font-size: 19px;
   font-weight: 600;
   letter-spacing: -0.02em;
   color: var(--ink);
 }
 
-.format-card p {
-  font-size: 14px;
+.included-card p {
+  font-size: 14.5px;
   line-height: 1.55;
   color: var(--muted);
 }
 
 /* ==========================================================================
-   Paid AI vs ₹0 Stack Comparison Table
+   Punjabi Student Reviews (with Student Portraits)
+   ========================================================================== */
+
+.reviews-section {
+  padding: 80px 0;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.review-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 18px;
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.review-card:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+}
+
+.review-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #fbbf24;
+  font-size: 15px;
+}
+
+.review-quote {
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.review-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  object-fit: cover;
+  object-position: center 18%;
+  border: 2px solid var(--accent-border);
+  flex-shrink: 0;
+}
+
+.review-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.review-role {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   Paid AI Expenses (Red) vs Free Savings (Green) Comparison Table
    ========================================================================== */
 
 .stack-section {
@@ -1388,7 +1463,7 @@ button {
 }
 
 .stack-table-card {
-  max-width: 920px;
+  max-width: 960px;
   margin: 0 auto;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -1399,7 +1474,7 @@ button {
 
 .stack-row {
   display: grid;
-  grid-template-columns: 1.2fr 1.2fr 1.2fr 0.6fr;
+  grid-template-columns: 1.15fr 1.25fr 1.15fr 0.75fr;
   gap: 16px;
   align-items: center;
   padding: 18px 24px;
@@ -1427,8 +1502,16 @@ button {
 }
 
 .stack-paid {
-  color: var(--muted);
-  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(239, 68, 68, 0.13);
+  border: 1px solid rgba(239, 68, 68, 0.28);
+  color: #fca5a5;
+  font-size: 13.5px;
+  font-weight: 600;
   text-decoration: line-through;
 }
 
@@ -1440,10 +1523,14 @@ button {
 
 .stack-cost {
   justify-self: end;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(16, 185, 129, 0.34);
   font-family: var(--font-ui);
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 700;
-  color: var(--accent);
+  color: #34d399;
 }
 
 .stack-summary {
@@ -1453,18 +1540,20 @@ button {
   flex-wrap: wrap;
   gap: 14px;
   padding: 20px 24px;
-  background: rgba(59, 130, 246, 0.1);
-  border-top: 1px solid var(--accent-border);
+  background: linear-gradient(90deg, rgba(239, 68, 68, 0.1) 0%, rgba(16, 185, 129, 0.14) 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.stack-summary strong {
-  color: var(--ink);
+.stack-burn {
+  color: #f87171;
+  font-weight: 700;
   font-size: 15px;
 }
 
-.stack-summary span {
-  color: var(--accent);
+.stack-save {
+  color: #34d399;
   font-weight: 700;
+  font-size: 16px;
 }
 
 /* ==========================================================================
@@ -1538,7 +1627,43 @@ button {
   font-family: var(--font-ui);
   font-size: 12px;
   font-weight: 700;
-  color: var(--accent);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.16);
+  border: 1px solid rgba(16, 185, 129, 0.34);
+  color: #34d399;
+}
+
+.expense-tag {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(239, 68, 68, 0.14);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  color: #fca5a5;
+}
+
+.price-burn-note {
+  font-size: 14px;
+  color: #fca5a5;
+  line-height: 1.5;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(239, 68, 68, 0.09);
+  border: 1px solid rgba(239, 68, 68, 0.22);
+}
+
+.price-save-note {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #34d399;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.26);
+  text-align: center;
 }
 
 .price-row {
@@ -2016,49 +2141,9 @@ button {
 
 .pay-methods {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 8px;
-  margin-bottom: 14px;
-}
-
-.trial-schedule {
-  padding: 12px 14px;
-  border-radius: 12px;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid var(--border);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-bottom: 14px;
-  font-size: 13px;
-}
-
-.trial-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  color: var(--ink-soft);
-}
-
-.trial-row strong {
-  color: var(--ink);
-}
-
-.mandate-consent {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
-  margin-bottom: 16px;
-  font-size: 12.5px;
-  line-height: 1.45;
-  color: var(--muted);
-  cursor: pointer;
-}
-
-.mandate-consent input {
-  margin-top: 2px;
-  accent-color: var(--accent);
+  margin-bottom: 18px;
 }
 
 .pay-method-btn {
@@ -2113,7 +2198,7 @@ button {
   }
 
   .steps-grid,
-  .formats-grid {
+  .included-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
@@ -2221,7 +2306,8 @@ button {
   }
 
   .steps-grid,
-  .formats-grid,
+  .included-grid,
+  .reviews-grid,
   .pricing-grid {
     grid-template-columns: 1fr;
   }
