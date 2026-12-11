@@ -1,24 +1,24 @@
 /**
- * PenduClipper — Editorial Interactions, Language Gate/Switcher, Marquees & Checkout
+ * PenduClipper — Crashcourse Classroom, Bilingual EN/PA Switcher & ₹49 Trial Checkout
  */
 
 const TRANSLATIONS = {
   en: {
     nav_home: "Home",
-    nav_inside: "Inside",
     nav_workflow: "Workflow",
+    nav_classroom: "Classroom",
     nav_stack: "Free Stack",
     nav_pricing: "Pricing",
     nav_faq: "FAQ",
-    nav_cta: "Get Guide — ₹499",
+    nav_cta: "Start ₹49 Trial",
 
-    hero_eyebrow: "GTA 6 CLIPPING PLAYBOOK",
+    hero_eyebrow: "GTA 6 AI CLIPPING CRASHCOURSE",
     hero_title: '<span class="title-line">Clip GTA 6 Faster.</span><span class="title-line"><em class="serif-italic">Zero Paid AI Tools.</em></span>',
-    hero_subtitle: "A practical digital guide showing how to find viral GTA 6 clips, auto-caption, edit, and publish Shorts & Reels using only free AI tools—no monthly subscriptions.",
-    hero_cta_primary: "Get the Guide — ₹499",
-    hero_cta_secondary: "See What’s Inside",
-    hero_price_now: "₹499 one-time",
-    hero_price_access: "• Lifetime access",
+    hero_subtitle: "A practical crashcourse showing how to find viral GTA 6 clips, auto-caption, edit, and earn in Dollars using only free AI tools. Start your 24-hour Module 1 trial for ₹49.",
+    hero_cta_primary: "Start 24h Trial — ₹49",
+    hero_cta_secondary: "Preview Classroom",
+    hero_price_now: "₹49 today (24h trial)",
+    hero_price_access: "• ₹450 once after 24h (Total ₹499)",
     tools_label: "Built around 100% free creator & AI tools",
 
     inside_heading: 'A complete workflow to clip <em class="serif-italic">GTA 6</em> without paying monthly <em class="serif-italic">AI bills.</em>',
@@ -61,6 +61,22 @@ const TRANSLATIONS = {
     s3_title: "Start Clipping & Earn in Dollars",
     s3_desc: "Publish daily on Shorts & Reels to earn USD payouts—even your first $100 translates to ₹8,500+ INR with zero AI tool cost.",
 
+    cr_eyebrow: "CRASHCOURSE CLASSROOM",
+    cr_heading: 'Try Module 1 for ₹49,<br /><em class="serif-italic">unlock the rest in 24h.</em>',
+    cr_portal_name: "PenduClipper Classroom • GTA 6 Crashcourse",
+    cr_progress: "1 / 4 Modules Open in Trial",
+    cr_status_preview: "24h Trial • ₹49",
+    cr_status_active: "Trial Active • Module 1 Open",
+    cr_tag_trial: "₹49 Trial Open",
+    cr_tag_locked: "🔒 After 24h (₹450)",
+    cr_m1_badge: "MODULE 01 • UNLOCKED IN ₹49 TRIAL",
+    cr_m1_title: "YouTube Link + Free AI Clip Finder",
+    cr_m1_desc: "Start right away during your 24-hour ₹49 trial: copy any GTA 6 YouTube link and run our ₹0 Whisper + Gemini setup to pull your first viral clip timestamps.",
+    cr_m2_title: "9:16 Retention Editing & Free Captions",
+    cr_m3_title: "Safe Monetization & Dollar Payouts",
+    cr_m4_title: "50+ Hook Prompts & Vice Presets",
+    cr_banner_trial: "Module 1 unlocks immediately for ₹49. Modules 2–4 unlock once ₹450 settles after 24 hours—or cancel inside 24h and pay ₹0 more.",
+
     fmt_eyebrow: "CLIP ANGLES",
     fmt_heading: 'Formats that hold<br /><em class="serif-italic">attention.</em>',
     f1_title: "Frame-by-Frame Easter Eggs",
@@ -101,74 +117,78 @@ const TRANSLATIONS = {
     pr_l2: "Credit limits on exports",
     pr_l3: "Paywalled captions & voices",
     pr_l4: "No GTA 6 niche playbook",
-    pr_right_badge: "Complete Guide",
+    pr_right_badge: "24h Trial + Full Access",
     pr_save: "75% OFF",
-    pr_one_time: "one-time",
-    pr_r1: "Full GTA 6 Clipping Guide (PDF + Notion)",
-    pr_r2: "Complete ₹0/month AI Tool Setup",
-    pr_r3: "50+ Copy-Paste Hook & Script Prompts",
-    pr_r4: "Free SRT Caption & Audio Workflow",
-    pr_r5: "Lifetime Updates + 7-Day Guarantee",
-    pr_cta: "Get Instant Access — ₹499",
-    pr_trust: "UPI • GPay • PhonePe • Cards • Instant Delivery",
+    pr_one_time: "today (then ₹450 once after 24h)",
+    pr_r1: "Instant Module 1 Access for ₹49 (24-Hour Trial)",
+    pr_r2: "₹450 One-Time Auto-Pay After 24h (Total ₹499)",
+    pr_r3: "Unlocks Modules 2, 3 & 50+ Prompt Vault",
+    pr_r4: "100% Free AI Tool Stack (₹0/mo Recurring)",
+    pr_r5: "Cancel Anytime Within 24h • Lifetime Updates",
+    pr_cta: "Start 24h Trial — ₹49",
+    pr_trust: "UPI Autopay • Card Mandate • Cancel in 24h",
     pr_q: "Questions before buying?",
     pr_email: "Email Support",
 
     faq_heading: 'Frequently Asked <em class="serif-italic">Questions.</em>',
     faq1_q: "Are the AI tools in the guide actually free?",
     faq1_a: "Yes. Every tool covered—local Whisper, Gemini free tier, DaVinci Resolve, CapCut free tier, OBS, Audacity, and Edge TTS—works at ₹0/month with no paid subscriptions or API billing.",
-    faq2_q: "What do I get right after paying ₹499?",
-    faq2_a: "You receive immediate access to the full PDF playbook, Notion workflow board, prompt library, caption workflow, and monetization checklist via email and instant download.",
+    faq2_q: "How does the ₹49 trial and ₹450 Autopay work?",
+    faq2_a: "You pay ₹49 today to unlock Module 1 for 24 hours via UPI Autopay or Card Mandate. After 24 hours, the remaining ₹450 is deducted once (total ₹499) to unlock Modules 2, 3, and the Prompt Vault—with no monthly fees after that. You can cancel anytime within 24 hours before ₹450 is charged.",
     faq3_q: "Does this work on a regular laptop or phone?",
     faq3_a: "Yes. The guide includes both a Windows/Mac workflow and a lightweight browser + mobile workflow so you don’t need an expensive PC.",
     faq4_q: "Will the guide be updated as GTA 6 launches?",
-    faq4_a: "Yes. Your ₹499 purchase includes all future updates when new trailers, gameplay footage, and GTA 6 launch updates drop.",
+    faq4_a: "Yes. Your enrollment includes all future updates when new trailers, gameplay footage, and GTA 6 launch updates drop.",
     faq5_q: "What is your refund policy?",
-    faq5_a: "If you go through the guide and it doesn’t give you a working ₹0 AI clipping setup, email support within 7 days for a full ₹499 refund.",
+    faq5_a: "Cancel anytime within 24 hours before the ₹450 auto-debit runs, or email support within 7 days if the workflow doesn’t work for you.",
 
     ft_heading: 'Start clipping GTA 6 <em class="serif-italic">for ₹0/mo.</em>',
-    ft_sub: "Get the complete playbook at the ₹499 launch price instead of ₹2,000, and build your Shorts & Reels workflow without paying monthly AI bills.",
-    ft_card_eyebrow: "INSTANT ACCESS",
-    ft_l1: "PDF Playbook + Notion Hub",
-    ft_l2: "100% Free AI Tool Stack",
-    ft_l3: "50+ Viral Hook Prompts",
-    ft_l4: "Lifetime Updates Included",
-    ft_buy: "Buy Now — ₹499",
-    ft_guarantee: "7-Day Money-Back Guarantee • Instant Delivery",
+    ft_sub: "Start your 24-hour Module 1 trial for ₹49 today (instead of ₹2,000), then settle ₹450 once after 24 hours for full crashcourse access.",
+    ft_card_eyebrow: "24-HOUR TRIAL ACCESS",
+    ft_l1: "Module 1 Unlocks Immediately (₹49)",
+    ft_l2: "₹450 One-Time Auto-Pay After 24h",
+    ft_l3: "Modules 2–4 & 50+ Viral Prompts",
+    ft_l4: "Cancel in 24h • No Monthly Fee",
+    ft_buy: "Start 24h Trial — ₹49",
+    ft_guarantee: "Total ₹499 after 24h • Cancel Anytime Before Trial Ends",
 
     sub_refund: "Refund Policy",
     sub_support: "Support",
     sub_terms: "Terms",
     sub_privacy: "Privacy",
-    sub_disclaimer: "Independent creator guide. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.",
+    sub_disclaimer: "Independent creator crashcourse. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.",
 
-    co_eyebrow: "CHECKOUT",
-    co_title: "GTA 6 Clipping Guide",
-    co_item: "Complete Guide + ₹0 AI Stack",
-    co_sub: "PDF + Notion Hub + Prompt Pack",
+    co_eyebrow: "24-HOUR TRIAL CHECKOUT",
+    co_title: "GTA 6 Clipping Crashcourse",
+    co_item: "Module 1 Trial Today + Full Access After 24h",
+    co_sub: "One-time ₹450 settlement after 24h • No monthly fee",
+    co_due_now: "Due today (unlocks Module 1)",
+    co_due_later: "Auto-debit once after 24h (unlocks Modules 2–4)",
+    co_total_course: "Total crashcourse price (vs ₹2,000)",
     co_name_label: "Name",
     co_email_label: "Delivery Email",
-    co_pay_label: "Payment Method",
-    co_submit: "Pay ₹499 & Download",
-    co_err: "Please enter your name and a valid delivery email address.",
+    co_pay_label: "Autopay Mandate Method",
+    co_consent: "I authorize ₹49 today for 24-hour Module 1 trial access and a single ₹450 auto-debit after 24 hours unless cancelled.",
+    co_submit: "Activate ₹49 Trial & Unlock Module 1",
+    co_err: "Please enter your name, a valid email, and accept the 24h trial mandate.",
   },
 
   pa: {
     nav_home: "ਹੋਮ",
-    nav_inside: "ਅੰਦਰ ਕੀ ਹੈ",
     nav_workflow: "ਤਰੀਕਾ",
+    nav_classroom: "ਕਲਾਸਰੂਮ",
     nav_stack: "ਮੁਫ਼ਤ ਟੂਲ",
     nav_pricing: "ਕੀਮਤ",
     nav_faq: "ਸਵਾਲ-ਜਵਾਬ",
-    nav_cta: "ਗਾਈਡ ਲਓ — ₹499",
+    nav_cta: "₹49 ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ",
 
-    hero_eyebrow: "GTA 6 ਕਲਿੱਪਿੰਗ ਪਲੇਬੁੱਕ",
+    hero_eyebrow: "GTA 6 AI ਕਲਿੱਪਿੰਗ ਕ੍ਰੈਸ਼ਕੋਰਸ",
     hero_title: '<span class="title-line">GTA 6 ਕਲਿੱਪ ਬਣਾਓ ਤੇਜ਼।</span><span class="title-line"><em class="serif-italic">ਬਿਨਾਂ ਪੈਸੇ AI ਟੂਲਜ਼।</em></span>',
-    hero_subtitle: "ਇੱਕ ਪੂਰੀ ਡਿਜੀਟਲ ਗਾਈਡ ਜੋ ਸਿਖਾਉਂਦੀ ਹੈ ਕਿ ਸਿਰਫ਼ ਮੁਫ਼ਤ AI ਟੂਲਜ਼ ਨਾਲ GTA 6 ਦੇ ਵਾਇਰਲ ਕਲਿੱਪ ਕਿਵੇਂ ਲੱਭਣੇ, ਕੈਪਸ਼ਨ ਲਾਉਣੇ, ਐਡਿਟ ਕਰਨੇ ਤੇ Shorts/Reels ਪਾਉਣੇ ਹਨ — ਕੋਈ ਮਹੀਨਾਵਾਰ ਖ਼ਰਚ ਨਹੀਂ।",
-    hero_cta_primary: "ਗਾਈਡ ਖਰੀਦੋ — ₹499",
-    hero_cta_secondary: "ਅੰਦਰ ਕੀ ਮਿਲੇਗਾ",
-    hero_price_now: "₹499 ਇੱਕ ਵਾਰ",
-    hero_price_access: "• ਲਾਈਫ਼ਟਾਈਮ ਐਕਸੈਸ",
+    hero_subtitle: "ਇੱਕ ਪ੍ਰੈਕਟੀਕਲ ਕ੍ਰੈਸ਼ਕੋਰਸ ਜੋ ਸਿਖਾਉਂਦਾ ਹੈ ਕਿ ਸਿਰਫ਼ ਮੁਫ਼ਤ AI ਟੂਲਜ਼ ਨਾਲ GTA 6 ਦੇ ਵਾਇਰਲ ਕਲਿੱਪ ਕਿਵੇਂ ਬਣਾਉਣੇ ਅਤੇ ਡਾਲਰਾਂ ਵਿੱਚ ਕਮਾਉਣਾ ਹੈ। ਸਿਰਫ਼ ₹49 ਵਿੱਚ 24-ਘੰਟੇ ਦਾ Module 1 ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ।",
+    hero_cta_primary: "24h ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ — ₹49",
+    hero_cta_secondary: "ਕਲਾਸਰੂਮ ਦੇਖੋ",
+    hero_price_now: "ਅੱਜ ₹49 (24h ਟ੍ਰਾਇਲ)",
+    hero_price_access: "• 24h ਬਾਅਦ ₹450 ਇੱਕ ਵਾਰ (ਕੁੱਲ ₹499)",
     tools_label: "100% ਮੁਫ਼ਤ ਕ੍ਰਿਏਟਰ ਅਤੇ AI ਟੂਲਜ਼ ’ਤੇ ਆਧਾਰਿਤ",
 
     inside_heading: '<em class="serif-italic">GTA 6</em> ਕਲਿੱਪ ਕਰਨ ਦਾ ਪੂਰਾ ਸਿਸਟਮ, ਬਿਨਾਂ ਮਹੀਨਾਵਾਰ <em class="serif-italic">AI ਬਿੱਲਾਂ ਦੇ।</em>',
@@ -211,6 +231,22 @@ const TRANSLATIONS = {
     s3_title: "ਕਲਿੱਪਿੰਗ ਸ਼ੁਰੂ ਕਰੋ ਤੇ ਡਾਲਰਾਂ ਵਿੱਚ ਕਮਾਓ",
     s3_desc: "Shorts ਤੇ Reels ’ਤੇ ਰੋਜ਼ ਕਲਿੱਪ ਪਾ ਕੇ USD ਵਿੱਚ ਕਮਾਈ ਸ਼ੁਰੂ ਕਰੋ — ਪਹਿਲੇ $100 ਵੀ ਲਗਭਗ ₹8,500+ INR ਬਣਦੇ ਹਨ, ਬਿਨਾਂ ਕਿਸੇ AI ਖ਼ਰਚੇ ਦੇ।",
 
+    cr_eyebrow: "ਕ੍ਰੈਸ਼ਕੋਰਸ ਕਲਾਸਰੂਮ",
+    cr_heading: '₹49 ਵਿੱਚ Module 1 ਅਜ਼ਮਾਓ,<br /><em class="serif-italic">ਬਾਕੀ 24 ਘੰਟਿਆਂ ਵਿੱਚ ਖੁੱਲ੍ਹੇਗਾ।</em>',
+    cr_portal_name: "PenduClipper ਕਲਾਸਰੂਮ • GTA 6 ਕ੍ਰੈਸ਼ਕੋਰਸ",
+    cr_progress: "ਟ੍ਰਾਇਲ ਵਿੱਚ 1 / 4 ਮਾਡਿਊਲ ਖੁੱਲ੍ਹੇ",
+    cr_status_preview: "24h ਟ੍ਰਾਇਲ • ₹49",
+    cr_status_active: "ਟ੍ਰਾਇਲ ਚਾਲੂ • Module 1 ਖੁੱਲ੍ਹਾ",
+    cr_tag_trial: "₹49 ਟ੍ਰਾਇਲ ਖੁੱਲ੍ਹਾ",
+    cr_tag_locked: "🔒 24h ਬਾਅਦ (₹450)",
+    cr_m1_badge: "MODULE 01 • ₹49 ਟ੍ਰਾਇਲ ਵਿੱਚ ਖੁੱਲ੍ਹਾ",
+    cr_m1_title: "YouTube ਲਿੰਕ + ਮੁਫ਼ਤ AI ਕਲਿੱਪ ਖੋਜ",
+    cr_m1_desc: "₹49 ਦੇ 24-ਘੰਟੇ ਟ੍ਰਾਇਲ ਵਿੱਚ ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰੋ: GTA 6 YouTube ਲਿੰਕ ਕਾਪੀ ਕਰੋ ਤੇ ₹0 Whisper + Gemini ਨਾਲ ਪਹਿਲੇ ਵਾਇਰਲ ਕਲਿੱਪ ਕੱਢੋ।",
+    cr_m2_title: "9:16 ਰਿਟੈਂਸ਼ਨ ਐਡਿਟਿੰਗ ਤੇ ਕੈਪਸ਼ਨ",
+    cr_m3_title: "ਸੁਰੱਖਿਅਤ ਕਮਾਈ ਤੇ ਡਾਲਰ ਪੇਆਊਟ",
+    cr_m4_title: "50+ ਹੁੱਕ ਪ੍ਰੋਂਪਟ ਤੇ ਪ੍ਰੀਸੈੱਟ",
+    cr_banner_trial: "₹49 ਵਿੱਚ Module 1 ਤੁਰੰਤ ਖੁੱਲ੍ਹਦਾ ਹੈ। Modules 2–4 24 ਘੰਟਿਆਂ ਬਾਅਦ ₹450 ਕੱਟਣ ’ਤੇ ਖੁੱਲ੍ਹਦੇ ਹਨ — ਜਾਂ 24h ਅੰਦਰ ਰੱਦ ਕਰੋ।",
+
     fmt_eyebrow: "ਕਲਿੱਪ ਐਂਗਲ",
     fmt_heading: 'ਉਹ ਫ਼ਾਰਮੈਟ ਜੋ ਵਿਊਅਰ<br /><em class="serif-italic">ਨੂੰ ਰੋਕ ਕੇ ਰੱਖਣ।</em>',
     f1_title: "ਫ਼੍ਰੇਮ-ਬਾਈ-ਫ਼੍ਰੇਮ ਈਸਟਰ ਐੱਗਜ਼",
@@ -251,61 +287,167 @@ const TRANSLATIONS = {
     pr_l2: "ਐਕਸਪੋਰਟ ਉੱਤੇ ਕ੍ਰੈਡਿਟ ਲਿਮਿਟ",
     pr_l3: "ਕੈਪਸ਼ਨ ਤੇ ਵੌਇਸ ਲਈ ਵਾਧੂ ਪੈਸੇ",
     pr_l4: "GTA 6 ਲਈ ਕੋਈ ਖਾਸ ਗਾਈਡ ਨਹੀਂ",
-    pr_right_badge: "ਪੂਰੀ ਗਾਈਡ",
+    pr_right_badge: "24h ਟ੍ਰਾਇਲ + ਪੂਰਾ ਕੋਰਸ",
     pr_save: "75% ਛੋਟ",
-    pr_one_time: "ਇੱਕ ਵਾਰ",
-    pr_r1: "ਪੂਰੀ GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ (PDF + Notion)",
-    pr_r2: "ਪੂਰਾ ₹0/ਮਹੀਨਾ AI ਟੂਲ ਸੈੱਟਅੱਪ",
-    pr_r3: "50+ ਕਾਪੀ-ਪੇਸਟ ਹੁੱਕ ਤੇ ਸਕ੍ਰਿਪਟ ਪ੍ਰੋਂਪਟ",
-    pr_r4: "ਮੁਫ਼ਤ SRT ਕੈਪਸ਼ਨ ਤੇ ਆਡੀਓ ਵਰਕਫ਼ਲੋ",
-    pr_r5: "ਲਾਈਫ਼ਟਾਈਮ ਅਪਡੇਟ + 7-ਦਿਨ ਗਾਰੰਟੀ",
-    pr_cta: "ਤੁਰੰਤ ਐਕਸੈਸ ਲਓ — ₹499",
-    pr_trust: "UPI • GPay • PhonePe • ਕਾਰਡ • ਤੁਰੰਤ ਡਿਲੀਵਰੀ",
+    pr_one_time: "ਅੱਜ (24h ਬਾਅਦ ₹450 ਇੱਕ ਵਾਰ)",
+    pr_r1: "₹49 ਵਿੱਚ ਤੁਰੰਤ Module 1 (24-ਘੰਟੇ ਟ੍ਰਾਇਲ)",
+    pr_r2: "24h ਬਾਅਦ ₹450 ਇੱਕ-ਵਾਰ ਆਟੋ-ਪੇ (ਕੁੱਲ ₹499)",
+    pr_r3: "Modules 2, 3 ਤੇ 50+ ਪ੍ਰੋਂਪਟ ਵਾਲਟ ਖੁੱਲ੍ਹੇਗਾ",
+    pr_r4: "100% ਮੁਫ਼ਤ AI ਟੂਲ ਸਟੈਕ (₹0 ਮਹੀਨਾਵਾਰ)",
+    pr_r5: "24h ਅੰਦਰ ਕਿਸੇ ਵੀ ਵੇਲੇ ਰੱਦ ਕਰੋ • ਲਾਈਫ਼ਟਾਈਮ ਅਪਡੇਟ",
+    pr_cta: "24h ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ — ₹49",
+    pr_trust: "UPI ਆਟੋਪੇ • ਕਾਰਡ ਮੈਂਡੇਟ • 24h ਵਿੱਚ ਰੱਦ ਕਰਨ ਦੀ ਸਹੂਲਤ",
     pr_q: "ਖਰੀਦਣ ਤੋਂ ਪਹਿਲਾਂ ਕੋਈ ਸਵਾਲ?",
     pr_email: "ਸਪੋਰਟ ਨੂੰ ਈਮੇਲ ਕਰੋ",
 
     faq_heading: 'ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ <em class="serif-italic">ਸਵਾਲ।</em>',
     faq1_q: "ਕੀ ਗਾਈਡ ਵਿੱਚ ਦੱਸੇ ਸਾਰੇ AI ਟੂਲ ਵਾਕਈ ਮੁਫ਼ਤ ਹਨ?",
     faq1_a: "ਹਾਂ। ਲੋਕਲ Whisper, Gemini ਮੁਫ਼ਤ ਟੀਅਰ, DaVinci Resolve, CapCut ਫ੍ਰੀ, OBS, Audacity ਅਤੇ Edge TTS — ਸਾਰੇ ₹0/ਮਹੀਨੇ ਵਿੱਚ ਬਿਨਾਂ ਕਿਸੇ ਪੇਡ ਪਲਾਨ ਦੇ ਚੱਲਦੇ ਹਨ।",
-    faq2_q: "₹499 ਭਰਨ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਮੈਨੂੰ ਕੀ ਮਿਲੇਗਾ?",
-    faq2_a: "ਤੁਹਾਨੂੰ ਤੁਰੰਤ ਪੂਰੀ PDF ਪਲੇਬੁੱਕ, Notion ਵਰਕਫ਼ਲੋ ਬੋਰਡ, ਪ੍ਰੋਂਪਟ ਲਾਇਬ੍ਰੇਰੀ, ਕੈਪਸ਼ਨ ਸੈੱਟਅੱਪ ਅਤੇ ਮੋਨੇਟਾਈਜ਼ੇਸ਼ਨ ਚੈੱਕਲਿਸਟ ਈਮੇਲ ਤੇ ਡਾਊਨਲੋਡ ਰਾਹੀਂ ਮਿਲ ਜਾਵੇਗੀ।",
+    faq2_q: "₹49 ਟ੍ਰਾਇਲ ਅਤੇ ₹450 ਆਟੋਪੇ ਕਿਵੇਂ ਕੰਮ ਕਰਦਾ ਹੈ?",
+    faq2_a: "ਅੱਜ ਤੁਸੀਂ UPI Autopay ਜਾਂ Card Mandate ਰਾਹੀਂ ₹49 ਦੇ ਕੇ 24 ਘੰਟਿਆਂ ਲਈ Module 1 ਖੋਲ੍ਹਦੇ ਹੋ। 24 ਘੰਟੇ ਪੂਰੇ ਹੋਣ ਤੋਂ ਬਾਅਦ ਬਾਕੀ ₹450 ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਕੱਟਦੇ ਹਨ (ਕੁੱਲ ₹499) ਅਤੇ Modules 2, 3 ਤੇ ਪ੍ਰੋਂਪਟ ਵਾਲਟ ਖੁੱਲ੍ਹ ਜਾਂਦੇ ਹਨ। 24 ਘੰਟਿਆਂ ਅੰਦਰ ਰੱਦ ਕਰਨ ’ਤੇ ₹450 ਨਹੀਂ ਕੱਟਣਗੇ।",
     faq3_q: "ਕੀ ਇਹ ਆਮ ਲੈਪਟਾਪ ਜਾਂ ਫ਼ੋਨ ’ਤੇ ਚੱਲ ਜਾਂਦਾ ਹੈ?",
     faq3_a: "ਹਾਂ। ਗਾਈਡ ਵਿੱਚ Windows/Mac ਦੇ ਨਾਲ-ਨਾਲ ਹਲਕਾ ਬ੍ਰਾਊਜ਼ਰ ਤੇ ਮੋਬਾਈਲ ਵਰਕਫ਼ਲੋ ਵੀ ਸ਼ਾਮਲ ਹੈ।",
     faq4_q: "ਕੀ GTA 6 ਲਾਂਚ ਹੋਣ ’ਤੇ ਗਾਈਡ ਅਪਡੇਟ ਹੋਵੇਗੀ?",
-    faq4_a: "ਹਾਂ। ₹499 ਵਾਲੀ ਇੱਕ ਵਾਰ ਦੀ ਖਰੀਦ ਵਿੱਚ ਨਵੇਂ ਟ੍ਰੇਲਰ, ਗੇਮਪਲੇ ਅਤੇ ਲਾਂਚ ਅਪਡੇਟਸ ਮੁਫ਼ਤ ਮਿਲਦੇ ਰਹਿਣਗੇ।",
+    faq4_a: "ਹਾਂ। ਤੁਹਾਡੀ ਐਨਰੋਲਮੈਂਟ ਵਿੱਚ ਨਵੇਂ ਟ੍ਰੇਲਰ, ਗੇਮਪਲੇ ਅਤੇ ਲਾਂਚ ਅਪਡੇਟਸ ਮੁਫ਼ਤ ਮਿਲਦੇ ਰਹਿਣਗੇ।",
     faq5_q: "ਤੁਹਾਡੀ ਰਿਫ਼ੰਡ ਪਾਲਿਸੀ ਕੀ ਹੈ?",
-    faq5_a: "ਜੇ ਗਾਈਡ ਦੇਖਣ ਤੋਂ ਬਾਅਦ ਤੁਹਾਨੂੰ ₹0 AI ਕਲਿੱਪਿੰਗ ਸੈੱਟਅੱਪ ਨਾ ਮਿਲੇ, ਤਾਂ 7 ਦਿਨਾਂ ਦੇ ਅੰਦਰ ਸਪੋਰਟ ’ਤੇ ਈਮੇਲ ਕਰਕੇ ਪੂਰੇ ₹499 ਵਾਪਸ ਲੈ ਸਕਦੇ ਹੋ।",
+    faq5_a: "24 ਘੰਟਿਆਂ ਦੇ ਅੰਦਰ ₹450 ਕੱਟਣ ਤੋਂ ਪਹਿਲਾਂ ਕਦੇ ਵੀ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ, ਜਾਂ 7 ਦਿਨਾਂ ਅੰਦਰ ਸਪੋਰਟ ’ਤੇ ਈਮੇਲ ਕਰ ਸਕਦੇ ਹੋ।",
 
     ft_heading: '₹0/ਮਹੀਨੇ ਵਿੱਚ GTA 6 <em class="serif-italic">ਕਲਿੱਪਿੰਗ ਸ਼ੁਰੂ ਕਰੋ।</em>',
-    ft_sub: "₹2,000 ਦੀ ਬਜਾਏ ₹499 ਦੀ ਲਾਂਚ ਕੀਮਤ ’ਤੇ ਪੂਰੀ ਗਾਈਡ ਲਓ ਅਤੇ ਬਿਨਾਂ ਮਹੀਨਾਵਾਰ AI ਬਿੱਲਾਂ ਦੇ ਆਪਣਾ Shorts ਤੇ Reels ਸਿਸਟਮ ਬਣਾਓ।",
-    ft_card_eyebrow: "ਤੁਰੰਤ ਐਕਸੈਸ",
-    ft_l1: "PDF ਪਲੇਬੁੱਕ + Notion ਹੱਬ",
-    ft_l2: "100% ਮੁਫ਼ਤ AI ਟੂਲ ਸਟੈਕ",
-    ft_l3: "50+ ਵਾਇਰਲ ਹੁੱਕ ਪ੍ਰੋਂਪਟ",
-    ft_l4: "ਲਾਈਫ਼ਟਾਈਮ ਅਪਡੇਟ ਸ਼ਾਮਲ",
-    ft_buy: "ਹੁਣੇ ਖਰੀਦੋ — ₹499",
-    ft_guarantee: "7-ਦਿਨ ਮਨੀ-ਬੈਕ ਗਾਰੰਟੀ • ਤੁਰੰਤ ਡਿਲੀਵਰੀ",
+    ft_sub: "ਅੱਜ ₹49 ਵਿੱਚ 24-ਘੰਟੇ ਦਾ Module 1 ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ (₹2,000 ਦੀ ਬਜਾਏ), ਅਤੇ ਪੂਰੇ ਕ੍ਰੈਸ਼ਕੋਰਸ ਲਈ 24h ਬਾਅਦ ₹450 ਇੱਕ ਵਾਰ ਦਿਓ।",
+    ft_card_eyebrow: "24-ਘੰਟੇ ਟ੍ਰਾਇਲ ਐਕਸੈਸ",
+    ft_l1: "Module 1 ਤੁਰੰਤ ਖੁੱਲ੍ਹਦਾ ਹੈ (₹49)",
+    ft_l2: "24h ਬਾਅਦ ₹450 ਇੱਕ-ਵਾਰ ਆਟੋ-ਪੇ",
+    ft_l3: "Modules 2–4 ਤੇ 50+ ਵਾਇਰਲ ਪ੍ਰੋਂਪਟ",
+    ft_l4: "24h ਵਿੱਚ ਰੱਦ ਕਰੋ • ਕੋਈ ਮਹੀਨਾਵਾਰ ਫ਼ੀਸ ਨਹੀਂ",
+    ft_buy: "24h ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ — ₹49",
+    ft_guarantee: "24h ਬਾਅਦ ਕੁੱਲ ₹499 • ਟ੍ਰਾਇਲ ਖ਼ਤਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਕਦੇ ਵੀ ਰੱਦ ਕਰੋ",
 
     sub_refund: "ਰਿਫ਼ੰਡ ਪਾਲਿਸੀ",
     sub_support: "ਸਪੋਰਟ",
     sub_terms: "ਸ਼ਰਤਾਂ",
     sub_privacy: "ਪ੍ਰਾਈਵੇਸੀ",
-    sub_disclaimer: "ਇੱਕ ਆਜ਼ਾਦ ਕ੍ਰਿਏਟਰ ਗਾਈਡ। Rockstar Games ਜਾਂ Take-Two Interactive ਨਾਲ ਕੋਈ ਅਧਿਕਾਰਤ ਸਬੰਧ ਨਹੀਂ।",
+    sub_disclaimer: "ਇੱਕ ਆਜ਼ਾਦ ਕ੍ਰਿਏਟਰ ਕ੍ਰੈਸ਼ਕੋਰਸ। Rockstar Games ਜਾਂ Take-Two Interactive ਨਾਲ ਕੋਈ ਅਧਿਕਾਰਤ ਸਬੰਧ ਨਹੀਂ।",
 
-    co_eyebrow: "ਚੈੱਕਆਊਟ",
-    co_title: "GTA 6 ਕਲਿੱਪਿੰਗ ਗਾਈਡ",
-    co_item: "ਪੂਰੀ ਗਾਈਡ + ₹0 AI ਸਟੈਕ",
-    co_sub: "PDF + Notion ਹੱਬ + ਪ੍ਰੋਂਪਟ ਪੈਕ",
+    co_eyebrow: "24-ਘੰਟੇ ਟ੍ਰਾਇਲ ਚੈੱਕਆਊਟ",
+    co_title: "GTA 6 ਕਲਿੱਪਿੰਗ ਕ੍ਰੈਸ਼ਕੋਰਸ",
+    co_item: "ਅੱਜ Module 1 ਟ੍ਰਾਇਲ + 24h ਬਾਅਦ ਪੂਰਾ ਕੋਰਸ",
+    co_sub: "24h ਬਾਅਦ ₹450 ਇੱਕ-ਵਾਰ • ਕੋਈ ਮਹੀਨਾਵਾਰ ਫ਼ੀਸ ਨਹੀਂ",
+    co_due_now: "ਅੱਜ ਭੁਗਤਾਨ (Module 1 ਖੁੱਲ੍ਹੇਗਾ)",
+    co_due_later: "24h ਬਾਅਦ ਇੱਕ-ਵਾਰ ਆਟੋ-ਪੇ (Modules 2–4)",
+    co_total_course: "ਕੁੱਲ ਕ੍ਰੈਸ਼ਕੋਰਸ ਕੀਮਤ (ਬਨਾਮ ₹2,000)",
     co_name_label: "ਨਾਮ",
     co_email_label: "ਡਿਲੀਵਰੀ ਈਮੇਲ",
-    co_pay_label: "ਭੁਗਤਾਨ ਤਰੀਕਾ",
-    co_submit: "₹499 ਭਰੋ ਤੇ ਡਾਊਨਲੋਡ ਕਰੋ",
-    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਮ ਅਤੇ ਸਹੀ ਈਮੇਲ ਪਤਾ ਭਰੋ।",
+    co_pay_label: "ਆਟੋਪੇ ਮੈਂਡੇਟ ਤਰੀਕਾ",
+    co_consent: "ਮੈਂ ਅੱਜ 24-ਘੰਟੇ ਦੇ Module 1 ਟ੍ਰਾਇਲ ਲਈ ₹49 ਅਤੇ 24 ਘੰਟਿਆਂ ਬਾਅਦ ₹450 ਇੱਕ-ਵਾਰ ਆਟੋ-ਡੈਬਿਟ ਦੀ ਮਨਜ਼ੂਰੀ ਦਿੰਦਾ/ਦਿੰਦੀ ਹਾਂ (ਰੱਦ ਨਾ ਕਰਨ ’ਤੇ)।",
+    co_submit: "₹49 ਟ੍ਰਾਇਲ ਸ਼ੁਰੂ ਕਰੋ ਤੇ Module 1 ਖੋਲ੍ਹੋ",
+    co_err: "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਮ, ਸਹੀ ਈਮੇਲ ਭਰੋ ਅਤੇ ਟ੍ਰਾਇਲ ਮੈਂਡੇਟ ਦੀ ਸਹਿਮਤੀ ਦਿਓ।",
   },
 };
 
+const CLASSROOM_MODULES = {
+  en: {
+    m1: {
+      unlocked: true,
+      badge: "MODULE 01 • UNLOCKED IN ₹49 TRIAL",
+      title: "YouTube Link + Free AI Clip Finder",
+      desc: "Start right away during your 24-hour ₹49 trial: copy any GTA 6 YouTube link and run our ₹0 Whisper + Gemini setup to pull your first viral clip timestamps.",
+      lessons: [
+        ["1.1 Picking High-CTR GTA 6 YouTube Videos", "06:20 • Open"],
+        ["1.2 Installing Free Local Whisper (₹0)", "09:45 • Open"],
+        ["1.3 Gemini Free Viral Hook Extractor Prompt", "08:10 • Open"],
+        ["1.4 Exporting Your First 3 Raw GTA 6 Cuts", "07:30 • Open"],
+      ],
+    },
+    m2: {
+      unlocked: false,
+      badge: "MODULE 02 • LOCKED UNTIL ₹450 SETTLEMENT (24H)",
+      title: "9:16 Retention Editing & Free Captions",
+      desc: "Unlocks automatically after your 24-hour trial settles (₹450 once). Covers punch-zoom pacing, dynamic SRT captions, and free audio chains.",
+      lessons: [
+        ["2.1 9:16 Reframing & 2-Second Pattern Interrupts", "11:15 • 🔒 Locked"],
+        ["2.2 Free Animated SRT Captions (No CapCut Pro)", "10:40 • 🔒 Locked"],
+        ["2.3 Edge TTS & Audacity Crisp Voice Chain", "08:50 • 🔒 Locked"],
+      ],
+    },
+    m3: {
+      unlocked: false,
+      badge: "MODULE 03 • LOCKED UNTIL ₹450 SETTLEMENT (24H)",
+      title: "Safe Monetization & Dollar Payouts",
+      desc: "Unlocks automatically after your 24-hour trial settles (₹450 once). Avoid reused-content demonetization and build your USD Shorts/Reels schedule.",
+      lessons: [
+        ["3.1 Reused-Content Shield Checklist", "09:10 • 🔒 Locked"],
+        ["3.2 Shorts & Reels Algorithm Packaging", "12:05 • 🔒 Locked"],
+        ["3.3 Scaling From $100 USD+ Payouts", "08:30 • 🔒 Locked"],
+      ],
+    },
+    m4: {
+      unlocked: false,
+      badge: "MODULE 04 • LOCKED UNTIL ₹450 SETTLEMENT (24H)",
+      title: "50+ Hook Prompts & Vice Presets",
+      desc: "Unlocks automatically after your 24-hour trial settles (₹450 once). Copy-paste hook library, LUTs, SFX pack, and GTA 6 launch updates.",
+      lessons: [
+        ["4.1 50+ Viral GTA 6 Opening Hook Vault", "Vault • 🔒 Locked"],
+        ["4.2 Free Caption Styles & Sound Effects Pack", "Download • 🔒 Locked"],
+        ["4.3 Lifetime GTA 6 Launch Update Feed", "Included • 🔒 Locked"],
+      ],
+    },
+  },
+  pa: {
+    m1: {
+      unlocked: true,
+      badge: "MODULE 01 • ₹49 ਟ੍ਰਾਇਲ ਵਿੱਚ ਖੁੱਲ੍ਹਾ",
+      title: "YouTube ਲਿੰਕ + ਮੁਫ਼ਤ AI ਕਲਿੱਪ ਖੋਜ",
+      desc: "₹49 ਦੇ 24-ਘੰਟੇ ਟ੍ਰਾਇਲ ਵਿੱਚ ਤੁਰੰਤ ਸ਼ੁਰੂ ਕਰੋ: GTA 6 YouTube ਲਿੰਕ ਕਾਪੀ ਕਰੋ ਤੇ ₹0 Whisper + Gemini ਨਾਲ ਪਹਿਲੇ ਵਾਇਰਲ ਕਲਿੱਪ ਕੱਢੋ।",
+      lessons: [
+        ["1.1 High-CTR GTA 6 YouTube ਵੀਡੀਓ ਚੁਣਨਾ", "06:20 • ਖੁੱਲ੍ਹਾ"],
+        ["1.2 ਮੁਫ਼ਤ ਲੋਕਲ Whisper (₹0) ਇੰਸਟਾਲ ਕਰਨਾ", "09:45 • ਖੁੱਲ੍ਹਾ"],
+        ["1.3 Gemini ਫ੍ਰੀ ਵਾਇਰਲ ਹੁੱਕ ਪ੍ਰੋਂਪਟ", "08:10 • ਖੁੱਲ੍ਹਾ"],
+        ["1.4 ਪਹਿਲੇ 3 GTA 6 ਕਲਿੱਪ ਐਕਸਪੋਰਟ ਕਰਨਾ", "07:30 • ਖੁੱਲ੍ਹਾ"],
+      ],
+    },
+    m2: {
+      unlocked: false,
+      badge: "MODULE 02 • 24h ਬਾਅਦ ₹450 ’ਤੇ ਖੁੱਲ੍ਹੇਗਾ",
+      title: "9:16 ਰਿਟੈਂਸ਼ਨ ਐਡਿਟਿੰਗ ਤੇ ਕੈਪਸ਼ਨ",
+      desc: "24 ਘੰਟਿਆਂ ਬਾਅਦ ₹450 ਸੈੱਟਲ ਹੋਣ ’ਤੇ ਆਪਣੇ ਆਪ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਪੰਚ-ਜ਼ੂਮ, ਡਾਇਨਾਮਿਕ SRT ਕੈਪਸ਼ਨ ਤੇ ਮੁਫ਼ਤ ਆਡੀਓ ਸੈੱਟਅੱਪ ਹੈ।",
+      lessons: [
+        ["2.1 9:16 ਰੀਫ਼੍ਰੇਮਿੰਗ ਤੇ 2-ਸਕਿੰਟ ਪੈਟਰਨ ਕੱਟ", "11:15 • 🔒 ਬੰਦ"],
+        ["2.2 ਮੁਫ਼ਤ ਐਨੀਮੇਟਡ SRT ਕੈਪਸ਼ਨ (ਬਿਨਾਂ CapCut Pro)", "10:40 • 🔒 ਬੰਦ"],
+        ["2.3 Edge TTS ਤੇ Audacity ਸਾਫ਼ ਵੌਇਸ ਚੇਨ", "08:50 • 🔒 ਬੰਦ"],
+      ],
+    },
+    m3: {
+      unlocked: false,
+      badge: "MODULE 03 • 24h ਬਾਅਦ ₹450 ’ਤੇ ਖੁੱਲ੍ਹੇਗਾ",
+      title: "ਸੁਰੱਖਿਅਤ ਕਮਾਈ ਤੇ ਡਾਲਰ ਪੇਆਊਟ",
+      desc: "24 ਘੰਟਿਆਂ ਬਾਅਦ ₹450 ਸੈੱਟਲ ਹੋਣ ’ਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ। Reused-content ਤੋਂ ਬਚ ਕੇ USD Shorts/Reels ਕਮਾਈ ਸਿਸਟਮ ਬਣਾਓ।",
+      lessons: [
+        ["3.1 Reused-Content ਸੁਰੱਖਿਆ ਚੈੱਕਲਿਸਟ", "09:10 • 🔒 ਬੰਦ"],
+        ["3.2 Shorts ਤੇ Reels ਐਲਗੋਰਿਦਮ ਪੈਕੇਜਿੰਗ", "12:05 • 🔒 ਬੰਦ"],
+        ["3.3 $100 USD+ ਪੇਆਊਟ ਤੱਕ ਸਕੇਲ ਕਰਨਾ", "08:30 • 🔒 ਬੰਦ"],
+      ],
+    },
+    m4: {
+      unlocked: false,
+      badge: "MODULE 04 • 24h ਬਾਅਦ ₹450 ’ਤੇ ਖੁੱਲ੍ਹੇਗਾ",
+      title: "50+ ਹੁੱਕ ਪ੍ਰੋਂਪਟ ਤੇ ਪ੍ਰੀਸੈੱਟ",
+      desc: "24 ਘੰਟਿਆਂ ਬਾਅਦ ₹450 ਸੈੱਟਲ ਹੋਣ ’ਤੇ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਕਾਪੀ-ਪੇਸਟ ਹੁੱਕ ਵਾਲਟ, SFX ਪੈਕ ਤੇ GTA 6 ਲਾਂਚ ਅਪਡੇਟਸ।",
+      lessons: [
+        ["4.1 50+ ਵਾਇਰਲ GTA 6 ਹੁੱਕ ਵਾਲਟ", "ਵਾਲਟ • 🔒 ਬੰਦ"],
+        ["4.2 ਮੁਫ਼ਤ ਕੈਪਸ਼ਨ ਸਟਾਈਲ ਤੇ SFX ਪੈਕ", "ਡਾਊਨਲੋਡ • 🔒 ਬੰਦ"],
+        ["4.3 ਲਾਈਫ਼ਟਾਈਮ GTA 6 ਲਾਂਚ ਅਪਡੇਟ", "ਸ਼ਾਮਲ • 🔒 ਬੰਦ"],
+      ],
+    },
+  },
+};
+
+let activeLang = "en";
+let activeModuleKey = "m1";
+let trialActive = false;
+
 document.addEventListener("DOMContentLoaded", () => {
   initLanguageSystem();
+  initClassroomPortal();
   initWordReveals();
   initFadeReveals();
   initHorizontalMarquees();
@@ -319,8 +461,6 @@ document.addEventListener("DOMContentLoaded", () => {
 /* --------------------------------------------------------------------------
    0. Bilingual Language Gate + Persistent Top-Right Switcher (EN / ਪੰਜਾਬੀ)
    -------------------------------------------------------------------------- */
-let activeLang = "en";
-
 function initLanguageSystem() {
   const gate = document.getElementById("lang-gate");
   const chooseBtns = document.querySelectorAll("[data-choose-lang]");
@@ -382,10 +522,71 @@ function applyLanguage(lang, persist) {
       }
     }
   });
+
+  renderClassroomStage();
 }
 
 /* --------------------------------------------------------------------------
-   1. Word-by-Word Staggered Scroll Reveals
+   1. Skool / IDigitalPreneur Classroom Portal (Module 1 Trial Gating)
+   -------------------------------------------------------------------------- */
+function initClassroomPortal() {
+  const tabs = document.querySelectorAll("[data-module-tab]");
+  if (!tabs.length) return;
+
+  if (window.localStorage.getItem("penduclipper_trial") === "active") {
+    trialActive = true;
+    updateTrialStatusBadge();
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      activeModuleKey = tab.dataset.moduleTab || "m1";
+      tabs.forEach((t) => {
+        const isSel = t === tab;
+        t.classList.toggle("is-active", isSel);
+        t.setAttribute("aria-selected", String(isSel));
+      });
+      renderClassroomStage();
+    });
+  });
+
+  renderClassroomStage();
+}
+
+function updateTrialStatusBadge() {
+  const pill = document.getElementById("cr-status-pill");
+  const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
+  if (!pill) return;
+  pill.textContent = trialActive ? dict.cr_status_active : dict.cr_status_preview;
+}
+
+function renderClassroomStage() {
+  const modules = CLASSROOM_MODULES[activeLang] || CLASSROOM_MODULES.en;
+  const mod = modules[activeModuleKey] || modules.m1;
+
+  const badgeEl = document.getElementById("cr-stage-badge");
+  const titleEl = document.getElementById("cr-stage-title");
+  const descEl = document.getElementById("cr-stage-desc");
+  const listEl = document.getElementById("cr-lesson-list");
+
+  if (badgeEl) badgeEl.textContent = mod.badge;
+  if (titleEl) titleEl.textContent = mod.title;
+  if (descEl) descEl.textContent = mod.desc;
+
+  if (listEl) {
+    listEl.innerHTML = mod.lessons
+      .map(([name, dur]) => {
+        const cls = mod.unlocked ? "lesson-item" : "lesson-item is-locked";
+        return `<li class="${cls}"><span>${escapeHtml(name)}</span><span class="lesson-dur">${escapeHtml(dur)}</span></li>`;
+      })
+      .join("");
+  }
+
+  updateTrialStatusBadge();
+}
+
+/* --------------------------------------------------------------------------
+   2. Word-by-Word Staggered Scroll Reveals
    -------------------------------------------------------------------------- */
 function prepareWordRevealElement(heading, forceVisible = false) {
   const reducedMotion = forceVisible || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -478,7 +679,7 @@ function initFadeReveals() {
 }
 
 /* --------------------------------------------------------------------------
-   2. WAAPI Infinite Horizontal Marquees (Earning Cards & Free Tool Ticker)
+   3. WAAPI Infinite Horizontal Marquees
    -------------------------------------------------------------------------- */
 function initHorizontalMarquees() {
   const containers = document.querySelectorAll("[data-marquee-speed]");
@@ -563,7 +764,7 @@ function initHorizontalMarquees() {
 }
 
 /* --------------------------------------------------------------------------
-   3. FAQ Accordion
+   4. FAQ Accordion
    -------------------------------------------------------------------------- */
 function initFaqAccordions() {
   const triggers = document.querySelectorAll(".faq-trigger");
@@ -580,7 +781,7 @@ function initFaqAccordions() {
 }
 
 /* --------------------------------------------------------------------------
-   4. Mobile Navigation Drawer
+   5. Mobile Navigation Drawer
    -------------------------------------------------------------------------- */
 function initMobileNav() {
   const btn = document.getElementById("mobile-menu-btn");
@@ -611,7 +812,7 @@ function initMobileNav() {
 }
 
 /* --------------------------------------------------------------------------
-   5. Mobile Earning Cards Carousel
+   6. Mobile Earning Cards Carousel
    -------------------------------------------------------------------------- */
 function initMobileCarousel() {
   const track = document.getElementById("mobile-carousel-track");
@@ -643,10 +844,10 @@ function initMobileCarousel() {
 }
 
 /* --------------------------------------------------------------------------
-   6. Active Nav Pill State on Scroll
+   7. Active Nav Pill State on Scroll
    -------------------------------------------------------------------------- */
 function initActiveNavTracking() {
-  const sectionIds = ["top", "services", "steps", "stack", "pricing", "faq"];
+  const sectionIds = ["top", "steps", "classroom", "stack", "pricing", "faq"];
   const navLinks = document.querySelectorAll("[data-nav]");
 
   const observer = new IntersectionObserver(
@@ -669,7 +870,7 @@ function initActiveNavTracking() {
 }
 
 /* --------------------------------------------------------------------------
-   7. Checkout Modal (INR 499)
+   8. ₹49 Trial + ₹450 Autopay Mandate Checkout Modal
    -------------------------------------------------------------------------- */
 function initCheckoutModal() {
   const modal = document.getElementById("checkout-modal");
@@ -681,7 +882,7 @@ function initCheckoutModal() {
 
   if (!modal || !form) return;
 
-  let selectedMethod = "UPI / GPay";
+  let selectedMethod = "UPI Autopay";
 
   function openModal() {
     modal.removeAttribute("hidden");
@@ -715,7 +916,7 @@ function initCheckoutModal() {
     btn.addEventListener("click", () => {
       payBtns.forEach((b) => b.classList.remove("is-selected"));
       btn.classList.add("is-selected");
-      selectedMethod = btn.dataset.payMethod || "UPI / GPay";
+      selectedMethod = btn.dataset.payMethod || "UPI Autopay";
     });
   });
 
@@ -723,20 +924,27 @@ function initCheckoutModal() {
     e.preventDefault();
     const name = (document.getElementById("buyer-name")?.value || "").trim();
     const email = (document.getElementById("buyer-email")?.value || "").trim();
+    const consent = Boolean(document.getElementById("mandate-consent")?.checked);
     const dict = TRANSLATIONS[activeLang] || TRANSLATIONS.en;
 
-    if (!name || !email || !email.includes("@")) {
+    if (!name || !email || !email.includes("@") || !consent) {
       statusBox.textContent = dict.co_err;
       statusBox.removeAttribute("hidden");
       return;
     }
 
-    // Replace with your live Razorpay / Cashfree / Gumroad / Lemon Squeezy URL:
-    // window.location.href = "https://rzp.io/l/your-payment-link";
+    // Activate local Module 1 trial preview state
+    trialActive = true;
+    window.localStorage.setItem("penduclipper_trial", "active");
+    updateTrialStatusBadge();
+
+    // For live ₹49 upfront + ₹450 auto-debit after 24h via Razorpay Subscriptions / UPI Autopay,
+    // call your backend API endpoint (with RAZORPAY_KEY_SECRET) to create a Subscription
+    // (start_at = +24h, upfront ₹49 addon, total_count = 1 @ ₹450) and open Razorpay Checkout.
     statusBox.innerHTML =
-      `<strong>Order ready (${selectedMethod} — ₹499)</strong><br/>` +
-      `Prepared for <strong>${escapeHtml(name)}</strong> (${escapeHtml(email)}). ` +
-      `Connect your live Razorpay, Cashfree, or Gumroad link in <code>script.js</code> to process payments.`;
+      `<strong>Trial Preview Activated (${selectedMethod} — ₹49 today, ₹450 after 24h)</strong><br/>` +
+      `Module 1 is now marked open for <strong>${escapeHtml(name)}</strong> (${escapeHtml(email)}). ` +
+      `Modules 2–4 remain locked until 24h settlement. Connect a Razorpay Subscriptions backend endpoint to process real UPI Autopay / Card e-Mandates.`;
     statusBox.removeAttribute("hidden");
   });
 }
