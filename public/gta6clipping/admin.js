@@ -374,6 +374,12 @@
   }
 
   async function checkInitialSession() {
+    if (location.hostname.includes("pendugpt.shop") || location.hostname.includes("vercel.app")) {
+      staticFallbackMode = true;
+      if (sessionStorage.getItem(STATIC_SESSION_KEY) === "1") showDash();
+      else showGate();
+      return;
+    }
     try {
       const res = await fetch("/api/admin/session", { credentials: "same-origin" });
       if (res.status === 404 || res.status === 405) {

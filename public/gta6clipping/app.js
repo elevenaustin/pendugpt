@@ -76,6 +76,10 @@
 
   async function detectBackend() {
     if (backendAvailable !== null) return backendAvailable;
+    if (location.hostname.includes("pendugpt.shop") || location.hostname.includes("vercel.app")) {
+      backendAvailable = false;
+      return false;
+    }
     try {
       const res = await fetch("/api/health", { credentials: "same-origin" });
       const ctype = res.headers.get("content-type") || "";

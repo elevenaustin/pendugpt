@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>PenduGPT Admin — Live Funnel &amp; Leads</title>
   <meta name="robots" content="noindex, nofollow" />
+  <script>
+    (function () {
+      var p = location.pathname;
+      var inSub = p === "/gta6clipping" || p.indexOf("/gta6clipping/") === 0;
+      var b = document.createElement("base");
+      b.href = inSub ? "/gta6clipping/" : "/";
+      document.head.appendChild(b);
+    })();
+  </script>
   <link rel="icon" type="image/jpeg" href="assets/pendugpt-logo.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -13,7 +22,7 @@
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <style>
     .admin-gate {
       min-height: calc(100vh - 68px);
@@ -400,6 +409,6 @@
   </main>
 
   <div id="toasts" class="toasts" aria-live="polite"></div>
-  <script src="admin.js"></script>
+  <script src="admin.js?v=2"></script>
 </body>
 </html>
