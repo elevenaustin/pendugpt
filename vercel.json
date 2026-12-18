@@ -13,6 +13,14 @@
     {
       "source": "/gta6clipping/",
       "destination": "/gta6clipping/index.html"
+    },
+    {
+      "source": "/gta6clipping/admin",
+      "destination": "/gta6clipping/admin.html"
+    },
+    {
+      "source": "/gta6clipping/admin/",
+      "destination": "/gta6clipping/admin.html"
     }
   ],
   "headers": [

@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>PenduGPT Admin — Live Funnel &amp; Leads</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/jpeg" href="assets/pendugpt-logo.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .admin-gate {
+      min-height: calc(100vh - 68px);
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+    }
+
+    .admin-gate-card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .admin-gate-card h1 {
+      margin-top: 14px;
+      font-size: 1.6rem;
+    }
+
+    .admin-gate-card .sub {
+      margin: 6px 0 20px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .admin-shell {
+      padding: 28px 0 64px;
+    }
+
+    .admin-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .admin-head h1 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+
+    .admin-head p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .admin-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .funnel-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .funnel-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 14px;
+      cursor: pointer;
+      text-align: left;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .funnel-card:hover,
+    .funnel-card.is-active {
+      border-color: var(--brand);
+      background: var(--tint);
+    }
+
+    .funnel-card b {
+      display: block;
+      font-family: var(--head);
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.1;
+    }
+
+    .funnel-card span {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 12px 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .toolbar input,
+    .toolbar select {
+      height: 38px;
+      padding: 0 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--input-bg);
+      color: var(--ink);
+      font-size: 0.88rem;
+      outline: none;
+    }
+
+    .toolbar input {
+      min-width: 240px;
+      flex: 1;
+    }
+
+    .toolbar input:focus,
+    .toolbar select:focus {
+      border-color: var(--brand);
+    }
+
+    .leads-wrap {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .leads-scroll {
+      overflow-x: auto;
+    }
+
+    table.leads-tbl {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 860px;
+    }
+
+    .leads-tbl th {
+      text-align: left;
+      padding: 13px 16px;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      border-bottom: 1px solid var(--line);
+      background: var(--surface-2);
+    }
+
+    .leads-tbl td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.88rem;
+      vertical-align: middle;
+    }
+
+    .leads-tbl tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .lead-name {
+      font-weight: 700;
+      color: var(--ink);
+      display: block;
+    }
+
+    .lead-phone {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .prog-wrap {
+      min-width: 140px;
+    }
+
+    .prog-bar {
+      width: 100%;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--line);
+      overflow: hidden;
+      margin-bottom: 5px;
+    }
+
+    .prog-bar span {
+      display: block;
+      height: 100%;
+      background: linear-gradient(90deg, var(--brand), var(--brand-2));
+      border-radius: 999px;
+    }
+
+    .prog-meta {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stage-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .st-registered { background: rgba(113, 113, 122, 0.14); color: var(--muted); }
+    .st-watching { background: rgba(37, 99, 235, 0.12); color: var(--brand); }
+    .st-offer_unlocked { background: rgba(234, 179, 8, 0.16); color: #b45309; }
+    .st-completed_part1 { background: rgba(13, 148, 136, 0.15); color: var(--brand-2); }
+    .st-checkout_started { background: rgba(225, 29, 72, 0.14); color: #e11d48; }
+    .st-paid { background: var(--ok-bg); color: var(--ok); }
+
+    [data-theme="dark"] .st-offer_unlocked { color: #fbbf24; }
+    [data-theme="dark"] .st-checkout_started { color: #fb7185; }
+
+    .row-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .wa-follow-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--wa);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      white-space: nowrap;
+      border: 0;
+      cursor: pointer;
+    }
+
+    .wa-follow-btn:hover {
+      filter: brightness(1.06);
+    }
+
+    .mini-btn {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--ink-2);
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .mini-btn:hover {
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+
+    .mini-btn.is-on {
+      background: var(--ok-bg);
+      border-color: var(--tint-2-border);
+      color: var(--ok);
+    }
+
+    .empty-state {
+      padding: 42px 20px;
+      text-align: center;
+      color: var(--muted);
+    }
+
+    @media (max-width: 1020px) {
+      .funnel-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 600px) {
+      .funnel-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar scrolled">
+    <div class="wrap topbar-in">
+      <a href="./" class="logo">
+        <img src="assets/pendugpt-logo.jpg" alt="PenduGPT logo" class="logo-img" />
+        <span>Pendu<span class="accent">GPT</span> <small style="font-size:0.75rem;color:var(--muted);font-weight:600;margin-left:4px;">Admin</small></span>
+      </a>
+      <nav class="nav">
+        <a href="./" class="nav-link">View Website</a>
+        <button type="button" class="theme-btn" id="adminThemeToggle" aria-label="Toggle dark mode">
+          <span id="adminThemeLabel">Dark</span>
+        </button>
+        <button type="button" class="btn-ghost hidden" id="adminLogoutBtn">Lock Panel</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Activation Code Gate (545411) -->
+  <section class="admin-gate" id="adminGate">
+    <form class="admin-gate-card" id="adminAuthForm" novalidate>
+      <div class="pill pill-brand"><span class="pill-dot"></span> ENCRYPTED ADMIN PANEL</div>
+      <h1>Enter Activation Code</h1>
+      <p class="sub">Unlock live leads, real-time Part 01 progress, A-to-Z funnel stages, and 1-click WhatsApp follow-ups.</p>
+
+      <label class="fld">
+        <span>Activation Code</span>
+        <input type="password" id="activationCode" inputmode="numeric" placeholder="••••••" autocomplete="one-time-code" required />
+      </label>
+
+      <p class="form-err hidden" id="adminAuthErr" role="alert"></p>
+
+      <button type="submit" class="btn-brand btn-lg btn-block">
+        <span>Unlock Admin Panel</span>
+      </button>
+    </form>
+  </section>
+
+  <!-- Live Funnel Dashboard -->
+  <main class="wrap admin-shell hidden" id="adminDash">
+    <div class="admin-head">
+      <div>
+        <h1>A-to-Z Funnel &amp; Real-Time Leads</h1>
+        <p id="adminSyncMeta">Encrypted SQLite storage · Live auto-refresh every 4s</p>
+      </div>
+      <div class="admin-controls">
+        <button type="button" class="btn-ghost" id="refreshBtn">Refresh Now</button>
+      </div>
+    </div>
+
+    <div class="funnel-grid" id="funnelCards"></div>
+
+    <div class="toolbar">
+      <input type="search" id="searchInput" placeholder="Search by name, mobile number, or payment ID..." />
+      <select id="waTemplateSelect" aria-label="WhatsApp follow-up message template">
+        <option value="auto">Auto Message (Matches Funnel Stage)</option>
+        <option value="continue">Follow-up: Continue Watching Class</option>
+        <option value="offer">Follow-up: Unlock Parts 02–06 (₹499)</option>
+        <option value="paid">Paid: Send Parts 02–06 &amp; Support</option>
+      </select>
+    </div>
+
+    <div class="leads-wrap">
+      <div class="leads-scroll">
+        <table class="leads-tbl">
+          <thead>
+            <tr>
+              <th>Lead</th>
+              <th>Part 01 Progress</th>
+              <th>Funnel Stage</th>
+              <th>Payment / Timestamp</th>
+              <th>Last Active</th>
+              <th>1-Click Follow-Up &amp; Actions</th>
+            </tr>
+          </thead>
+          <tbody id="leadsBody"></tbody>
+        </table>
+      </div>
+      <div class="empty-state hidden" id="emptyLeads">No leads match this filter yet.</div>
+    </div>
+  </main>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <script src="admin.js"></script>
+</body>
+</html>
