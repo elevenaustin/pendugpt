@@ -1532,12 +1532,17 @@ select {
 .watch-grid {
   margin-top: 28px;
   display: grid;
-  grid-template-columns: 1.45fr 0.75fr;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.75fr);
   gap: 24px;
   align-items: start;
 }
 
+.watch-grid > * {
+  min-width: 0;
+}
+
 .mkp-main {
+  width: 100%;
   border-radius: 18px;
   border: 1px solid var(--line);
   background: #09090b;
@@ -1547,7 +1552,9 @@ select {
 
 .mkp-screen {
   position: relative;
+  width: 100%;
   aspect-ratio: 16 / 9;
+  overflow: hidden;
   background: #000;
 }
 
@@ -2088,6 +2095,111 @@ select {
   .watch-title-wrap {
     display: none;
   }
+
+  .watch-view {
+    padding-bottom: 84px;
+  }
+
+  .watch-bar {
+    padding: 8px 0;
+  }
+
+  .watch-grid {
+    margin-top: 12px;
+    gap: 14px;
+  }
+
+  .mkp-main {
+    border-radius: 14px;
+  }
+
+  .mkp-active-pill {
+    top: 8px;
+    left: 8px;
+    padding: 4px 9px;
+    font-size: 0.68rem;
+  }
+
+  .mkp-yt-center-play {
+    width: 48px;
+    height: 48px;
+  }
+
+  .mkp-yt-center-play .ic {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mkp-controls {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+
+  .mkp-ctl {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+  }
+
+  .mkp-time {
+    font-size: 0.72rem;
+  }
+
+  .mkp-seek {
+    min-width: 0;
+  }
+
+  .watch-meta-bar {
+    margin-top: 12px;
+    padding: 14px 16px;
+    gap: 12px;
+  }
+
+  .watch-meta-bar h2 {
+    font-size: 1.12rem;
+  }
+
+  .watch-chapters {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .player-lock-overlay {
+    padding: 8px;
+  }
+
+  .lock-card {
+    padding: 10px 12px;
+    border-radius: 14px;
+    gap: 4px;
+  }
+
+  .player-lock-overlay h3 {
+    font-size: 0.96rem;
+  }
+
+  .player-lock-overlay p {
+    font-size: 0.72rem;
+  }
+
+  .lock-offer-box {
+    padding: 7px 10px;
+    gap: 4px;
+  }
+
+  .lock-price {
+    font-size: 1.35rem;
+  }
+
+  .lock-guarantees {
+    font-size: 0.66rem;
+    gap: 2px 8px;
+  }
+
+  .player-lock-actions .btn-lg {
+    padding: 8px 14px;
+    font-size: 0.78rem;
+  }
 }
 
 @media (max-width: 480px) {
@@ -2121,6 +2233,21 @@ select {
   .btn-ghost {
     padding: 7px 12px;
     font-size: 0.8rem;
+  }
+
+  .watch-bar-actions {
+    gap: 7px;
+  }
+
+  #openOfferBtn {
+    padding: 7px 11px;
+    font-size: 0.74rem;
+    white-space: nowrap;
+  }
+
+  .btn-wa-help {
+    width: 100%;
+    justify-content: center;
   }
 }
 

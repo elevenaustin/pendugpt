@@ -1144,7 +1144,8 @@
     const metaTag = $("#watchMetaTag");
     if (metaTag) metaTag.textContent = `${step.part.toUpperCase()} · ${step.isFree ? "FREE CLASS" : "FULL ACCESS"}`;
     $("#simChapterTitle").textContent = `${step.part} — ${step.title}`;
-    $("#simChapterDesc").textContent = step.desc;
+    const descEl = $("#simChapterDesc");
+    if (descEl) descEl.textContent = step.desc;
     $("#watchChapterCounter").textContent = `${activePartIdx + 1} / ${steps.length}`;
     renderChapterButtons();
 
