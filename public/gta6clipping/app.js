@@ -485,7 +485,7 @@
 
       const showOfferBtn = Boolean(user.offerRevealed && !user.paid);
       $("#meUnlockBtn").classList.toggle("hidden", !showOfferBtn);
-      if (showOfferBtn) $("#meUnlockBtn span").textContent = "Unlock Parts 02–06 — ₹499";
+      if (showOfferBtn) $("#meUnlockBtn span").textContent = "Unlock All Remaining Parts — ₹499";
       return;
     }
 
@@ -807,8 +807,8 @@
     });
 
     showPlayerLockOverlay(
-      "Part 01 Complete — Unlock Full 6-Part Class",
-      "Exclusive ₹499 one-time fee (slashed from ₹2,000) for the full class — no paid AI tools required later and no payment after this.",
+      "Part 01 Done — Unlock Parts 02–06",
+      "Single ₹499 payment unlocks all 5 remaining classes — not per part.",
       true
     );
     openCheckoutModal();
@@ -881,6 +881,9 @@
     }
   }
 
+  const BUNDLE_UNLOCK_TITLE = "Unlock All Remaining Parts (02–06)";
+  const BUNDLE_UNLOCK_DESC = "Single ₹499 payment unlocks all 5 remaining classes — not per part.";
+
   function renderChapterButtons() {
     const chapList = $("#watchChapters");
     if (!chapList) return;
@@ -889,6 +892,8 @@
     const user = getActiveUser();
     const isPaid = Boolean(user && user.paid);
     const offerRevealed = Boolean(user && user.offerRevealed);
+
+    $("#chaptersOfferBox")?.classList.toggle("hidden", !(offerRevealed && !isPaid));
 
     const fill = $("#chapProgressFill");
     if (fill) {
@@ -923,8 +928,6 @@
         ? "FREE"
         : isPaid
         ? "UNLOCKED"
-        : offerRevealed
-        ? "₹499"
         : "LOCKED";
       const statusClass = step.isFree
         ? "chap-status chap-pill-free"
@@ -937,12 +940,8 @@
       btn.addEventListener("click", () => {
         if (!unlocked) {
           if (offerRevealed) {
-            showPlayerLockOverlay(
-              `Unlock ${step.part} & Full 6-Part Class`,
-              "Exclusive ₹499 one-time fee (slashed from ₹2,000) — no paid AI tools required later and no payment after this.",
-              true
-            );
-            openCheckoutModal(step);
+            showPlayerLockOverlay(BUNDLE_UNLOCK_TITLE, BUNDLE_UNLOCK_DESC, true);
+            openCheckoutModal();
           } else {
             showPlayerLockOverlay(
               `Finish Part 01 to unlock ${step.part}`,
@@ -965,6 +964,7 @@
     $("#playerLockTitle").textContent = title;
     $("#playerLockDesc").textContent = desc;
     const offerVisible = Boolean(showOffer);
+    $("#playerLockIcon")?.classList.toggle("hidden", offerVisible);
     $("#playerOfferBadge")?.classList.toggle("hidden", !offerVisible);
     $("#playerOfferBox")?.classList.toggle("hidden", !offerVisible);
     $("#playerUnlockBtn")?.classList.toggle("hidden", !offerVisible);
@@ -1120,12 +1120,8 @@
 
     if (!step.isFree && !user.paid) {
       if (user.offerRevealed) {
-        showPlayerLockOverlay(
-          `${step.part} (${step.title}) is Locked`,
-          "Exclusive ₹499 one-time fee (slashed from ₹2,000) for the full class — no paid AI tools required later and no payment after this.",
-          true
-        );
-        openCheckoutModal(step);
+        showPlayerLockOverlay(BUNDLE_UNLOCK_TITLE, BUNDLE_UNLOCK_DESC, true);
+        openCheckoutModal();
       } else {
         showPlayerLockOverlay(
           `Finish Part 01 to unlock ${step.part}`,
@@ -1387,6 +1383,7 @@
     });
 
     $("#openOfferBtn").addEventListener("click", () => openCheckoutModal());
+    $("#chaptersOfferBtn")?.addEventListener("click", () => openCheckoutModal());
     $("#playerUnlockBtn").addEventListener("click", () => openCheckoutModal());
     $("#playerReplayFreeBtn").addEventListener("click", () => {
       hidePlayerLockOverlay();
@@ -1408,7 +1405,7 @@
   let isLaunchingCheckout = false;
   let lastCheckoutDetails = null;
 
-  function openCheckoutModal(targetStep) {
+  function openCheckoutModal() {
     const modal = $("#offerModal");
     const user = getActiveUser();
 
@@ -1419,11 +1416,7 @@
       apiPost("/api/leads/event", { phoneKey: user.phoneKey, stage: "checkout_started" });
     }
 
-    if (targetStep && !targetStep.isFree) {
-      $("#offerModalTitle").textContent = `Unlock ${targetStep.part} & All Classes — ₹499`;
-    } else {
-      $("#offerModalTitle").textContent = cfg.player.offerTitle;
-    }
+    $("#offerModalTitle").textContent = cfg.player.offerTitle;
 
     $("#checkoutErr").classList.add("hidden");
     $("#checkoutRetryBox").classList.add("hidden");

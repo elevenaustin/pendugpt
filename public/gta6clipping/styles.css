@@ -1842,6 +1842,31 @@ select {
   color: var(--ink-2);
 }
 
+.chap-bundle-box {
+  margin-top: 14px;
+  padding: 12px 13px;
+  border-radius: 14px;
+  background: var(--tint);
+  border: 1px solid var(--tint-border);
+  display: grid;
+  gap: 10px;
+}
+
+.chap-bundle-copy strong {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.chap-bundle-copy span {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.76rem;
+  line-height: 1.38;
+  color: var(--muted);
+}
+
 /* =========================
    Modal & Toasts (Image 1 Upgrade — Zero Scrollbar)
 ========================= */
@@ -1859,39 +1884,39 @@ select {
 .modal {
   position: relative;
   width: 100%;
-  max-width: 480px;
+  max-width: 424px;
   max-height: 94vh;
   overflow-y: auto;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 22px;
-  padding: 20px 22px;
-  box-shadow: var(--shadow-card);
+  padding: 18px 20px;
+  box-shadow: 0 26px 64px -18px rgba(9, 9, 11, 0.42);
 }
 
 .modal-top-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
 }
 
 .modal h3 {
-  margin-top: 10px;
-  font-size: 1.28rem;
+  margin-top: 8px;
+  font-size: 1.24rem;
   line-height: 1.2;
 }
 
 .modal .sub {
-  margin-top: 5px;
+  margin-top: 4px;
   color: var(--muted);
-  font-size: 0.85rem;
-  line-height: 1.45;
+  font-size: 0.83rem;
+  line-height: 1.38;
 }
 
 .modal-close {
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: 999px;
   border: 1px solid var(--line);
   background: var(--surface-2);
@@ -1909,24 +1934,34 @@ select {
 
 .modal-price-box {
   margin-top: 12px;
-  padding: 12px 14px;
+  padding: 11px 14px;
   border-radius: 14px;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
+  background: linear-gradient(135deg, var(--tint) 0%, rgba(13, 148, 136, 0.08) 100%);
+  border: 1px solid var(--tint-border);
   display: flex;
-  flex-direction: column;
-  gap: 3px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
 }
 
 .modal-price-left {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.modal-price-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  text-align: right;
 }
 
 .save-badge {
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   font-weight: 700;
+  letter-spacing: 0.03em;
   padding: 3px 8px;
   border-radius: 999px;
   background: var(--ok-bg);
@@ -1936,22 +1971,30 @@ select {
 .offer-list {
   list-style: none;
   padding: 0;
-  margin: 12px 0 14px;
+  margin: 10px 0 12px;
   display: grid;
-  gap: 7px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 6px;
 }
 
 .offer-list li {
   display: flex;
   align-items: center;
-  gap: 9px;
-  font-size: 0.84rem;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 6px;
+  border-radius: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  font-size: 0.74rem;
+  font-weight: 600;
   color: var(--ink);
+  white-space: nowrap;
 }
 
 .offer-check {
-  width: 20px;
-  height: 20px;
+  width: 16px;
+  height: 16px;
   border-radius: 999px;
   background: var(--ok-bg);
   color: var(--ok);
@@ -1961,8 +2004,8 @@ select {
 }
 
 .offer-check .ic {
-  width: 12px;
-  height: 12px;
+  width: 10px;
+  height: 10px;
 }
 
 .modal-fields-grid {
@@ -1976,13 +2019,23 @@ select {
 }
 
 .modal .fld > span {
-  margin-bottom: 4px;
-  font-size: 0.78rem;
+  margin-bottom: 3px;
+  font-size: 0.76rem;
 }
 
 .modal .fld input,
 .modal .fld select {
-  height: 39px;
+  height: 38px;
+}
+
+#offerActionBtn {
+  background: linear-gradient(135deg, var(--brand) 0%, #1d4ed8 100%);
+  box-shadow: 0 10px 24px -10px rgba(37, 99, 235, 0.72);
+}
+
+.modal .trust-line {
+  margin-top: 9px;
+  font-size: 0.74rem;
 }
 
 .offer-list .ic {
@@ -2249,6 +2302,20 @@ select {
     width: 100%;
     justify-content: center;
   }
+
+  .modal {
+    padding: 16px;
+    border-radius: 18px;
+  }
+
+  .offer-list {
+    gap: 5px;
+  }
+
+  .offer-list li {
+    padding: 6px 4px;
+    font-size: 0.69rem;
+  }
 }
 
 .me-actions {
@@ -2280,17 +2347,17 @@ select {
 
 .lock-card {
   width: 100%;
-  max-width: 480px;
-  background: rgba(17, 17, 21, 0.88);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  max-width: 430px;
+  background: linear-gradient(160deg, rgba(24, 24, 32, 0.94), rgba(11, 11, 16, 0.97));
+  border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: 18px;
-  padding: 14px 18px;
+  padding: 16px 18px;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  gap: 5px;
-  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55);
+  gap: 6px;
+  box-shadow: 0 24px 52px rgba(0, 0, 0, 0.6);
 }
 
 .lock-card .vt-lock {
@@ -2308,10 +2375,10 @@ select {
 .lock-offer-badge {
   padding: 3px 10px;
   border-radius: 999px;
-  background: rgba(20, 184, 166, 0.18);
-  border: 1px solid rgba(45, 212, 191, 0.35);
+  background: rgba(20, 184, 166, 0.16);
+  border: 1px solid rgba(45, 212, 191, 0.36);
   color: #5eead4;
-  font-size: 0.66rem;
+  font-size: 0.65rem;
   font-weight: 700;
   letter-spacing: 0.06em;
 }
@@ -2322,10 +2389,10 @@ select {
 }
 
 .player-lock-overlay p {
-  max-width: 430px;
+  max-width: 380px;
   font-size: 0.8rem;
   color: #d4d4d8;
-  line-height: 1.38;
+  line-height: 1.35;
 }
 
 .lock-offer-box {
@@ -2333,8 +2400,8 @@ select {
   margin-top: 2px;
   padding: 9px 12px;
   border-radius: 12px;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.16), rgba(13, 148, 136, 0.12));
+  border: 1px solid rgba(96, 165, 250, 0.3);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2350,7 +2417,7 @@ select {
 }
 
 .lock-strike {
-  font-size: 0.96rem;
+  font-size: 0.94rem;
   color: #a1a1aa;
   text-decoration: line-through;
   font-weight: 600;
@@ -2358,28 +2425,28 @@ select {
 
 .lock-price {
   font-family: var(--head);
-  font-size: 1.68rem;
+  font-size: 1.65rem;
   font-weight: 800;
   color: #ffffff;
   line-height: 1;
 }
 
 .lock-one-time {
-  font-size: 0.66rem;
+  font-size: 0.64rem;
   font-weight: 700;
   letter-spacing: 0.05em;
   padding: 3px 8px;
   border-radius: 999px;
-  background: rgba(37, 99, 235, 0.28);
+  background: rgba(37, 99, 235, 0.32);
   border: 1px solid rgba(96, 165, 250, 0.45);
-  color: #93c5fd;
+  color: #bfdbfe;
 }
 
 .lock-guarantees {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 4px 10px;
+  gap: 4px 12px;
   font-size: 0.72rem;
   font-weight: 600;
   color: #5eead4;
@@ -2391,6 +2458,11 @@ select {
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
+}
+
+#playerUnlockBtn {
+  background: linear-gradient(135deg, var(--brand) 0%, #1d4ed8 100%);
+  box-shadow: 0 10px 24px -8px rgba(37, 99, 235, 0.72);
 }
 
 .player-lock-actions .btn-lg {
@@ -2448,13 +2520,15 @@ select {
 
 .price-now {
   font-family: var(--head);
-  font-size: 1.9rem;
+  font-size: 1.78rem;
   font-weight: 800;
   color: var(--ink);
+  line-height: 1;
 }
 
 .price-note {
-  font-size: 0.85rem;
+  font-size: 0.73rem;
+  font-weight: 500;
   color: var(--muted);
 }
 

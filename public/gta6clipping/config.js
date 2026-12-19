@@ -28,7 +28,7 @@ window.SITE_CONFIG = {
     priceDisplay: "₹499",
     strikePriceDisplay: "₹2,000",
     name: "PenduGPT",
-    description: "GTA 6 Clipping Guide — One-Time Fee (No Paid AI Tools After This)",
+    description: "GTA 6 Clipping Guide — All Remaining Parts (02–06) One-Time Fee",
   },
 
   meta: {
@@ -195,7 +195,7 @@ window.SITE_CONFIG = {
       },
       {
         q: "How do I unlock the next classes (Parts 02 to 06)?",
-        a: "Watch Part 01 first to unlock access to Parts 02–06 (Clipping Tool Setup, Method A, Method B, and the ₹0 Free AI Tools stack).",
+        a: "Watch Part 01 first to unlock single-payment access to all remaining parts (Parts 02–06) together — Clipping Tool Setup, Method A, Method B, and the ₹0 Free AI Tools stack.",
       },
       {
         q: "Will my video progress be saved if I close the browser?",
@@ -217,9 +217,8 @@ window.SITE_CONFIG = {
   player: {
     posterSrc: "assets/gta6-thumbnail.jpg",
     title: "PenduGPT — GTA 6 Clipping Guide (6 Parts)",
-    offerTitle: "Unlock All Remaining Classes — ₹499 One-Time",
-    offerSubtitle:
-      "One-time fee (slashed from ₹2,000) to unlock Parts 02–06 instantly. No paid AI tools or any extra payment after this — 100% free AI stack forever.",
-    offerCta: "Pay ₹499 One-Time with Razorpay",
+    offerTitle: "Unlock Parts 02–06 Together",
+    offerSubtitle: "Pay ₹499 once for all 5 remaining classes — not per part.",
+    offerCta: "Pay ₹499 Once & Unlock All",
   },
 };

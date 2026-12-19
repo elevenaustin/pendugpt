@@ -29,7 +29,7 @@
     href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <!-- Full-Page Skeleton Loading Overlay -->
@@ -314,7 +314,7 @@
                 <svg class="ic"><use href="#i-arrow" /></svg>
               </button>
               <button type="button" class="btn-ghost btn-block hidden" id="meUnlockBtn">
-                <span>Unlock Next Classes</span>
+                <span>Unlock All Remaining Parts — ₹499</span>
               </button>
             </div>
             <p class="switch-line">
@@ -473,7 +473,7 @@
             <svg class="ic" id="watchThemeIcon"><use href="#i-moon" /></svg>
             <span id="watchThemeLabel">Dark</span>
           </button>
-          <button type="button" class="btn-brand btn-sm hidden" id="openOfferBtn">Unlock Parts 02–06 — ₹499</button>
+          <button type="button" class="btn-brand btn-sm hidden" id="openOfferBtn">Unlock All Remaining Parts — ₹499</button>
         </div>
       </div>
     </header>
@@ -516,29 +516,29 @@
             <div class="player-lock-overlay hidden" id="playerLockOverlay">
               <div class="lock-card">
                 <span class="vt-lock" id="playerLockIcon"><svg class="ic"><use href="#i-lock" /></svg></span>
-                <div class="lock-offer-badge hidden" id="playerOfferBadge">EXCLUSIVE ONE-TIME OFFER · 75% OFF</div>
-                <h3 id="playerLockTitle">Part 01 Complete — Unlock Full Class</h3>
-                <p id="playerLockDesc">Watch Part 01 first to unlock the rest of the 6-part guide.</p>
+                <div class="lock-offer-badge hidden" id="playerOfferBadge">75% OFF · ONE-TIME BUNDLE</div>
+                <h3 id="playerLockTitle">Unlock All Remaining Parts (02–06)</h3>
+                <p id="playerLockDesc">Single ₹499 payment unlocks all 5 remaining classes — not per part.</p>
 
                 <div class="lock-offer-box hidden" id="playerOfferBox">
                   <div class="lock-price-line">
                     <span class="lock-strike">₹2,000</span>
                     <strong class="lock-price">₹499</strong>
-                    <span class="lock-one-time">ONE-TIME FEE FOR FULL CLASS</span>
+                    <span class="lock-one-time">ONE-TIME · ALL 5 PARTS</span>
                   </div>
                   <div class="lock-guarantees">
-                    <span>✓ All 6 Parts Unlocked</span>
-                    <span>✓ No Paid AI Tools Later</span>
-                    <span>✓ No Payment After This</span>
+                    <span>✓ Parts 02–06</span>
+                    <span>✓ Free AI Stack</span>
+                    <span>✓ No Extra Fee</span>
                   </div>
                 </div>
 
                 <div class="player-lock-actions">
                   <button type="button" class="btn-brand btn-lg hidden" id="playerUnlockBtn">
-                    <span>Pay ₹499 One-Time &amp; Unlock</span>
+                    <span>Unlock All Parts — ₹499</span>
                     <svg class="ic"><use href="#i-arrow" /></svg>
                   </button>
-                  <button type="button" class="btn-ghost" id="playerReplayFreeBtn">Continue Part 01</button>
+                  <button type="button" class="btn-ghost" id="playerReplayFreeBtn">Replay Part 01</button>
                 </div>
               </div>
             </div>
@@ -582,6 +582,16 @@
         </div>
         <div class="chap-progress-track" aria-hidden="true"><span id="chapProgressFill" style="width: 16.6%"></span></div>
         <ol class="watch-chap-list" id="watchChapters"></ol>
+        <div class="chap-bundle-box hidden" id="chaptersOfferBox">
+          <div class="chap-bundle-copy">
+            <strong>All Remaining Parts (02–06)</strong>
+            <span>Single ₹499 total unlocks all 5 locked parts together — not per part.</span>
+          </div>
+          <button type="button" class="btn-brand btn-sm btn-block" id="chaptersOfferBtn">
+            <span>Unlock All Remaining Parts — ₹499</span>
+            <svg class="ic"><use href="#i-arrow" /></svg>
+          </button>
+        </div>
       </aside>
     </div>
   </section>
@@ -590,29 +600,29 @@
   <div class="modal-back hidden" id="offerModal" role="dialog" aria-modal="true" aria-labelledby="offerModalTitle">
     <div class="modal">
       <div class="modal-top-bar">
-        <div class="pill pill-brand"><span class="pill-dot"></span> ONE-TIME UNLOCK · 75% OFF</div>
+        <div class="pill pill-brand"><span class="pill-dot"></span> 75% OFF · ONE-TIME BUNDLE</div>
         <button type="button" class="modal-close" id="closeOfferBtn" aria-label="Close modal">
           <svg class="ic"><use href="#i-x" /></svg>
         </button>
       </div>
-      <h3 id="offerModalTitle">Unlock All Remaining Classes — ₹499 One-Time</h3>
-      <p class="sub" id="offerModalSub">
-        One-time fee (slashed from ₹2,000) to unlock Parts 02–06 instantly. No paid AI tools or any extra payment after this — 100% free AI stack forever.
-      </p>
+      <h3 id="offerModalTitle">Unlock Parts 02–06 Together</h3>
+      <p class="sub" id="offerModalSub">Pay ₹499 once for all 5 remaining classes — not per part.</p>
 
       <div class="modal-price-box">
         <div class="modal-price-left">
-          <span class="price-strike">₹2,000</span>
           <strong class="price-now">₹499</strong>
-          <span class="save-badge">SAVE ₹1,501</span>
+          <span class="price-strike">₹2,000</span>
         </div>
-        <span class="price-note">One-time fee · Zero paid AI tools after this</span>
+        <div class="modal-price-right">
+          <span class="save-badge">SAVE ₹1,501</span>
+          <span class="price-note">All 5 remaining parts</span>
+        </div>
       </div>
 
       <ul class="offer-list">
-        <li><span class="offer-check"><svg class="ic"><use href="#i-check" /></svg></span><span>Unlock Parts 02–06 immediately inside this player</span></li>
-        <li><span class="offer-check"><svg class="ic"><use href="#i-check" /></svg></span><span>No paid AI tools or monthly subscriptions after this</span></li>
-        <li><span class="offer-check"><svg class="ic"><use href="#i-check" /></svg></span><span>24/7 WhatsApp support (+91 77175 26430) &amp; lifetime updates</span></li>
+        <li><span class="offer-check"><svg class="ic"><use href="#i-check" /></svg></span><span>Parts 02–06</span></li>
+        <li><span class="offer-check"><svg class="ic"><use href="#i-check" /></svg></span><span>₹0 AI Tools</span></li>
+        <li><span class="offer-check"><svg class="ic"><use href="#i-check" /></svg></span><span>24/7 Support</span></li>
       </ul>
 
       <form id="checkoutForm" novalidate>
@@ -633,7 +643,7 @@
         <p class="form-err hidden" id="checkoutErr" role="alert"></p>
 
         <button type="submit" class="btn-brand btn-lg btn-block" id="offerActionBtn">
-          <span>Pay ₹499 with Razorpay</span>
+          <span>Pay ₹499 Once &amp; Unlock All</span>
           <svg class="ic"><use href="#i-arrow" /></svg>
         </button>
 
@@ -660,8 +670,8 @@
   <div id="toasts" class="toasts" aria-live="polite"></div>
 
   <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
-  <script src="config.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="config.js?v=5"></script>
+  <script src="app.js?v=5"></script>
   <script>
     setTimeout(function () {
       var l = document.getElementById("siteLoader");
